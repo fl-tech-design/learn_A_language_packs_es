@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "version": "1.5.0",
+  "packs": [
+    {
+      "id": "es_a1",
+      "lang": "es",
+      "level": "a1",
+      "version": "1.5.0",
+      "url": "https://github.com/fl-tech-design/learn_A_language_packs_es/releases/download/a1-v1.5.0/pack_es_a1.zip",
+      "size_bytes": 71748189,
+      "sha256": "6da723e1a5150670efc5f5d4436e9535e514e023077a0782dad44d03cb184d0e",
+      "min_app_version": "1.26.0",
+      "contents": [
+        "language_dict",
+        "audio"
+      ]
+    }
+  ]
+}
