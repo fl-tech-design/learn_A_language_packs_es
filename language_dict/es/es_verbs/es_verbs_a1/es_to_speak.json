@@ -58,7 +58,25 @@
         "audio/es/verbs/es_audio_to_speak/audio_vosotros_hablasteis_f.mp3",
         "audio/es/verbs/es_audio_to_speak/audio_ellos_ellas_hablaron_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_speak/ex_yo_hable_aleman_m.mp3",
+        "audio/es/verbs/es_audio_to_speak/ex_tu_hablaste_ingles_m.mp3",
+        "audio/es/verbs/es_audio_to_speak/ex_el_hablo_frances_m.mp3",
+        "audio/es/verbs/es_audio_to_speak/ex_nosotros_hablamos_juntos_m.mp3",
+        "audio/es/verbs/es_audio_to_speak/ex_vosotros_hablasteis_espanol_m.mp3",
+        "audio/es/verbs/es_audio_to_speak/ex_ellos_hablaron_italiano_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_speak/ex_yo_hable_aleman_f.mp3",
+        "audio/es/verbs/es_audio_to_speak/ex_tu_hablaste_ingles_f.mp3",
+        "audio/es/verbs/es_audio_to_speak/ex_el_hablo_frances_f.mp3",
+        "audio/es/verbs/es_audio_to_speak/ex_nosotros_hablamos_juntos_f.mp3",
+        "audio/es/verbs/es_audio_to_speak/ex_vosotros_hablasteis_espanol_f.mp3",
+        "audio/es/verbs/es_audio_to_speak/ex_ellos_hablaron_italiano_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/es/verbs/es_audio_to_speak/audio_vosotros_hablais_f.mp3",
         "audio/es/verbs/es_audio_to_speak/audio_ellos_ellas_hablan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_speak/ex_yo_hablo_aleman_m.mp3",
+        "audio/es/verbs/es_audio_to_speak/ex_tu_hablas_ingles_m.mp3",
+        "audio/es/verbs/es_audio_to_speak/ex_el_habla_frances_m.mp3",
+        "audio/es/verbs/es_audio_to_speak/ex_nosotros_hablamos_juntos_m.mp3",
+        "audio/es/verbs/es_audio_to_speak/ex_vosotros_hablais_espanol_m.mp3",
+        "audio/es/verbs/es_audio_to_speak/ex_ellos_hablan_italiano_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_speak/ex_yo_hablo_aleman_f.mp3",
+        "audio/es/verbs/es_audio_to_speak/ex_tu_hablas_ingles_f.mp3",
+        "audio/es/verbs/es_audio_to_speak/ex_el_habla_frances_f.mp3",
+        "audio/es/verbs/es_audio_to_speak/ex_nosotros_hablamos_juntos_f.mp3",
+        "audio/es/verbs/es_audio_to_speak/ex_vosotros_hablais_espanol_f.mp3",
+        "audio/es/verbs/es_audio_to_speak/ex_ellos_hablan_italiano_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/es/verbs/es_audio_to_speak/audio_vosotros_hablareis_f.mp3",
         "audio/es/verbs/es_audio_to_speak/audio_ellos_ellas_hablaran_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_speak/ex_yo_hablare_aleman_m.mp3",
+        "audio/es/verbs/es_audio_to_speak/ex_tu_hablaras_ingles_m.mp3",
+        "audio/es/verbs/es_audio_to_speak/ex_el_hablara_frances_m.mp3",
+        "audio/es/verbs/es_audio_to_speak/ex_nosotros_hablaremos_juntos_m.mp3",
+        "audio/es/verbs/es_audio_to_speak/ex_vosotros_hablareis_espanol_m.mp3",
+        "audio/es/verbs/es_audio_to_speak/ex_ellos_hablaran_italiano_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_speak/ex_yo_hablare_aleman_f.mp3",
+        "audio/es/verbs/es_audio_to_speak/ex_tu_hablaras_ingles_f.mp3",
+        "audio/es/verbs/es_audio_to_speak/ex_el_hablara_frances_f.mp3",
+        "audio/es/verbs/es_audio_to_speak/ex_nosotros_hablaremos_juntos_f.mp3",
+        "audio/es/verbs/es_audio_to_speak/ex_vosotros_hablareis_espanol_f.mp3",
+        "audio/es/verbs/es_audio_to_speak/ex_ellos_hablaran_italiano_f.mp3"
+      ]
+    }
   }
 }

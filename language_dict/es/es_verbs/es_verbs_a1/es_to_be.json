@@ -58,7 +58,25 @@
         "audio/es/verbs/es_audio_to_be/audio_vosotros_vosotras_erais_f.mp3",
         "audio/es/verbs/es_audio_to_be/audio_ellos_ellas_ustedes_eran_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_be/ex_yo_estaba_en_el_parque_m.mp3",
+        "audio/es/verbs/es_audio_to_be/ex_tu_estabas_cansado_m.mp3",
+        "audio/es/verbs/es_audio_to_be/ex_el_estaba_feliz_m.mp3",
+        "audio/es/verbs/es_audio_to_be/ex_nosotros_estabamos_en_casa_m.mp3",
+        "audio/es/verbs/es_audio_to_be/ex_vosotros_estabais_tarde_m.mp3",
+        "audio/es/verbs/es_audio_to_be/ex_ellos_eran_amables_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_be/ex_yo_estaba_en_el_parque_f.mp3",
+        "audio/es/verbs/es_audio_to_be/ex_tu_estabas_cansado_f.mp3",
+        "audio/es/verbs/es_audio_to_be/ex_el_estaba_feliz_f.mp3",
+        "audio/es/verbs/es_audio_to_be/ex_nosotros_estabamos_en_casa_f.mp3",
+        "audio/es/verbs/es_audio_to_be/ex_vosotros_estabais_tarde_f.mp3",
+        "audio/es/verbs/es_audio_to_be/ex_ellos_eran_amables_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/es/verbs/es_audio_to_be/audio_vosotros_vosotras_sois_f.mp3",
         "audio/es/verbs/es_audio_to_be/audio_ellos_ellas_ustedes_son_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_be/ex_yo_estoy_cansado_m.mp3",
+        "audio/es/verbs/es_audio_to_be/ex_tu_eres_amable_m.mp3",
+        "audio/es/verbs/es_audio_to_be/ex_el_esta_feliz_m.mp3",
+        "audio/es/verbs/es_audio_to_be/ex_nosotros_estamos_en_casa_m.mp3",
+        "audio/es/verbs/es_audio_to_be/ex_vosotros_estais_tarde_m.mp3",
+        "audio/es/verbs/es_audio_to_be/ex_ellos_son_amables_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_be/ex_yo_estoy_cansado_f.mp3",
+        "audio/es/verbs/es_audio_to_be/ex_tu_eres_amable_f.mp3",
+        "audio/es/verbs/es_audio_to_be/ex_el_esta_feliz_f.mp3",
+        "audio/es/verbs/es_audio_to_be/ex_nosotros_estamos_en_casa_f.mp3",
+        "audio/es/verbs/es_audio_to_be/ex_vosotros_estais_tarde_f.mp3",
+        "audio/es/verbs/es_audio_to_be/ex_ellos_son_amables_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/es/verbs/es_audio_to_be/audio_vosotros_vosotras_sereis_f.mp3",
         "audio/es/verbs/es_audio_to_be/audio_ellos_ellas_ustedes_seran_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_be/ex_yo_estare_alli_m.mp3",
+        "audio/es/verbs/es_audio_to_be/ex_tu_seras_feliz_m.mp3",
+        "audio/es/verbs/es_audio_to_be/ex_el_estara_aqui_m.mp3",
+        "audio/es/verbs/es_audio_to_be/ex_nosotros_estaremos_alli_m.mp3",
+        "audio/es/verbs/es_audio_to_be/ex_vosotros_estareis_tarde_m.mp3",
+        "audio/es/verbs/es_audio_to_be/ex_ellos_estaran_listos_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_be/ex_yo_estare_alli_f.mp3",
+        "audio/es/verbs/es_audio_to_be/ex_tu_seras_feliz_f.mp3",
+        "audio/es/verbs/es_audio_to_be/ex_el_estara_aqui_f.mp3",
+        "audio/es/verbs/es_audio_to_be/ex_nosotros_estaremos_alli_f.mp3",
+        "audio/es/verbs/es_audio_to_be/ex_vosotros_estareis_tarde_f.mp3",
+        "audio/es/verbs/es_audio_to_be/ex_ellos_estaran_listos_f.mp3"
+      ]
+    }
   }
 }

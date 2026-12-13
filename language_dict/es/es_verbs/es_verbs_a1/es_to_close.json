@@ -58,7 +58,25 @@
         "audio/es/verbs/es_audio_to_close/audio_vosotros_cerrasteis_f.mp3",
         "audio/es/verbs/es_audio_to_close/audio_ellos_ellas_cerraron_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_close/ex_yo_cerre_la_puerta_m.mp3",
+        "audio/es/verbs/es_audio_to_close/ex_tu_cerraste_la_ventana_m.mp3",
+        "audio/es/verbs/es_audio_to_close/ex_el_cerro_la_caja_m.mp3",
+        "audio/es/verbs/es_audio_to_close/ex_nosotros_cerramos_el_paquete_m.mp3",
+        "audio/es/verbs/es_audio_to_close/ex_vosotros_cerrasteis_las_puertas_m.mp3",
+        "audio/es/verbs/es_audio_to_close/ex_ellos_cerraron_las_ventanas_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_close/ex_yo_cerre_la_puerta_f.mp3",
+        "audio/es/verbs/es_audio_to_close/ex_tu_cerraste_la_ventana_f.mp3",
+        "audio/es/verbs/es_audio_to_close/ex_el_cerro_la_caja_f.mp3",
+        "audio/es/verbs/es_audio_to_close/ex_nosotros_cerramos_el_paquete_f.mp3",
+        "audio/es/verbs/es_audio_to_close/ex_vosotros_cerrasteis_las_puertas_f.mp3",
+        "audio/es/verbs/es_audio_to_close/ex_ellos_cerraron_las_ventanas_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/es/verbs/es_audio_to_close/audio_vosotros_cerrais_f.mp3",
         "audio/es/verbs/es_audio_to_close/audio_ellos_ellas_cierran_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_close/ex_yo_cierro_la_puerta_m.mp3",
+        "audio/es/verbs/es_audio_to_close/ex_tu_cierras_la_ventana_m.mp3",
+        "audio/es/verbs/es_audio_to_close/ex_el_cierra_la_caja_m.mp3",
+        "audio/es/verbs/es_audio_to_close/ex_nosotros_cerramos_el_paquete_m.mp3",
+        "audio/es/verbs/es_audio_to_close/ex_vosotros_cerrais_las_puertas_m.mp3",
+        "audio/es/verbs/es_audio_to_close/ex_ellos_cierran_las_ventanas_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_close/ex_yo_cierro_la_puerta_f.mp3",
+        "audio/es/verbs/es_audio_to_close/ex_tu_cierras_la_ventana_f.mp3",
+        "audio/es/verbs/es_audio_to_close/ex_el_cierra_la_caja_f.mp3",
+        "audio/es/verbs/es_audio_to_close/ex_nosotros_cerramos_el_paquete_f.mp3",
+        "audio/es/verbs/es_audio_to_close/ex_vosotros_cerrais_las_puertas_f.mp3",
+        "audio/es/verbs/es_audio_to_close/ex_ellos_cierran_las_ventanas_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/es/verbs/es_audio_to_close/audio_vosotros_cerrareis_f.mp3",
         "audio/es/verbs/es_audio_to_close/audio_ellos_ellas_cerraran_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_close/ex_yo_cerrare_la_puerta_m.mp3",
+        "audio/es/verbs/es_audio_to_close/ex_tu_cerraras_la_ventana_m.mp3",
+        "audio/es/verbs/es_audio_to_close/ex_el_cerrara_la_caja_m.mp3",
+        "audio/es/verbs/es_audio_to_close/ex_nosotros_cerraremos_el_paquete_m.mp3",
+        "audio/es/verbs/es_audio_to_close/ex_vosotros_cerrareis_las_puertas_m.mp3",
+        "audio/es/verbs/es_audio_to_close/ex_ellos_cerraran_las_ventanas_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_close/ex_yo_cerrare_la_puerta_f.mp3",
+        "audio/es/verbs/es_audio_to_close/ex_tu_cerraras_la_ventana_f.mp3",
+        "audio/es/verbs/es_audio_to_close/ex_el_cerrara_la_caja_f.mp3",
+        "audio/es/verbs/es_audio_to_close/ex_nosotros_cerraremos_el_paquete_f.mp3",
+        "audio/es/verbs/es_audio_to_close/ex_vosotros_cerrareis_las_puertas_f.mp3",
+        "audio/es/verbs/es_audio_to_close/ex_ellos_cerraran_las_ventanas_f.mp3"
+      ]
+    }
   }
 }

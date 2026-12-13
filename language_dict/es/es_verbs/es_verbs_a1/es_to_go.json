@@ -58,7 +58,25 @@
         "audio/es/verbs/es_audio_to_go/audio_vosotros_fuisteis_f.mp3",
         "audio/es/verbs/es_audio_to_go/audio_ellos_ellas_fueron_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_go/ex_yo_fui_al_parque_m.mp3",
+        "audio/es/verbs/es_audio_to_go/ex_tu_fuiste_a_casa_m.mp3",
+        "audio/es/verbs/es_audio_to_go/ex_el_fue_a_la_escuela_m.mp3",
+        "audio/es/verbs/es_audio_to_go/ex_nosotros_fuimos_de_compras_m.mp3",
+        "audio/es/verbs/es_audio_to_go/ex_vosotros_fuisteis_al_cine_m.mp3",
+        "audio/es/verbs/es_audio_to_go/ex_ellos_fueron_a_la_fiesta_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_go/ex_yo_fui_al_parque_f.mp3",
+        "audio/es/verbs/es_audio_to_go/ex_tu_fuiste_a_casa_f.mp3",
+        "audio/es/verbs/es_audio_to_go/ex_el_fue_a_la_escuela_f.mp3",
+        "audio/es/verbs/es_audio_to_go/ex_nosotros_fuimos_de_compras_f.mp3",
+        "audio/es/verbs/es_audio_to_go/ex_vosotros_fuisteis_al_cine_f.mp3",
+        "audio/es/verbs/es_audio_to_go/ex_ellos_fueron_a_la_fiesta_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/es/verbs/es_audio_to_go/audio_vosotros_vais_f.mp3",
         "audio/es/verbs/es_audio_to_go/audio_ellos_ellas_van_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_go/ex_yo_voy_a_la_escuela_m.mp3",
+        "audio/es/verbs/es_audio_to_go/ex_tu_vas_a_casa_m.mp3",
+        "audio/es/verbs/es_audio_to_go/ex_el_va_al_trabajo_m.mp3",
+        "audio/es/verbs/es_audio_to_go/ex_nosotros_vamos_de_compras_m.mp3",
+        "audio/es/verbs/es_audio_to_go/ex_vosotros_vais_al_cine_m.mp3",
+        "audio/es/verbs/es_audio_to_go/ex_ellos_van_a_la_fiesta_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_go/ex_yo_voy_a_la_escuela_f.mp3",
+        "audio/es/verbs/es_audio_to_go/ex_tu_vas_a_casa_f.mp3",
+        "audio/es/verbs/es_audio_to_go/ex_el_va_al_trabajo_f.mp3",
+        "audio/es/verbs/es_audio_to_go/ex_nosotros_vamos_de_compras_f.mp3",
+        "audio/es/verbs/es_audio_to_go/ex_vosotros_vais_al_cine_f.mp3",
+        "audio/es/verbs/es_audio_to_go/ex_ellos_van_a_la_fiesta_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/es/verbs/es_audio_to_go/audio_vosotros_ireis_f.mp3",
         "audio/es/verbs/es_audio_to_go/audio_ellos_ellas_iran_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_go/ex_yo_ire_a_la_escuela_m.mp3",
+        "audio/es/verbs/es_audio_to_go/ex_tu_iras_a_casa_m.mp3",
+        "audio/es/verbs/es_audio_to_go/ex_el_ira_al_trabajo_m.mp3",
+        "audio/es/verbs/es_audio_to_go/ex_nosotros_iremos_de_compras_m.mp3",
+        "audio/es/verbs/es_audio_to_go/ex_vosotros_ireis_al_cine_m.mp3",
+        "audio/es/verbs/es_audio_to_go/ex_ellos_iran_a_la_fiesta_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_go/ex_yo_ire_a_la_escuela_f.mp3",
+        "audio/es/verbs/es_audio_to_go/ex_tu_iras_a_casa_f.mp3",
+        "audio/es/verbs/es_audio_to_go/ex_el_ira_al_trabajo_f.mp3",
+        "audio/es/verbs/es_audio_to_go/ex_nosotros_iremos_de_compras_f.mp3",
+        "audio/es/verbs/es_audio_to_go/ex_vosotros_ireis_al_cine_f.mp3",
+        "audio/es/verbs/es_audio_to_go/ex_ellos_iran_a_la_fiesta_f.mp3"
+      ]
+    }
   }
 }

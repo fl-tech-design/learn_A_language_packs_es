@@ -58,7 +58,25 @@
         "audio/es/verbs/es_audio_to_be_allowed_to/audio_vosotros_podiais_f.mp3",
         "audio/es/verbs/es_audio_to_be_allowed_to/audio_ellos_ellas_ustedes_podian_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_yo_podia_ir_m.mp3",
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_tu_podias_quedarte_m.mp3",
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_el_podia_jugar_m.mp3",
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_nosotros_podiamos_ir_m.mp3",
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_vosotros_podiais_hablar_m.mp3",
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_ellos_podian_reir_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_yo_podia_ir_f.mp3",
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_tu_podias_quedarte_f.mp3",
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_el_podia_jugar_f.mp3",
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_nosotros_podiamos_ir_f.mp3",
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_vosotros_podiais_hablar_f.mp3",
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_ellos_podian_reir_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/es/verbs/es_audio_to_be_allowed_to/audio_vosotros_podeis_f.mp3",
         "audio/es/verbs/es_audio_to_be_allowed_to/audio_ellos_ellas_ustedes_pueden_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_yo_puedo_ir_m.mp3",
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_tu_puedes_quedarte_m.mp3",
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_el_puede_jugar_m.mp3",
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_nosotros_podemos_ir_m.mp3",
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_vosotros_podeis_hablar_m.mp3",
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_ellos_pueden_reir_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_yo_puedo_ir_f.mp3",
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_tu_puedes_quedarte_f.mp3",
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_el_puede_jugar_f.mp3",
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_nosotros_podemos_ir_f.mp3",
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_vosotros_podeis_hablar_f.mp3",
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_ellos_pueden_reir_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/es/verbs/es_audio_to_be_allowed_to/audio_vosotros_podreis_f.mp3",
         "audio/es/verbs/es_audio_to_be_allowed_to/audio_ellos_ellas_ustedes_podran_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_yo_podre_ir_m.mp3",
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_tu_podras_quedarte_m.mp3",
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_el_podra_jugar_m.mp3",
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_nosotros_podremos_ir_m.mp3",
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_vosotros_podreis_hablar_m.mp3",
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_ellos_podran_reir_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_yo_podre_ir_f.mp3",
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_tu_podras_quedarte_f.mp3",
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_el_podra_jugar_f.mp3",
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_nosotros_podremos_ir_f.mp3",
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_vosotros_podreis_hablar_f.mp3",
+        "audio/es/verbs/es_audio_to_be_allowed_to/ex_ellos_podran_reir_f.mp3"
+      ]
+    }
   }
 }

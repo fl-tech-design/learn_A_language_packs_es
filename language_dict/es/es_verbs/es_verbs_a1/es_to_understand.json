@@ -58,7 +58,25 @@
         "audio/es/verbs/es_audio_to_understand/audio_vosotros_entendisteis_f.mp3",
         "audio/es/verbs/es_audio_to_understand/audio_ellos_ellas_entendieron_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_understand/ex_yo_entendi_la_pregunta_m.mp3",
+        "audio/es/verbs/es_audio_to_understand/ex_tu_entendiste_el_problema_m.mp3",
+        "audio/es/verbs/es_audio_to_understand/ex_el_entendio_la_situacion_m.mp3",
+        "audio/es/verbs/es_audio_to_understand/ex_nosotros_entendimos_el_plan_m.mp3",
+        "audio/es/verbs/es_audio_to_understand/ex_vosotros_entendisteis_la_tarea_m.mp3",
+        "audio/es/verbs/es_audio_to_understand/ex_ellos_entendieron_las_reglas_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_understand/ex_yo_entendi_la_pregunta_f.mp3",
+        "audio/es/verbs/es_audio_to_understand/ex_tu_entendiste_el_problema_f.mp3",
+        "audio/es/verbs/es_audio_to_understand/ex_el_entendio_la_situacion_f.mp3",
+        "audio/es/verbs/es_audio_to_understand/ex_nosotros_entendimos_el_plan_f.mp3",
+        "audio/es/verbs/es_audio_to_understand/ex_vosotros_entendisteis_la_tarea_f.mp3",
+        "audio/es/verbs/es_audio_to_understand/ex_ellos_entendieron_las_reglas_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/es/verbs/es_audio_to_understand/audio_vosotros_entendeis_f.mp3",
         "audio/es/verbs/es_audio_to_understand/audio_ellos_ellas_entienden_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_understand/ex_yo_entiendo_la_pregunta_m.mp3",
+        "audio/es/verbs/es_audio_to_understand/ex_tu_entiendes_el_problema_m.mp3",
+        "audio/es/verbs/es_audio_to_understand/ex_el_entiende_la_situacion_m.mp3",
+        "audio/es/verbs/es_audio_to_understand/ex_nosotros_entendemos_el_plan_m.mp3",
+        "audio/es/verbs/es_audio_to_understand/ex_vosotros_entendeis_la_tarea_m.mp3",
+        "audio/es/verbs/es_audio_to_understand/ex_ellos_entienden_las_reglas_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_understand/ex_yo_entiendo_la_pregunta_f.mp3",
+        "audio/es/verbs/es_audio_to_understand/ex_tu_entiendes_el_problema_f.mp3",
+        "audio/es/verbs/es_audio_to_understand/ex_el_entiende_la_situacion_f.mp3",
+        "audio/es/verbs/es_audio_to_understand/ex_nosotros_entendemos_el_plan_f.mp3",
+        "audio/es/verbs/es_audio_to_understand/ex_vosotros_entendeis_la_tarea_f.mp3",
+        "audio/es/verbs/es_audio_to_understand/ex_ellos_entienden_las_reglas_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/es/verbs/es_audio_to_understand/audio_vosotros_entendereis_f.mp3",
         "audio/es/verbs/es_audio_to_understand/audio_ellos_ellas_entenderan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_understand/ex_yo_entendere_la_pregunta_m.mp3",
+        "audio/es/verbs/es_audio_to_understand/ex_tu_entenderas_el_problema_m.mp3",
+        "audio/es/verbs/es_audio_to_understand/ex_el_entendera_la_situacion_m.mp3",
+        "audio/es/verbs/es_audio_to_understand/ex_nosotros_entenderemos_el_plan_m.mp3",
+        "audio/es/verbs/es_audio_to_understand/ex_vosotros_entendereis_la_tarea_m.mp3",
+        "audio/es/verbs/es_audio_to_understand/ex_ellos_entenderan_las_reglas_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_understand/ex_yo_entendere_la_pregunta_f.mp3",
+        "audio/es/verbs/es_audio_to_understand/ex_tu_entenderas_el_problema_f.mp3",
+        "audio/es/verbs/es_audio_to_understand/ex_el_entendera_la_situacion_f.mp3",
+        "audio/es/verbs/es_audio_to_understand/ex_nosotros_entenderemos_el_plan_f.mp3",
+        "audio/es/verbs/es_audio_to_understand/ex_vosotros_entendereis_la_tarea_f.mp3",
+        "audio/es/verbs/es_audio_to_understand/ex_ellos_entenderan_las_reglas_f.mp3"
+      ]
+    }
   }
 }

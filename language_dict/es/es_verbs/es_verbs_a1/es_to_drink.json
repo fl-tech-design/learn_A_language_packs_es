@@ -58,7 +58,25 @@
         "audio/es/verbs/es_audio_to_drink/audio_vosotros_vosotras_bebisteis_f.mp3",
         "audio/es/verbs/es_audio_to_drink/audio_ellos_ellas_ustedes_bebieron_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_drink/ex_yo_bebi_agua_m.mp3",
+        "audio/es/verbs/es_audio_to_drink/ex_tu_bebiste_cafe_m.mp3",
+        "audio/es/verbs/es_audio_to_drink/ex_el_bebio_te_m.mp3",
+        "audio/es/verbs/es_audio_to_drink/ex_nosotros_bebimos_cerveza_m.mp3",
+        "audio/es/verbs/es_audio_to_drink/ex_vosotros_bebisteis_vino_m.mp3",
+        "audio/es/verbs/es_audio_to_drink/ex_ellos_bebieron_zumo_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_drink/ex_yo_bebi_agua_f.mp3",
+        "audio/es/verbs/es_audio_to_drink/ex_tu_bebiste_cafe_f.mp3",
+        "audio/es/verbs/es_audio_to_drink/ex_el_bebio_te_f.mp3",
+        "audio/es/verbs/es_audio_to_drink/ex_nosotros_bebimos_cerveza_f.mp3",
+        "audio/es/verbs/es_audio_to_drink/ex_vosotros_bebisteis_vino_f.mp3",
+        "audio/es/verbs/es_audio_to_drink/ex_ellos_bebieron_zumo_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/es/verbs/es_audio_to_drink/audio_vosotros_vosotras_bebeis_f.mp3",
         "audio/es/verbs/es_audio_to_drink/audio_ellos_ellas_ustedes_beben_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_drink/ex_yo_bebo_agua_m.mp3",
+        "audio/es/verbs/es_audio_to_drink/ex_tu_bebes_cafe_m.mp3",
+        "audio/es/verbs/es_audio_to_drink/ex_el_bebe_te_m.mp3",
+        "audio/es/verbs/es_audio_to_drink/ex_nosotros_bebemos_cerveza_m.mp3",
+        "audio/es/verbs/es_audio_to_drink/ex_vosotros_bebeis_vino_m.mp3",
+        "audio/es/verbs/es_audio_to_drink/ex_ellos_beben_zumo_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_drink/ex_yo_bebo_agua_f.mp3",
+        "audio/es/verbs/es_audio_to_drink/ex_tu_bebes_cafe_f.mp3",
+        "audio/es/verbs/es_audio_to_drink/ex_el_bebe_te_f.mp3",
+        "audio/es/verbs/es_audio_to_drink/ex_nosotros_bebemos_cerveza_f.mp3",
+        "audio/es/verbs/es_audio_to_drink/ex_vosotros_bebeis_vino_f.mp3",
+        "audio/es/verbs/es_audio_to_drink/ex_ellos_beben_zumo_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/es/verbs/es_audio_to_drink/audio_vosotros_vosotras_bebereis_f.mp3",
         "audio/es/verbs/es_audio_to_drink/audio_ellos_ellas_ustedes_beberan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_drink/ex_yo_bebere_agua_m.mp3",
+        "audio/es/verbs/es_audio_to_drink/ex_tu_beberas_cafe_m.mp3",
+        "audio/es/verbs/es_audio_to_drink/ex_el_bebera_te_m.mp3",
+        "audio/es/verbs/es_audio_to_drink/ex_nosotros_beberemos_cerveza_m.mp3",
+        "audio/es/verbs/es_audio_to_drink/ex_vosotros_bebereis_vino_m.mp3",
+        "audio/es/verbs/es_audio_to_drink/ex_ellos_beberan_zumo_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_drink/ex_yo_bebere_agua_f.mp3",
+        "audio/es/verbs/es_audio_to_drink/ex_tu_beberas_cafe_f.mp3",
+        "audio/es/verbs/es_audio_to_drink/ex_el_bebera_te_f.mp3",
+        "audio/es/verbs/es_audio_to_drink/ex_nosotros_beberemos_cerveza_f.mp3",
+        "audio/es/verbs/es_audio_to_drink/ex_vosotros_bebereis_vino_f.mp3",
+        "audio/es/verbs/es_audio_to_drink/ex_ellos_beberan_zumo_f.mp3"
+      ]
+    }
   }
 }

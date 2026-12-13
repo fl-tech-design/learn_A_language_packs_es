@@ -58,7 +58,25 @@
         "audio/es/verbs/es_audio_to_see/audio_vosotros_visteis_f.mp3",
         "audio/es/verbs/es_audio_to_see/audio_ellos_ellas_vieron_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_see/ex_yo_vi_una_pelicula_m.mp3",
+        "audio/es/verbs/es_audio_to_see/ex_tu_viste_un_coche_m.mp3",
+        "audio/es/verbs/es_audio_to_see/ex_el_vio_un_perro_m.mp3",
+        "audio/es/verbs/es_audio_to_see/ex_nosotros_vimos_una_casa_m.mp3",
+        "audio/es/verbs/es_audio_to_see/ex_vosotros_visteis_un_arbol_m.mp3",
+        "audio/es/verbs/es_audio_to_see/ex_ellos_vieron_un_pajaro_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_see/ex_yo_vi_una_pelicula_f.mp3",
+        "audio/es/verbs/es_audio_to_see/ex_tu_viste_un_coche_f.mp3",
+        "audio/es/verbs/es_audio_to_see/ex_el_vio_un_perro_f.mp3",
+        "audio/es/verbs/es_audio_to_see/ex_nosotros_vimos_una_casa_f.mp3",
+        "audio/es/verbs/es_audio_to_see/ex_vosotros_visteis_un_arbol_f.mp3",
+        "audio/es/verbs/es_audio_to_see/ex_ellos_vieron_un_pajaro_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/es/verbs/es_audio_to_see/audio_vosotros_veis_f.mp3",
         "audio/es/verbs/es_audio_to_see/audio_ellos_ellas_ven_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_see/ex_yo_veo_una_pelicula_m.mp3",
+        "audio/es/verbs/es_audio_to_see/ex_tu_ves_un_coche_m.mp3",
+        "audio/es/verbs/es_audio_to_see/ex_el_ve_un_perro_m.mp3",
+        "audio/es/verbs/es_audio_to_see/ex_nosotros_vemos_una_casa_m.mp3",
+        "audio/es/verbs/es_audio_to_see/ex_vosotros_veis_un_arbol_m.mp3",
+        "audio/es/verbs/es_audio_to_see/ex_ellos_ven_un_pajaro_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_see/ex_yo_veo_una_pelicula_f.mp3",
+        "audio/es/verbs/es_audio_to_see/ex_tu_ves_un_coche_f.mp3",
+        "audio/es/verbs/es_audio_to_see/ex_el_ve_un_perro_f.mp3",
+        "audio/es/verbs/es_audio_to_see/ex_nosotros_vemos_una_casa_f.mp3",
+        "audio/es/verbs/es_audio_to_see/ex_vosotros_veis_un_arbol_f.mp3",
+        "audio/es/verbs/es_audio_to_see/ex_ellos_ven_un_pajaro_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/es/verbs/es_audio_to_see/audio_vosotros_vereis_f.mp3",
         "audio/es/verbs/es_audio_to_see/audio_ellos_ellas_veran_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_see/ex_yo_vere_una_pelicula_m.mp3",
+        "audio/es/verbs/es_audio_to_see/ex_tu_veras_un_coche_m.mp3",
+        "audio/es/verbs/es_audio_to_see/ex_el_vera_un_perro_m.mp3",
+        "audio/es/verbs/es_audio_to_see/ex_nosotros_veremos_una_casa_m.mp3",
+        "audio/es/verbs/es_audio_to_see/ex_vosotros_vereis_un_arbol_m.mp3",
+        "audio/es/verbs/es_audio_to_see/ex_ellos_veran_un_pajaro_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_see/ex_yo_vere_una_pelicula_f.mp3",
+        "audio/es/verbs/es_audio_to_see/ex_tu_veras_un_coche_f.mp3",
+        "audio/es/verbs/es_audio_to_see/ex_el_vera_un_perro_f.mp3",
+        "audio/es/verbs/es_audio_to_see/ex_nosotros_veremos_una_casa_f.mp3",
+        "audio/es/verbs/es_audio_to_see/ex_vosotros_vereis_un_arbol_f.mp3",
+        "audio/es/verbs/es_audio_to_see/ex_ellos_veran_un_pajaro_f.mp3"
+      ]
+    }
   }
 }

@@ -58,7 +58,25 @@
         "audio/es/verbs/es_audio_to_need/audio_vosotros_necesitabais_f.mp3",
         "audio/es/verbs/es_audio_to_need/audio_ellos_ellas_necesitaban_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_need/ex_necesitaba_ayuda_m.mp3",
+        "audio/es/verbs/es_audio_to_need/ex_necesitabas_tiempo_m.mp3",
+        "audio/es/verbs/es_audio_to_need/ex_el_necesitaba_dinero_m.mp3",
+        "audio/es/verbs/es_audio_to_need/ex_necesitabamos_apoyo_m.mp3",
+        "audio/es/verbs/es_audio_to_need/ex_necesitabais_consejos_m.mp3",
+        "audio/es/verbs/es_audio_to_need/ex_necesitaban_tranquilidad_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_need/ex_necesitaba_ayuda_f.mp3",
+        "audio/es/verbs/es_audio_to_need/ex_necesitabas_tiempo_f.mp3",
+        "audio/es/verbs/es_audio_to_need/ex_el_necesitaba_dinero_f.mp3",
+        "audio/es/verbs/es_audio_to_need/ex_necesitabamos_apoyo_f.mp3",
+        "audio/es/verbs/es_audio_to_need/ex_necesitabais_consejos_f.mp3",
+        "audio/es/verbs/es_audio_to_need/ex_necesitaban_tranquilidad_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/es/verbs/es_audio_to_need/audio_vosotros_necesitais_f.mp3",
         "audio/es/verbs/es_audio_to_need/audio_ellos_ellas_necesitan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_need/ex_necesito_ayuda_m.mp3",
+        "audio/es/verbs/es_audio_to_need/ex_necesitas_tiempo_m.mp3",
+        "audio/es/verbs/es_audio_to_need/ex_el_necesita_dinero_m.mp3",
+        "audio/es/verbs/es_audio_to_need/ex_necesitamos_apoyo_m.mp3",
+        "audio/es/verbs/es_audio_to_need/ex_necesitais_consejos_m.mp3",
+        "audio/es/verbs/es_audio_to_need/ex_necesitan_tranquilidad_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_need/ex_necesito_ayuda_f.mp3",
+        "audio/es/verbs/es_audio_to_need/ex_necesitas_tiempo_f.mp3",
+        "audio/es/verbs/es_audio_to_need/ex_el_necesita_dinero_f.mp3",
+        "audio/es/verbs/es_audio_to_need/ex_necesitamos_apoyo_f.mp3",
+        "audio/es/verbs/es_audio_to_need/ex_necesitais_consejos_f.mp3",
+        "audio/es/verbs/es_audio_to_need/ex_necesitan_tranquilidad_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/es/verbs/es_audio_to_need/audio_vosotros_necesitareis_f.mp3",
         "audio/es/verbs/es_audio_to_need/audio_ellos_ellas_necesitaran_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_need/ex_necesitare_ayuda_m.mp3",
+        "audio/es/verbs/es_audio_to_need/ex_necesitaras_tiempo_m.mp3",
+        "audio/es/verbs/es_audio_to_need/ex_el_necesitara_dinero_m.mp3",
+        "audio/es/verbs/es_audio_to_need/ex_necesitaremos_apoyo_m.mp3",
+        "audio/es/verbs/es_audio_to_need/ex_necesitareis_consejos_m.mp3",
+        "audio/es/verbs/es_audio_to_need/ex_necesitaran_tranquilidad_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_need/ex_necesitare_ayuda_f.mp3",
+        "audio/es/verbs/es_audio_to_need/ex_necesitaras_tiempo_f.mp3",
+        "audio/es/verbs/es_audio_to_need/ex_el_necesitara_dinero_f.mp3",
+        "audio/es/verbs/es_audio_to_need/ex_necesitaremos_apoyo_f.mp3",
+        "audio/es/verbs/es_audio_to_need/ex_necesitareis_consejos_f.mp3",
+        "audio/es/verbs/es_audio_to_need/ex_necesitaran_tranquilidad_f.mp3"
+      ]
+    }
   }
 }

@@ -58,7 +58,25 @@
         "audio/es/verbs/es_audio_to_begin/audio_vosotros_empezasteis_f.mp3",
         "audio/es/verbs/es_audio_to_begin/audio_ellos_ellas_ustedes_empezaron_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_begin/ex_yo_empece_el_proyecto_m.mp3",
+        "audio/es/verbs/es_audio_to_begin/ex_tu_empezaste_la_reunion_m.mp3",
+        "audio/es/verbs/es_audio_to_begin/ex_el_empezo_la_carrera_m.mp3",
+        "audio/es/verbs/es_audio_to_begin/ex_nosotros_empezamos_la_fiesta_m.mp3",
+        "audio/es/verbs/es_audio_to_begin/ex_vosotros_empezasteis_el_juego_m.mp3",
+        "audio/es/verbs/es_audio_to_begin/ex_ellos_empezaron_el_concierto_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_begin/ex_yo_empece_el_proyecto_f.mp3",
+        "audio/es/verbs/es_audio_to_begin/ex_tu_empezaste_la_reunion_f.mp3",
+        "audio/es/verbs/es_audio_to_begin/ex_el_empezo_la_carrera_f.mp3",
+        "audio/es/verbs/es_audio_to_begin/ex_nosotros_empezamos_la_fiesta_f.mp3",
+        "audio/es/verbs/es_audio_to_begin/ex_vosotros_empezasteis_el_juego_f.mp3",
+        "audio/es/verbs/es_audio_to_begin/ex_ellos_empezaron_el_concierto_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/es/verbs/es_audio_to_begin/audio_vosotros_empezais_f.mp3",
         "audio/es/verbs/es_audio_to_begin/audio_ellos_ellas_ustedes_empiezan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_begin/ex_yo_empiezo_el_proyecto_m.mp3",
+        "audio/es/verbs/es_audio_to_begin/ex_tu_empiezas_la_reunion_m.mp3",
+        "audio/es/verbs/es_audio_to_begin/ex_el_empieza_la_carrera_m.mp3",
+        "audio/es/verbs/es_audio_to_begin/ex_nosotros_empezamos_la_fiesta_m.mp3",
+        "audio/es/verbs/es_audio_to_begin/ex_vosotros_empezais_el_juego_m.mp3",
+        "audio/es/verbs/es_audio_to_begin/ex_ellos_empiezan_el_concierto_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_begin/ex_yo_empiezo_el_proyecto_f.mp3",
+        "audio/es/verbs/es_audio_to_begin/ex_tu_empiezas_la_reunion_f.mp3",
+        "audio/es/verbs/es_audio_to_begin/ex_el_empieza_la_carrera_f.mp3",
+        "audio/es/verbs/es_audio_to_begin/ex_nosotros_empezamos_la_fiesta_f.mp3",
+        "audio/es/verbs/es_audio_to_begin/ex_vosotros_empezais_el_juego_f.mp3",
+        "audio/es/verbs/es_audio_to_begin/ex_ellos_empiezan_el_concierto_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/es/verbs/es_audio_to_begin/audio_vosotros_empezareis_f.mp3",
         "audio/es/verbs/es_audio_to_begin/audio_ellos_ellas_ustedes_empezaran_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_begin/ex_yo_empezare_el_proyecto_m.mp3",
+        "audio/es/verbs/es_audio_to_begin/ex_tu_empezaras_la_reunion_m.mp3",
+        "audio/es/verbs/es_audio_to_begin/ex_el_empezara_la_carrera_m.mp3",
+        "audio/es/verbs/es_audio_to_begin/ex_nosotros_empezaremos_la_fiesta_m.mp3",
+        "audio/es/verbs/es_audio_to_begin/ex_vosotros_empezareis_el_juego_m.mp3",
+        "audio/es/verbs/es_audio_to_begin/ex_ellos_empezaran_el_concierto_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_begin/ex_yo_empezare_el_proyecto_f.mp3",
+        "audio/es/verbs/es_audio_to_begin/ex_tu_empezaras_la_reunion_f.mp3",
+        "audio/es/verbs/es_audio_to_begin/ex_el_empezara_la_carrera_f.mp3",
+        "audio/es/verbs/es_audio_to_begin/ex_nosotros_empezaremos_la_fiesta_f.mp3",
+        "audio/es/verbs/es_audio_to_begin/ex_vosotros_empezareis_el_juego_f.mp3",
+        "audio/es/verbs/es_audio_to_begin/ex_ellos_empezaran_el_concierto_f.mp3"
+      ]
+    }
   }
 }

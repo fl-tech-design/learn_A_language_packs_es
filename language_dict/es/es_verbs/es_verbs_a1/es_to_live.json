@@ -58,7 +58,25 @@
         "audio/es/verbs/es_audio_to_live/audio_vosotros_viviais_f.mp3",
         "audio/es/verbs/es_audio_to_live/audio_ellos_ellas_vivian_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_live/ex_yo_vivia_en_berlin_m.mp3",
+        "audio/es/verbs/es_audio_to_live/ex_tu_vivias_en_una_casa_m.mp3",
+        "audio/es/verbs/es_audio_to_live/ex_el_vivia_en_un_piso_m.mp3",
+        "audio/es/verbs/es_audio_to_live/ex_nosotros_viviamos_juntos_m.mp3",
+        "audio/es/verbs/es_audio_to_live/ex_vosotros_viviais_en_la_ciudad_m.mp3",
+        "audio/es/verbs/es_audio_to_live/ex_ellos_vivian_en_un_pueblo_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_live/ex_yo_vivia_en_berlin_f.mp3",
+        "audio/es/verbs/es_audio_to_live/ex_tu_vivias_en_una_casa_f.mp3",
+        "audio/es/verbs/es_audio_to_live/ex_el_vivia_en_un_piso_f.mp3",
+        "audio/es/verbs/es_audio_to_live/ex_nosotros_viviamos_juntos_f.mp3",
+        "audio/es/verbs/es_audio_to_live/ex_vosotros_viviais_en_la_ciudad_f.mp3",
+        "audio/es/verbs/es_audio_to_live/ex_ellos_vivian_en_un_pueblo_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/es/verbs/es_audio_to_live/audio_vosotros_vivis_f.mp3",
         "audio/es/verbs/es_audio_to_live/audio_ellos_ellas_viven_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_live/ex_yo_vivo_en_berlin_m.mp3",
+        "audio/es/verbs/es_audio_to_live/ex_tu_vives_en_una_casa_m.mp3",
+        "audio/es/verbs/es_audio_to_live/ex_el_vive_en_un_piso_m.mp3",
+        "audio/es/verbs/es_audio_to_live/ex_nosotros_vivimos_juntos_m.mp3",
+        "audio/es/verbs/es_audio_to_live/ex_vosotros_vivis_en_la_ciudad_m.mp3",
+        "audio/es/verbs/es_audio_to_live/ex_ellos_viven_en_un_pueblo_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_live/ex_yo_vivo_en_berlin_f.mp3",
+        "audio/es/verbs/es_audio_to_live/ex_tu_vives_en_una_casa_f.mp3",
+        "audio/es/verbs/es_audio_to_live/ex_el_vive_en_un_piso_f.mp3",
+        "audio/es/verbs/es_audio_to_live/ex_nosotros_vivimos_juntos_f.mp3",
+        "audio/es/verbs/es_audio_to_live/ex_vosotros_vivis_en_la_ciudad_f.mp3",
+        "audio/es/verbs/es_audio_to_live/ex_ellos_viven_en_un_pueblo_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/es/verbs/es_audio_to_live/audio_vosotros_vivireis_f.mp3",
         "audio/es/verbs/es_audio_to_live/audio_ellos_ellas_viviran_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_live/ex_yo_vivire_en_berlin_m.mp3",
+        "audio/es/verbs/es_audio_to_live/ex_tu_viviras_en_una_casa_m.mp3",
+        "audio/es/verbs/es_audio_to_live/ex_el_vivira_en_un_piso_m.mp3",
+        "audio/es/verbs/es_audio_to_live/ex_nosotros_viviremos_juntos_m.mp3",
+        "audio/es/verbs/es_audio_to_live/ex_vosotros_vivireis_en_la_ciudad_m.mp3",
+        "audio/es/verbs/es_audio_to_live/ex_ellos_viviran_en_un_pueblo_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_live/ex_yo_vivire_en_berlin_f.mp3",
+        "audio/es/verbs/es_audio_to_live/ex_tu_viviras_en_una_casa_f.mp3",
+        "audio/es/verbs/es_audio_to_live/ex_el_vivira_en_un_piso_f.mp3",
+        "audio/es/verbs/es_audio_to_live/ex_nosotros_viviremos_juntos_f.mp3",
+        "audio/es/verbs/es_audio_to_live/ex_vosotros_vivireis_en_la_ciudad_f.mp3",
+        "audio/es/verbs/es_audio_to_live/ex_ellos_viviran_en_un_pueblo_f.mp3"
+      ]
+    }
   }
 }

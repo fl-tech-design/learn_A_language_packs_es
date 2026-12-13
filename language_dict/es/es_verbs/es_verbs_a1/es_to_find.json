@@ -58,7 +58,25 @@
         "audio/es/verbs/es_audio_to_find/audio_vosotros_encontrasteis_f.mp3",
         "audio/es/verbs/es_audio_to_find/audio_ellos_ellas_encontraron_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_find/ex_encontre_mi_llave_m.mp3",
+        "audio/es/verbs/es_audio_to_find/ex_encontraste_tu_telefono_movil_m.mp3",
+        "audio/es/verbs/es_audio_to_find/ex_el_encontro_su_cartera_m.mp3",
+        "audio/es/verbs/es_audio_to_find/ex_encontramos_la_solucion_m.mp3",
+        "audio/es/verbs/es_audio_to_find/ex_encontrasteis_las_llaves_m.mp3",
+        "audio/es/verbs/es_audio_to_find/ex_ellos_encontraron_al_gato_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_find/ex_encontre_mi_llave_f.mp3",
+        "audio/es/verbs/es_audio_to_find/ex_encontraste_tu_telefono_movil_f.mp3",
+        "audio/es/verbs/es_audio_to_find/ex_el_encontro_su_cartera_f.mp3",
+        "audio/es/verbs/es_audio_to_find/ex_encontramos_la_solucion_f.mp3",
+        "audio/es/verbs/es_audio_to_find/ex_encontrasteis_las_llaves_f.mp3",
+        "audio/es/verbs/es_audio_to_find/ex_ellos_encontraron_al_gato_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/es/verbs/es_audio_to_find/audio_vosotros_encontrais_f.mp3",
         "audio/es/verbs/es_audio_to_find/audio_ellos_ellas_encuentran_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_find/ex_no_encuentro_mi_llave_m.mp3",
+        "audio/es/verbs/es_audio_to_find/ex_encuentras_tu_telefono_movil_m.mp3",
+        "audio/es/verbs/es_audio_to_find/ex_el_encuentra_su_cartera_m.mp3",
+        "audio/es/verbs/es_audio_to_find/ex_encontramos_la_solucion_m.mp3",
+        "audio/es/verbs/es_audio_to_find/ex_encontrais_las_llaves_m.mp3",
+        "audio/es/verbs/es_audio_to_find/ex_ellos_encuentran_al_gato_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_find/ex_no_encuentro_mi_llave_f.mp3",
+        "audio/es/verbs/es_audio_to_find/ex_encuentras_tu_telefono_movil_f.mp3",
+        "audio/es/verbs/es_audio_to_find/ex_el_encuentra_su_cartera_f.mp3",
+        "audio/es/verbs/es_audio_to_find/ex_encontramos_la_solucion_f.mp3",
+        "audio/es/verbs/es_audio_to_find/ex_encontrais_las_llaves_f.mp3",
+        "audio/es/verbs/es_audio_to_find/ex_ellos_encuentran_al_gato_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/es/verbs/es_audio_to_find/audio_vosotros_encontrareis_f.mp3",
         "audio/es/verbs/es_audio_to_find/audio_ellos_ellas_encontraran_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_find/ex_encontrare_mi_llave_m.mp3",
+        "audio/es/verbs/es_audio_to_find/ex_encontraras_tu_telefono_movil_m.mp3",
+        "audio/es/verbs/es_audio_to_find/ex_el_encontrara_su_cartera_m.mp3",
+        "audio/es/verbs/es_audio_to_find/ex_encontraremos_la_solucion_m.mp3",
+        "audio/es/verbs/es_audio_to_find/ex_encontrareis_las_llaves_m.mp3",
+        "audio/es/verbs/es_audio_to_find/ex_ellos_encontraran_al_gato_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_find/ex_encontrare_mi_llave_f.mp3",
+        "audio/es/verbs/es_audio_to_find/ex_encontraras_tu_telefono_movil_f.mp3",
+        "audio/es/verbs/es_audio_to_find/ex_el_encontrara_su_cartera_f.mp3",
+        "audio/es/verbs/es_audio_to_find/ex_encontraremos_la_solucion_f.mp3",
+        "audio/es/verbs/es_audio_to_find/ex_encontrareis_las_llaves_f.mp3",
+        "audio/es/verbs/es_audio_to_find/ex_ellos_encontraran_al_gato_f.mp3"
+      ]
+    }
   }
 }

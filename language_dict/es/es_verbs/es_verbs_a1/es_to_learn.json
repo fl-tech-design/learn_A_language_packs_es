@@ -58,7 +58,25 @@
         "audio/es/verbs/es_audio_to_learn/audio_vosotros_aprendiais_f.mp3",
         "audio/es/verbs/es_audio_to_learn/audio_ellos_ellas_aprendian_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_learn/ex_yo_aprendia_aleman_m.mp3",
+        "audio/es/verbs/es_audio_to_learn/ex_tu_aprendias_rapido_m.mp3",
+        "audio/es/verbs/es_audio_to_learn/ex_el_aprendia_ingles_m.mp3",
+        "audio/es/verbs/es_audio_to_learn/ex_nosotros_aprendiamos_juntos_m.mp3",
+        "audio/es/verbs/es_audio_to_learn/ex_vosotros_aprendiais_mucho_m.mp3",
+        "audio/es/verbs/es_audio_to_learn/ex_ellos_aprendian_espanol_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_learn/ex_yo_aprendia_aleman_f.mp3",
+        "audio/es/verbs/es_audio_to_learn/ex_tu_aprendias_rapido_f.mp3",
+        "audio/es/verbs/es_audio_to_learn/ex_el_aprendia_ingles_f.mp3",
+        "audio/es/verbs/es_audio_to_learn/ex_nosotros_aprendiamos_juntos_f.mp3",
+        "audio/es/verbs/es_audio_to_learn/ex_vosotros_aprendiais_mucho_f.mp3",
+        "audio/es/verbs/es_audio_to_learn/ex_ellos_aprendian_espanol_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/es/verbs/es_audio_to_learn/audio_vosotros_aprendeis_f.mp3",
         "audio/es/verbs/es_audio_to_learn/audio_ellos_ellas_aprenden_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_learn/ex_yo_aprendo_aleman_m.mp3",
+        "audio/es/verbs/es_audio_to_learn/ex_tu_aprendes_rapido_m.mp3",
+        "audio/es/verbs/es_audio_to_learn/ex_el_aprende_ingles_m.mp3",
+        "audio/es/verbs/es_audio_to_learn/ex_nosotros_aprendemos_juntos_m.mp3",
+        "audio/es/verbs/es_audio_to_learn/ex_vosotros_aprendeis_mucho_m.mp3",
+        "audio/es/verbs/es_audio_to_learn/ex_ellos_aprenden_espanol_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_learn/ex_yo_aprendo_aleman_f.mp3",
+        "audio/es/verbs/es_audio_to_learn/ex_tu_aprendes_rapido_f.mp3",
+        "audio/es/verbs/es_audio_to_learn/ex_el_aprende_ingles_f.mp3",
+        "audio/es/verbs/es_audio_to_learn/ex_nosotros_aprendemos_juntos_f.mp3",
+        "audio/es/verbs/es_audio_to_learn/ex_vosotros_aprendeis_mucho_f.mp3",
+        "audio/es/verbs/es_audio_to_learn/ex_ellos_aprenden_espanol_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/es/verbs/es_audio_to_learn/audio_vosotros_aprendeis_f.mp3",
         "audio/es/verbs/es_audio_to_learn/audio_ellos_ellas_aprenderan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_learn/ex_yo_aprendere_aleman_m.mp3",
+        "audio/es/verbs/es_audio_to_learn/ex_tu_aprenderas_rapido_m.mp3",
+        "audio/es/verbs/es_audio_to_learn/ex_el_aprendera_ingles_m.mp3",
+        "audio/es/verbs/es_audio_to_learn/ex_nosotros_aprenderemos_juntos_m.mp3",
+        "audio/es/verbs/es_audio_to_learn/ex_vosotros_aprendereis_mucho_m.mp3",
+        "audio/es/verbs/es_audio_to_learn/ex_ellos_aprenderan_espanol_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_learn/ex_yo_aprendere_aleman_f.mp3",
+        "audio/es/verbs/es_audio_to_learn/ex_tu_aprenderas_rapido_f.mp3",
+        "audio/es/verbs/es_audio_to_learn/ex_el_aprendera_ingles_f.mp3",
+        "audio/es/verbs/es_audio_to_learn/ex_nosotros_aprenderemos_juntos_f.mp3",
+        "audio/es/verbs/es_audio_to_learn/ex_vosotros_aprendereis_mucho_f.mp3",
+        "audio/es/verbs/es_audio_to_learn/ex_ellos_aprenderan_espanol_f.mp3"
+      ]
+    }
   }
 }

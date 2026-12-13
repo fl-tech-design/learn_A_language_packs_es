@@ -58,7 +58,25 @@
         "audio/es/verbs/es_audio_to_open/audio_vosotros_abristeis_f.mp3",
         "audio/es/verbs/es_audio_to_open/audio_ellos_ellas_abrieron_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_open/ex_abri_la_puerta_m.mp3",
+        "audio/es/verbs/es_audio_to_open/ex_abriste_la_ventana_m.mp3",
+        "audio/es/verbs/es_audio_to_open/ex_el_abrio_la_caja_m.mp3",
+        "audio/es/verbs/es_audio_to_open/ex_abrimos_el_paquete_m.mp3",
+        "audio/es/verbs/es_audio_to_open/ex_abristeis_las_puertas_m.mp3",
+        "audio/es/verbs/es_audio_to_open/ex_abrieron_las_ventanas_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_open/ex_abri_la_puerta_f.mp3",
+        "audio/es/verbs/es_audio_to_open/ex_abriste_la_ventana_f.mp3",
+        "audio/es/verbs/es_audio_to_open/ex_el_abrio_la_caja_f.mp3",
+        "audio/es/verbs/es_audio_to_open/ex_abrimos_el_paquete_f.mp3",
+        "audio/es/verbs/es_audio_to_open/ex_abristeis_las_puertas_f.mp3",
+        "audio/es/verbs/es_audio_to_open/ex_abrieron_las_ventanas_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/es/verbs/es_audio_to_open/audio_vosotros_abris_f.mp3",
         "audio/es/verbs/es_audio_to_open/audio_ellos_ellas_abren_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_open/ex_abro_la_puerta_m.mp3",
+        "audio/es/verbs/es_audio_to_open/ex_abres_la_ventana_m.mp3",
+        "audio/es/verbs/es_audio_to_open/ex_el_abre_la_caja_m.mp3",
+        "audio/es/verbs/es_audio_to_open/ex_abrimos_el_paquete_m.mp3",
+        "audio/es/verbs/es_audio_to_open/ex_abris_las_puertas_m.mp3",
+        "audio/es/verbs/es_audio_to_open/ex_abren_las_ventanas_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_open/ex_abro_la_puerta_f.mp3",
+        "audio/es/verbs/es_audio_to_open/ex_abres_la_ventana_f.mp3",
+        "audio/es/verbs/es_audio_to_open/ex_el_abre_la_caja_f.mp3",
+        "audio/es/verbs/es_audio_to_open/ex_abrimos_el_paquete_f.mp3",
+        "audio/es/verbs/es_audio_to_open/ex_abris_las_puertas_f.mp3",
+        "audio/es/verbs/es_audio_to_open/ex_abren_las_ventanas_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/es/verbs/es_audio_to_open/audio_vosotros_abrireis_f.mp3",
         "audio/es/verbs/es_audio_to_open/audio_ellos_ellas_abriran_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_open/ex_abrire_la_puerta_m.mp3",
+        "audio/es/verbs/es_audio_to_open/ex_abriras_la_ventana_m.mp3",
+        "audio/es/verbs/es_audio_to_open/ex_el_abrira_la_caja_m.mp3",
+        "audio/es/verbs/es_audio_to_open/ex_abriremos_el_paquete_m.mp3",
+        "audio/es/verbs/es_audio_to_open/ex_abrireis_las_puertas_m.mp3",
+        "audio/es/verbs/es_audio_to_open/ex_abriran_las_ventanas_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_open/ex_abrire_la_puerta_f.mp3",
+        "audio/es/verbs/es_audio_to_open/ex_abriras_la_ventana_f.mp3",
+        "audio/es/verbs/es_audio_to_open/ex_el_abrira_la_caja_f.mp3",
+        "audio/es/verbs/es_audio_to_open/ex_abriremos_el_paquete_f.mp3",
+        "audio/es/verbs/es_audio_to_open/ex_abrireis_las_puertas_f.mp3",
+        "audio/es/verbs/es_audio_to_open/ex_abriran_las_ventanas_f.mp3"
+      ]
+    }
   }
 }

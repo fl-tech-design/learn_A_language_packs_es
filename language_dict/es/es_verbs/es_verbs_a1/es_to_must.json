@@ -58,7 +58,25 @@
         "audio/es/verbs/es_audio_to_must/audio_vosotros_teniais_que_f.mp3",
         "audio/es/verbs/es_audio_to_must/audio_ellos_ellas_tenian_que_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_must/ex_yo_tenia_que_trabajar_m.mp3",
+        "audio/es/verbs/es_audio_to_must/ex_tu_tenias_que_estudiar_m.mp3",
+        "audio/es/verbs/es_audio_to_must/ex_el_tenia_que_irse_m.mp3",
+        "audio/es/verbs/es_audio_to_must/ex_nosotros_teniamos_que_esperar_m.mp3",
+        "audio/es/verbs/es_audio_to_must/ex_vosotros_teniais_que_ayudar_m.mp3",
+        "audio/es/verbs/es_audio_to_must/ex_ellos_tenian_que_quedarse_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_must/ex_yo_tenia_que_trabajar_f.mp3",
+        "audio/es/verbs/es_audio_to_must/ex_tu_tenias_que_estudiar_f.mp3",
+        "audio/es/verbs/es_audio_to_must/ex_el_tenia_que_irse_f.mp3",
+        "audio/es/verbs/es_audio_to_must/ex_nosotros_teniamos_que_esperar_f.mp3",
+        "audio/es/verbs/es_audio_to_must/ex_vosotros_teniais_que_ayudar_f.mp3",
+        "audio/es/verbs/es_audio_to_must/ex_ellos_tenian_que_quedarse_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/es/verbs/es_audio_to_must/audio_vosotros_teneis_que_f.mp3",
         "audio/es/verbs/es_audio_to_must/audio_ellos_ellas_tienen_que_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_must/ex_yo_tengo_que_trabajar_m.mp3",
+        "audio/es/verbs/es_audio_to_must/ex_tu_tienes_que_estudiar_m.mp3",
+        "audio/es/verbs/es_audio_to_must/ex_el_tiene_que_irse_m.mp3",
+        "audio/es/verbs/es_audio_to_must/ex_nosotros_tenemos_que_esperar_m.mp3",
+        "audio/es/verbs/es_audio_to_must/ex_vosotros_teneis_que_ayudar_m.mp3",
+        "audio/es/verbs/es_audio_to_must/ex_ellos_tienen_que_quedarse_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_must/ex_yo_tengo_que_trabajar_f.mp3",
+        "audio/es/verbs/es_audio_to_must/ex_tu_tienes_que_estudiar_f.mp3",
+        "audio/es/verbs/es_audio_to_must/ex_el_tiene_que_irse_f.mp3",
+        "audio/es/verbs/es_audio_to_must/ex_nosotros_tenemos_que_esperar_f.mp3",
+        "audio/es/verbs/es_audio_to_must/ex_vosotros_teneis_que_ayudar_f.mp3",
+        "audio/es/verbs/es_audio_to_must/ex_ellos_tienen_que_quedarse_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/es/verbs/es_audio_to_must/audio_vosotros_tendreis_que_f.mp3",
         "audio/es/verbs/es_audio_to_must/audio_ellos_ellas_tendran_que_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_must/ex_yo_tendre_que_trabajar_m.mp3",
+        "audio/es/verbs/es_audio_to_must/ex_tu_tendras_que_estudiar_m.mp3",
+        "audio/es/verbs/es_audio_to_must/ex_el_tendra_que_irse_m.mp3",
+        "audio/es/verbs/es_audio_to_must/ex_nosotros_tendremos_que_esperar_m.mp3",
+        "audio/es/verbs/es_audio_to_must/ex_vosotros_tendreis_que_ayudar_m.mp3",
+        "audio/es/verbs/es_audio_to_must/ex_ellos_tendran_que_quedarse_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_must/ex_yo_tendre_que_trabajar_f.mp3",
+        "audio/es/verbs/es_audio_to_must/ex_tu_tendras_que_estudiar_f.mp3",
+        "audio/es/verbs/es_audio_to_must/ex_el_tendra_que_irse_f.mp3",
+        "audio/es/verbs/es_audio_to_must/ex_nosotros_tendremos_que_esperar_f.mp3",
+        "audio/es/verbs/es_audio_to_must/ex_vosotros_tendreis_que_ayudar_f.mp3",
+        "audio/es/verbs/es_audio_to_must/ex_ellos_tendran_que_quedarse_f.mp3"
+      ]
+    }
   }
 }

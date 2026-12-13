@@ -58,7 +58,25 @@
         "audio/es/verbs/es_audio_to_read/audio_vosotros_leisteis_f.mp3",
         "audio/es/verbs/es_audio_to_read/audio_ellos_ellas_leyeron_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_read/ex_lei_un_libro_m.mp3",
+        "audio/es/verbs/es_audio_to_read/ex_leiste_una_revista_m.mp3",
+        "audio/es/verbs/es_audio_to_read/ex_el_leyo_un_periodico_m.mp3",
+        "audio/es/verbs/es_audio_to_read/ex_leimos_una_historia_m.mp3",
+        "audio/es/verbs/es_audio_to_read/ex_leisteis_un_poema_m.mp3",
+        "audio/es/verbs/es_audio_to_read/ex_leyeron_una_carta_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_read/ex_lei_un_libro_f.mp3",
+        "audio/es/verbs/es_audio_to_read/ex_leiste_una_revista_f.mp3",
+        "audio/es/verbs/es_audio_to_read/ex_el_leyo_un_periodico_f.mp3",
+        "audio/es/verbs/es_audio_to_read/ex_leimos_una_historia_f.mp3",
+        "audio/es/verbs/es_audio_to_read/ex_leisteis_un_poema_f.mp3",
+        "audio/es/verbs/es_audio_to_read/ex_leyeron_una_carta_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/es/verbs/es_audio_to_read/audio_vosotros_leeis_f.mp3",
         "audio/es/verbs/es_audio_to_read/audio_ellos_ellas_leen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_read/ex_leo_un_libro_m.mp3",
+        "audio/es/verbs/es_audio_to_read/ex_lees_una_revista_m.mp3",
+        "audio/es/verbs/es_audio_to_read/ex_el_lee_un_periodico_m.mp3",
+        "audio/es/verbs/es_audio_to_read/ex_leemos_una_historia_m.mp3",
+        "audio/es/verbs/es_audio_to_read/ex_leeis_un_poema_m.mp3",
+        "audio/es/verbs/es_audio_to_read/ex_leen_una_carta_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_read/ex_leo_un_libro_f.mp3",
+        "audio/es/verbs/es_audio_to_read/ex_lees_una_revista_f.mp3",
+        "audio/es/verbs/es_audio_to_read/ex_el_lee_un_periodico_f.mp3",
+        "audio/es/verbs/es_audio_to_read/ex_leemos_una_historia_f.mp3",
+        "audio/es/verbs/es_audio_to_read/ex_leeis_un_poema_f.mp3",
+        "audio/es/verbs/es_audio_to_read/ex_leen_una_carta_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/es/verbs/es_audio_to_read/audio_vosotros_leereis_f.mp3",
         "audio/es/verbs/es_audio_to_read/audio_ellos_ellas_leeran_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_read/ex_leere_un_libro_m.mp3",
+        "audio/es/verbs/es_audio_to_read/ex_leeras_una_revista_m.mp3",
+        "audio/es/verbs/es_audio_to_read/ex_el_leera_un_periodico_m.mp3",
+        "audio/es/verbs/es_audio_to_read/ex_leeremos_una_historia_m.mp3",
+        "audio/es/verbs/es_audio_to_read/ex_leereis_un_poema_m.mp3",
+        "audio/es/verbs/es_audio_to_read/ex_leeran_una_carta_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_read/ex_leere_un_libro_f.mp3",
+        "audio/es/verbs/es_audio_to_read/ex_leeras_una_revista_f.mp3",
+        "audio/es/verbs/es_audio_to_read/ex_el_leera_un_periodico_f.mp3",
+        "audio/es/verbs/es_audio_to_read/ex_leeremos_una_historia_f.mp3",
+        "audio/es/verbs/es_audio_to_read/ex_leereis_un_poema_f.mp3",
+        "audio/es/verbs/es_audio_to_read/ex_leeran_una_carta_f.mp3"
+      ]
+    }
   }
 }

@@ -58,7 +58,25 @@
         "audio/es/verbs/es_audio_to_can/audio_vosotros_podiais_f.mp3",
         "audio/es/verbs/es_audio_to_can/audio_ellos_ellas_podian_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_can/ex_yo_podia_nadar_m.mp3",
+        "audio/es/verbs/es_audio_to_can/ex_tu_podias_bailar_m.mp3",
+        "audio/es/verbs/es_audio_to_can/ex_el_podia_cantar_m.mp3",
+        "audio/es/verbs/es_audio_to_can/ex_nosotros_podiamos_jugar_m.mp3",
+        "audio/es/verbs/es_audio_to_can/ex_vosotros_podiais_correr_m.mp3",
+        "audio/es/verbs/es_audio_to_can/ex_ellos_podian_reir_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_can/ex_yo_podia_nadar_f.mp3",
+        "audio/es/verbs/es_audio_to_can/ex_tu_podias_bailar_f.mp3",
+        "audio/es/verbs/es_audio_to_can/ex_el_podia_cantar_f.mp3",
+        "audio/es/verbs/es_audio_to_can/ex_nosotros_podiamos_jugar_f.mp3",
+        "audio/es/verbs/es_audio_to_can/ex_vosotros_podiais_correr_f.mp3",
+        "audio/es/verbs/es_audio_to_can/ex_ellos_podian_reir_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/es/verbs/es_audio_to_can/audio_vosotros_podeis_f.mp3",
         "audio/es/verbs/es_audio_to_can/audio_ellos_ellas_pueden_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_can/ex_yo_puedo_nadar_m.mp3",
+        "audio/es/verbs/es_audio_to_can/ex_tu_puedes_bailar_m.mp3",
+        "audio/es/verbs/es_audio_to_can/ex_el_puede_cantar_m.mp3",
+        "audio/es/verbs/es_audio_to_can/ex_nosotros_podemos_jugar_m.mp3",
+        "audio/es/verbs/es_audio_to_can/ex_vosotros_podeis_correr_m.mp3",
+        "audio/es/verbs/es_audio_to_can/ex_ellos_pueden_reir_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_can/ex_yo_puedo_nadar_f.mp3",
+        "audio/es/verbs/es_audio_to_can/ex_tu_puedes_bailar_f.mp3",
+        "audio/es/verbs/es_audio_to_can/ex_el_puede_cantar_f.mp3",
+        "audio/es/verbs/es_audio_to_can/ex_nosotros_podemos_jugar_f.mp3",
+        "audio/es/verbs/es_audio_to_can/ex_vosotros_podeis_correr_f.mp3",
+        "audio/es/verbs/es_audio_to_can/ex_ellos_pueden_reir_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/es/verbs/es_audio_to_can/audio_vosotros_podreis_f.mp3",
         "audio/es/verbs/es_audio_to_can/audio_ellos_ellas_podran_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_can/ex_yo_podre_nadar_m.mp3",
+        "audio/es/verbs/es_audio_to_can/ex_tu_podras_bailar_m.mp3",
+        "audio/es/verbs/es_audio_to_can/ex_el_podra_cantar_m.mp3",
+        "audio/es/verbs/es_audio_to_can/ex_nosotros_podremos_jugar_m.mp3",
+        "audio/es/verbs/es_audio_to_can/ex_vosotros_podreis_correr_m.mp3",
+        "audio/es/verbs/es_audio_to_can/ex_ellos_podran_reir_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_can/ex_yo_podre_nadar_f.mp3",
+        "audio/es/verbs/es_audio_to_can/ex_tu_podras_bailar_f.mp3",
+        "audio/es/verbs/es_audio_to_can/ex_el_podra_cantar_f.mp3",
+        "audio/es/verbs/es_audio_to_can/ex_nosotros_podremos_jugar_f.mp3",
+        "audio/es/verbs/es_audio_to_can/ex_vosotros_podreis_correr_f.mp3",
+        "audio/es/verbs/es_audio_to_can/ex_ellos_podran_reir_f.mp3"
+      ]
+    }
   }
 }

@@ -58,7 +58,25 @@
         "audio/es/verbs/es_audio_to_should/audio_vosotros_debiais_f.mp3",
         "audio/es/verbs/es_audio_to_should/audio_ellos_ellas_debian_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_should/ex_yo_debia_estudiar_m.mp3",
+        "audio/es/verbs/es_audio_to_should/ex_tu_debias_ayudar_m.mp3",
+        "audio/es/verbs/es_audio_to_should/ex_el_debia_escuchar_m.mp3",
+        "audio/es/verbs/es_audio_to_should/ex_nosotros_debiamos_esperar_m.mp3",
+        "audio/es/verbs/es_audio_to_should/ex_vosotros_debiais_preguntar_m.mp3",
+        "audio/es/verbs/es_audio_to_should/ex_ellos_debian_quedarse_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_should/ex_yo_debia_estudiar_f.mp3",
+        "audio/es/verbs/es_audio_to_should/ex_tu_debias_ayudar_f.mp3",
+        "audio/es/verbs/es_audio_to_should/ex_el_debia_escuchar_f.mp3",
+        "audio/es/verbs/es_audio_to_should/ex_nosotros_debiamos_esperar_f.mp3",
+        "audio/es/verbs/es_audio_to_should/ex_vosotros_debiais_preguntar_f.mp3",
+        "audio/es/verbs/es_audio_to_should/ex_ellos_debian_quedarse_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/es/verbs/es_audio_to_should/audio_vosotros_debeis_f.mp3",
         "audio/es/verbs/es_audio_to_should/audio_ellos_ellas_deben_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_should/ex_yo_debo_estudiar_m.mp3",
+        "audio/es/verbs/es_audio_to_should/ex_tu_debes_ayudar_m.mp3",
+        "audio/es/verbs/es_audio_to_should/ex_el_debe_escuchar_m.mp3",
+        "audio/es/verbs/es_audio_to_should/ex_nosotros_debemos_esperar_m.mp3",
+        "audio/es/verbs/es_audio_to_should/ex_vosotros_debeis_preguntar_m.mp3",
+        "audio/es/verbs/es_audio_to_should/ex_ellos_deben_quedarse_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_should/ex_yo_debo_estudiar_f.mp3",
+        "audio/es/verbs/es_audio_to_should/ex_tu_debes_ayudar_f.mp3",
+        "audio/es/verbs/es_audio_to_should/ex_el_debe_escuchar_f.mp3",
+        "audio/es/verbs/es_audio_to_should/ex_nosotros_debemos_esperar_f.mp3",
+        "audio/es/verbs/es_audio_to_should/ex_vosotros_debeis_preguntar_f.mp3",
+        "audio/es/verbs/es_audio_to_should/ex_ellos_deben_quedarse_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/es/verbs/es_audio_to_should/audio_vosotros_debereis_f.mp3",
         "audio/es/verbs/es_audio_to_should/audio_ellos_ellas_deberan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_should/ex_yo_tendre_que_estudiar_m.mp3",
+        "audio/es/verbs/es_audio_to_should/ex_tu_tendras_que_ayudar_m.mp3",
+        "audio/es/verbs/es_audio_to_should/ex_el_tendra_que_escuchar_m.mp3",
+        "audio/es/verbs/es_audio_to_should/ex_nosotros_tendremos_que_esperar_m.mp3",
+        "audio/es/verbs/es_audio_to_should/ex_vosotros_tendreis_que_preguntar_m.mp3",
+        "audio/es/verbs/es_audio_to_should/ex_ellos_tendran_que_quedarse_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_should/ex_yo_tendre_que_estudiar_f.mp3",
+        "audio/es/verbs/es_audio_to_should/ex_tu_tendras_que_ayudar_f.mp3",
+        "audio/es/verbs/es_audio_to_should/ex_el_tendra_que_escuchar_f.mp3",
+        "audio/es/verbs/es_audio_to_should/ex_nosotros_tendremos_que_esperar_f.mp3",
+        "audio/es/verbs/es_audio_to_should/ex_vosotros_tendreis_que_preguntar_f.mp3",
+        "audio/es/verbs/es_audio_to_should/ex_ellos_tendran_que_quedarse_f.mp3"
+      ]
+    }
   }
 }

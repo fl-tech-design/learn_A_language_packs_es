@@ -58,7 +58,25 @@
         "audio/es/verbs/es_audio_to_come/audio_vosotros_vinisteis_f.mp3",
         "audio/es/verbs/es_audio_to_come/audio_ellos_ellas_vinieron_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_come/ex_yo_vine_a_casa_m.mp3",
+        "audio/es/verbs/es_audio_to_come/ex_tu_viniste_tarde_m.mp3",
+        "audio/es/verbs/es_audio_to_come/ex_el_vino_a_la_fiesta_m.mp3",
+        "audio/es/verbs/es_audio_to_come/ex_nosotros_vinimos_juntos_m.mp3",
+        "audio/es/verbs/es_audio_to_come/ex_vosotros_vinisteis_temprano_m.mp3",
+        "audio/es/verbs/es_audio_to_come/ex_ellos_vinieron_a_la_reunion_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_come/ex_yo_vine_a_casa_f.mp3",
+        "audio/es/verbs/es_audio_to_come/ex_tu_viniste_tarde_f.mp3",
+        "audio/es/verbs/es_audio_to_come/ex_el_vino_a_la_fiesta_f.mp3",
+        "audio/es/verbs/es_audio_to_come/ex_nosotros_vinimos_juntos_f.mp3",
+        "audio/es/verbs/es_audio_to_come/ex_vosotros_vinisteis_temprano_f.mp3",
+        "audio/es/verbs/es_audio_to_come/ex_ellos_vinieron_a_la_reunion_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/es/verbs/es_audio_to_come/audio_vosotros_venis_f.mp3",
         "audio/es/verbs/es_audio_to_come/audio_ellos_ellas_vienen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_come/ex_yo_vengo_a_casa_m.mp3",
+        "audio/es/verbs/es_audio_to_come/ex_tu_vienes_tarde_m.mp3",
+        "audio/es/verbs/es_audio_to_come/ex_el_viene_a_la_fiesta_m.mp3",
+        "audio/es/verbs/es_audio_to_come/ex_nosotros_venimos_juntos_m.mp3",
+        "audio/es/verbs/es_audio_to_come/ex_vosotros_venis_temprano_m.mp3",
+        "audio/es/verbs/es_audio_to_come/ex_ellos_vienen_a_la_reunion_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_come/ex_yo_vengo_a_casa_f.mp3",
+        "audio/es/verbs/es_audio_to_come/ex_tu_vienes_tarde_f.mp3",
+        "audio/es/verbs/es_audio_to_come/ex_el_viene_a_la_fiesta_f.mp3",
+        "audio/es/verbs/es_audio_to_come/ex_nosotros_venimos_juntos_f.mp3",
+        "audio/es/verbs/es_audio_to_come/ex_vosotros_venis_temprano_f.mp3",
+        "audio/es/verbs/es_audio_to_come/ex_ellos_vienen_a_la_reunion_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/es/verbs/es_audio_to_come/audio_vosotros_vendreis_f.mp3",
         "audio/es/verbs/es_audio_to_come/audio_ellos_ellas_vendran_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_come/ex_yo_vendre_a_casa_m.mp3",
+        "audio/es/verbs/es_audio_to_come/ex_tu_vendras_tarde_m.mp3",
+        "audio/es/verbs/es_audio_to_come/ex_el_vendra_a_la_fiesta_m.mp3",
+        "audio/es/verbs/es_audio_to_come/ex_nosotros_vendremos_juntos_m.mp3",
+        "audio/es/verbs/es_audio_to_come/ex_vosotros_vendreis_temprano_m.mp3",
+        "audio/es/verbs/es_audio_to_come/ex_ellos_vendran_a_la_reunion_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_come/ex_yo_vendre_a_casa_f.mp3",
+        "audio/es/verbs/es_audio_to_come/ex_tu_vendras_tarde_f.mp3",
+        "audio/es/verbs/es_audio_to_come/ex_el_vendra_a_la_fiesta_f.mp3",
+        "audio/es/verbs/es_audio_to_come/ex_nosotros_vendremos_juntos_f.mp3",
+        "audio/es/verbs/es_audio_to_come/ex_vosotros_vendreis_temprano_f.mp3",
+        "audio/es/verbs/es_audio_to_come/ex_ellos_vendran_a_la_reunion_f.mp3"
+      ]
+    }
   }
 }

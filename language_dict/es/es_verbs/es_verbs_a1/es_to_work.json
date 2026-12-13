@@ -58,7 +58,25 @@
         "audio/es/verbs/es_audio_to_work/audio_vosotros_trabajabais_f.mp3",
         "audio/es/verbs/es_audio_to_work/audio_ellos_ellas_trabajaban_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_work/ex_yo_trabajaba_en_una_oficina_m.mp3",
+        "audio/es/verbs/es_audio_to_work/ex_tu_trabajabas_mucho_m.mp3",
+        "audio/es/verbs/es_audio_to_work/ex_el_trabajaba_en_una_fabrica_m.mp3",
+        "audio/es/verbs/es_audio_to_work/ex_nosotros_trabajabamos_juntos_m.mp3",
+        "audio/es/verbs/es_audio_to_work/ex_vosotros_trabajabais_hasta_tarde_m.mp3",
+        "audio/es/verbs/es_audio_to_work/ex_ellos_trabajaban_en_un_proyecto_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_work/ex_yo_trabajaba_en_una_oficina_f.mp3",
+        "audio/es/verbs/es_audio_to_work/ex_tu_trabajabas_mucho_f.mp3",
+        "audio/es/verbs/es_audio_to_work/ex_el_trabajaba_en_una_fabrica_f.mp3",
+        "audio/es/verbs/es_audio_to_work/ex_nosotros_trabajabamos_juntos_f.mp3",
+        "audio/es/verbs/es_audio_to_work/ex_vosotros_trabajabais_hasta_tarde_f.mp3",
+        "audio/es/verbs/es_audio_to_work/ex_ellos_trabajaban_en_un_proyecto_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/es/verbs/es_audio_to_work/audio_vosotros_trabajais_f.mp3",
         "audio/es/verbs/es_audio_to_work/audio_ellos_ellas_trabajan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_work/ex_yo_trabajo_en_una_oficina_m.mp3",
+        "audio/es/verbs/es_audio_to_work/ex_tu_trabajas_mucho_m.mp3",
+        "audio/es/verbs/es_audio_to_work/ex_el_trabaja_en_una_fabrica_m.mp3",
+        "audio/es/verbs/es_audio_to_work/ex_nosotros_trabajamos_juntos_m.mp3",
+        "audio/es/verbs/es_audio_to_work/ex_vosotros_trabajais_hasta_tarde_m.mp3",
+        "audio/es/verbs/es_audio_to_work/ex_ellos_trabajan_en_un_proyecto_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_work/ex_yo_trabajo_en_una_oficina_f.mp3",
+        "audio/es/verbs/es_audio_to_work/ex_tu_trabajas_mucho_f.mp3",
+        "audio/es/verbs/es_audio_to_work/ex_el_trabaja_en_una_fabrica_f.mp3",
+        "audio/es/verbs/es_audio_to_work/ex_nosotros_trabajamos_juntos_f.mp3",
+        "audio/es/verbs/es_audio_to_work/ex_vosotros_trabajais_hasta_tarde_f.mp3",
+        "audio/es/verbs/es_audio_to_work/ex_ellos_trabajan_en_un_proyecto_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/es/verbs/es_audio_to_work/audio_vosotros_trabajareis_f.mp3",
         "audio/es/verbs/es_audio_to_work/audio_ellos_ellas_trabajaran_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_work/ex_yo_trabajare_en_una_oficina_m.mp3",
+        "audio/es/verbs/es_audio_to_work/ex_tu_trabajaras_mucho_m.mp3",
+        "audio/es/verbs/es_audio_to_work/ex_el_trabajara_en_una_fabrica_m.mp3",
+        "audio/es/verbs/es_audio_to_work/ex_nosotros_trabajaremos_juntos_m.mp3",
+        "audio/es/verbs/es_audio_to_work/ex_vosotros_trabajareis_hasta_tarde_m.mp3",
+        "audio/es/verbs/es_audio_to_work/ex_ellos_trabajaran_en_un_proyecto_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_work/ex_yo_trabajare_en_una_oficina_f.mp3",
+        "audio/es/verbs/es_audio_to_work/ex_tu_trabajaras_mucho_f.mp3",
+        "audio/es/verbs/es_audio_to_work/ex_el_trabajara_en_una_fabrica_f.mp3",
+        "audio/es/verbs/es_audio_to_work/ex_nosotros_trabajaremos_juntos_f.mp3",
+        "audio/es/verbs/es_audio_to_work/ex_vosotros_trabajareis_hasta_tarde_f.mp3",
+        "audio/es/verbs/es_audio_to_work/ex_ellos_trabajaran_en_un_proyecto_f.mp3"
+      ]
+    }
   }
 }

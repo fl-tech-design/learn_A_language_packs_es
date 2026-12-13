@@ -58,7 +58,25 @@
         "audio/es/verbs/es_audio_to_help/audio_vosotros_ayudasteis_f.mp3",
         "audio/es/verbs/es_audio_to_help/audio_ellos_ellas_ayudaron_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_help/ex_ayude_a_mi_amigo_m.mp3",
+        "audio/es/verbs/es_audio_to_help/ex_ayudaste_a_tu_hermana_m.mp3",
+        "audio/es/verbs/es_audio_to_help/ex_el_ayudo_a_su_vecino_m.mp3",
+        "audio/es/verbs/es_audio_to_help/ex_ayudamos_al_profesor_m.mp3",
+        "audio/es/verbs/es_audio_to_help/ex_vosotros_ayudasteis_al_equipo_m.mp3",
+        "audio/es/verbs/es_audio_to_help/ex_ellos_ayudaron_al_alumno_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_help/ex_ayude_a_mi_amigo_f.mp3",
+        "audio/es/verbs/es_audio_to_help/ex_ayudaste_a_tu_hermana_f.mp3",
+        "audio/es/verbs/es_audio_to_help/ex_el_ayudo_a_su_vecino_f.mp3",
+        "audio/es/verbs/es_audio_to_help/ex_ayudamos_al_profesor_f.mp3",
+        "audio/es/verbs/es_audio_to_help/ex_vosotros_ayudasteis_al_equipo_f.mp3",
+        "audio/es/verbs/es_audio_to_help/ex_ellos_ayudaron_al_alumno_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/es/verbs/es_audio_to_help/audio_vosotros_ayudais_f.mp3",
         "audio/es/verbs/es_audio_to_help/audio_ellos_ellas_ayudan_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_help/ex_ayudo_a_mi_amigo_m.mp3",
+        "audio/es/verbs/es_audio_to_help/ex_ayudas_a_tu_hermana_m.mp3",
+        "audio/es/verbs/es_audio_to_help/ex_el_ayuda_a_su_vecino_m.mp3",
+        "audio/es/verbs/es_audio_to_help/ex_ayudamos_al_profesor_m.mp3",
+        "audio/es/verbs/es_audio_to_help/ex_vosotros_ayudais_al_equipo_m.mp3",
+        "audio/es/verbs/es_audio_to_help/ex_ellos_ayudan_al_alumno_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_help/ex_ayudo_a_mi_amigo_f.mp3",
+        "audio/es/verbs/es_audio_to_help/ex_ayudas_a_tu_hermana_f.mp3",
+        "audio/es/verbs/es_audio_to_help/ex_el_ayuda_a_su_vecino_f.mp3",
+        "audio/es/verbs/es_audio_to_help/ex_ayudamos_al_profesor_f.mp3",
+        "audio/es/verbs/es_audio_to_help/ex_vosotros_ayudais_al_equipo_f.mp3",
+        "audio/es/verbs/es_audio_to_help/ex_ellos_ayudan_al_alumno_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/es/verbs/es_audio_to_help/audio_vosotros_ayudareis_f.mp3",
         "audio/es/verbs/es_audio_to_help/audio_ellos_ellas_ayudaran_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_help/ex_ayudare_a_mi_amigo_m.mp3",
+        "audio/es/verbs/es_audio_to_help/ex_ayudaras_a_tu_hermana_m.mp3",
+        "audio/es/verbs/es_audio_to_help/ex_el_ayudara_a_su_vecino_m.mp3",
+        "audio/es/verbs/es_audio_to_help/ex_ayudaremos_al_profesor_m.mp3",
+        "audio/es/verbs/es_audio_to_help/ex_vosotros_ayudareis_al_equipo_m.mp3",
+        "audio/es/verbs/es_audio_to_help/ex_ellos_ayudaran_al_alumno_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_help/ex_ayudare_a_mi_amigo_f.mp3",
+        "audio/es/verbs/es_audio_to_help/ex_ayudaras_a_tu_hermana_f.mp3",
+        "audio/es/verbs/es_audio_to_help/ex_el_ayudara_a_su_vecino_f.mp3",
+        "audio/es/verbs/es_audio_to_help/ex_ayudaremos_al_profesor_f.mp3",
+        "audio/es/verbs/es_audio_to_help/ex_vosotros_ayudareis_al_equipo_f.mp3",
+        "audio/es/verbs/es_audio_to_help/ex_ellos_ayudaran_al_alumno_f.mp3"
+      ]
+    }
   }
 }

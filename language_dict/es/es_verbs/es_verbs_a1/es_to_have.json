@@ -58,7 +58,25 @@
         "audio/es/verbs/es_audio_to_have/audio_vosotros_teniais_f.mp3",
         "audio/es/verbs/es_audio_to_have/audio_ellos_ellas_tenian_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_have/ex_yo_tenia_un_perro_m.mp3",
+        "audio/es/verbs/es_audio_to_have/ex_tu_tenias_un_coche_m.mp3",
+        "audio/es/verbs/es_audio_to_have/ex_el_tenia_un_libro_m.mp3",
+        "audio/es/verbs/es_audio_to_have/ex_nosotros_teniamos_tiempo_m.mp3",
+        "audio/es/verbs/es_audio_to_have/ex_vosotros_os_divertiais_m.mp3",
+        "audio/es/verbs/es_audio_to_have/ex_ellos_tenian_una_casa_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_have/ex_yo_tenia_un_perro_f.mp3",
+        "audio/es/verbs/es_audio_to_have/ex_tu_tenias_un_coche_f.mp3",
+        "audio/es/verbs/es_audio_to_have/ex_el_tenia_un_libro_f.mp3",
+        "audio/es/verbs/es_audio_to_have/ex_nosotros_teniamos_tiempo_f.mp3",
+        "audio/es/verbs/es_audio_to_have/ex_vosotros_os_divertiais_f.mp3",
+        "audio/es/verbs/es_audio_to_have/ex_ellos_tenian_una_casa_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/es/verbs/es_audio_to_have/audio_vosotros_teneis_f.mp3",
         "audio/es/verbs/es_audio_to_have/audio_ellos_ellas_tienen_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_have/ex_yo_tengo_un_gato_m.mp3",
+        "audio/es/verbs/es_audio_to_have/ex_tu_tienes_un_boligrafo_m.mp3",
+        "audio/es/verbs/es_audio_to_have/ex_el_tiene_una_bicicleta_m.mp3",
+        "audio/es/verbs/es_audio_to_have/ex_nosotros_tenemos_tiempo_m.mp3",
+        "audio/es/verbs/es_audio_to_have/ex_vosotros_os_divertis_m.mp3",
+        "audio/es/verbs/es_audio_to_have/ex_ellos_tienen_una_casa_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_have/ex_yo_tengo_un_gato_f.mp3",
+        "audio/es/verbs/es_audio_to_have/ex_tu_tienes_un_boligrafo_f.mp3",
+        "audio/es/verbs/es_audio_to_have/ex_el_tiene_una_bicicleta_f.mp3",
+        "audio/es/verbs/es_audio_to_have/ex_nosotros_tenemos_tiempo_f.mp3",
+        "audio/es/verbs/es_audio_to_have/ex_vosotros_os_divertis_f.mp3",
+        "audio/es/verbs/es_audio_to_have/ex_ellos_tienen_una_casa_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/es/verbs/es_audio_to_have/audio_vosotros_tendreis_f.mp3",
         "audio/es/verbs/es_audio_to_have/audio_ellos_ellas_tendran_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/es/verbs/es_audio_to_have/ex_yo_tendre_un_coche_m.mp3",
+        "audio/es/verbs/es_audio_to_have/ex_tu_tendras_tiempo_m.mp3",
+        "audio/es/verbs/es_audio_to_have/ex_el_tendra_una_bicicleta_m.mp3",
+        "audio/es/verbs/es_audio_to_have/ex_nosotros_nos_divertiremos_m.mp3",
+        "audio/es/verbs/es_audio_to_have/ex_vosotros_tendreis_una_casa_m.mp3",
+        "audio/es/verbs/es_audio_to_have/ex_ellos_tendran_tiempo_m.mp3"
+      ],
+      "female": [
+        "audio/es/verbs/es_audio_to_have/ex_yo_tendre_un_coche_f.mp3",
+        "audio/es/verbs/es_audio_to_have/ex_tu_tendras_tiempo_f.mp3",
+        "audio/es/verbs/es_audio_to_have/ex_el_tendra_una_bicicleta_f.mp3",
+        "audio/es/verbs/es_audio_to_have/ex_nosotros_nos_divertiremos_f.mp3",
+        "audio/es/verbs/es_audio_to_have/ex_vosotros_tendreis_una_casa_f.mp3",
+        "audio/es/verbs/es_audio_to_have/ex_ellos_tendran_tiempo_f.mp3"
+      ]
+    }
   }
 }
