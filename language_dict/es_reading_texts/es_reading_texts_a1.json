@@ -1,0 +1,975 @@
+{
+  "pack": "lesetexte_es_a1",
+  "language": "es",
+  "level": "A1",
+  "type": "reading_texts",
+  "version": "1.0",
+  "groups": [
+    {
+      "id": "alltag_tagesablauf",
+      "title": "Vida cotidiana & Rutina",
+      "level": "A1",
+      "texts": [
+        {
+          "id": "reading_01_01",
+          "text": "Anna se levanta todos los días a las seis. Primero se ducha y luego desayuna con su familia. A las siete y media coge el autobús para ir al trabajo. El trayecto dura veinte minutos.",
+          "questions": [
+            { "q": "¿Cuándo se levanta Anna?", "options": ["A las seis", "A las siete", "A las siete y media"], "answer": 0 },
+            { "q": "¿Cómo va Anna al trabajo?", "options": ["En coche", "En autobús", "En bicicleta"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_01_02",
+          "text": "Mi jornada laboral empieza a las nueve. Trabajo en el ordenador y tengo muchas reuniones. Al mediodía como con mis colegas en la cantina. Después del trabajo a menudo voy todavía a hacer la compra.",
+          "questions": [
+            { "q": "¿Cuándo empieza la jornada laboral?", "options": ["A las ocho", "A las nueve", "A las diez"], "answer": 1 },
+            { "q": "¿Dónde come la persona al mediodía?", "options": ["En casa", "En el restaurante", "En la cantina"], "answer": 2 },
+            { "q": "¿Qué hace la persona a menudo después del trabajo?", "options": ["Deporte", "La compra", "Dormir"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_01_03",
+          "text": "Por la noche Paul cocina la mayoría de las veces él mismo. Le gustan los platos sencillos como pasta o arroz con verduras. Después de la comida ve todavía una serie o lee un libro. A las once se va a la cama.",
+          "questions": [
+            { "q": "¿Qué cocina Paul por la noche?", "options": ["Siempre en el restaurante", "La mayoría de las veces él mismo", "Nunca"], "answer": 1 },
+            { "q": "¿Qué hace Paul después de la comida?", "options": ["Sigue trabajando", "Ve una serie o lee", "Se va inmediatamente a dormir"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_01_04",
+          "text": "El sábado Lisa duerme más tiempo. Desayuna con tranquilidad y bebe café mientras tanto. Después ordena el piso y hace la colada. Por la tarde queda con una amiga en el café.",
+          "questions": [
+            { "q": "¿Qué hace Lisa el sábado primero?", "options": ["Trabaja", "Duerme más tiempo", "Cocina"], "answer": 1 },
+            { "q": "¿Con quién queda Lisa por la tarde?", "options": ["Con su jefe", "Con una amiga", "Con su madre"], "answer": 1 },
+            { "q": "¿Dónde queda con la amiga?", "options": ["En el parque", "En el cine", "En el café"], "answer": 2 }
+          ]
+        },
+        {
+          "id": "reading_01_05",
+          "text": "Tom tiene una jornada laboral larga. Se levanta temprano y llega tarde a casa. Aun así todavía cocina algo pequeño. Después se relaja en el sofá.",
+          "questions": [
+            { "q": "¿Cuándo llega Tom a casa?", "options": ["Temprano", "Al mediodía", "Tarde"], "answer": 2 },
+            { "q": "¿Qué hace Tom aun así?", "options": ["Cocina algo", "Va a correr", "Llama a amigos"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_01_06",
+          "text": "Por la mañana Maria bebe siempre té en lugar de café. Entonces está más despierta y puede trabajar mejor. Antes del trabajo hace diez minutos de yoga. Eso le ayuda mucho.",
+          "questions": [
+            { "q": "¿Qué bebe Maria por la mañana?", "options": ["Café", "Té", "Zumo"], "answer": 1 },
+            { "q": "¿Qué hace antes del trabajo?", "options": ["Yoga", "Deporte en el club", "La compra"], "answer": 0 },
+            { "q": "¿Cómo le ayuda eso?", "options": ["Está más despierta", "Está más cansada", "Está enferma"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_01_07",
+          "text": "La familia Weber cena la mayoría de las veces junta. Los niños ponen la mesa y el padre cocina. Durante la comida todos cuentan su día. Después los niños recogen los platos.",
+          "questions": [
+            { "q": "¿Quién cocina la cena?", "options": ["La madre", "El padre", "Los niños"], "answer": 1 },
+            { "q": "¿Qué hacen los niños durante la comida?", "options": ["Duermen", "Cuentan su día", "Telefonean"], "answer": 1 },
+            { "q": "¿Qué hacen los niños después?", "options": ["Recogen los platos", "Van a hacer la compra", "Hacen los deberes"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_01_08",
+          "text": "Jonas va a la universidad en bicicleta cada mañana. El trayecto solo dura quince minutos. En el aula se sienta la mayoría de las veces delante. Después de las clases queda con amigos en la cafetería.",
+          "questions": [
+            { "q": "¿Cómo va Jonas a la universidad?", "options": ["En autobús", "En bicicleta", "A pie"], "answer": 1 },
+            { "q": "¿Dónde se sienta Jonas en el aula?", "options": ["Detrás", "En el medio", "Delante"], "answer": 2 },
+            { "q": "¿Dónde queda con amigos?", "options": ["En la biblioteca", "En la cafetería", "En el parque"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_01_09",
+          "text": "El domingo la familia hace a menudo una excursión. Van a la montaña o a la orilla de un lago. Los niños juegan fuera y los padres leen. Por la noche todos están cansados pero felices.",
+          "questions": [
+            { "q": "¿Qué hace la familia el domingo?", "options": ["Se queda en casa", "Hace una excursión", "Trabaja"], "answer": 1 },
+            { "q": "¿Qué hacen los padres durante la excursión?", "options": ["Leen", "Juegan al fútbol", "Cocinan"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_01_10",
+          "text": "Sabine trabaja desde casa. Empieza a las ocho y hace una pausa a las doce. Durante la pausa come una ensalada y da un breve paseo. Por la tarde tiene todavía dos videollamadas.",
+          "questions": [
+            { "q": "¿Dónde trabaja Sabine?", "options": ["En la oficina", "Desde casa", "En el café"], "answer": 1 },
+            { "q": "¿Qué hace Sabine durante la pausa?", "options": ["Duerme", "Come y da un paseo", "Cocina para la familia"], "answer": 1 },
+            { "q": "¿Qué tiene Sabine por la tarde?", "options": ["Dos videollamadas", "Una reunión en la oficina", "Tiempo libre"], "answer": 0 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "familie_freunde",
+      "title": "Familia & Amigos",
+      "level": "A1",
+      "texts": [
+        {
+          "id": "reading_02_01",
+          "text": "Mi familia no es grande. Tengo un hermano y una hermana. Mis padres viven en Hamburgo y mi abuela vive con nosotros. Nos vemos a menudo los fines de semana.",
+          "questions": [
+            { "q": "¿Cuántos hermanos tiene la persona?", "options": ["Un hermano", "Un hermano y una hermana", "Dos hermanas"], "answer": 1 },
+            { "q": "¿Dónde viven los padres?", "options": ["En Berlín", "En Hamburgo", "Con la abuela"], "answer": 1 },
+            { "q": "¿Cuándo se ve la familia a menudo?", "options": ["Los fines de semana", "Cada día", "Solo en verano"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_02_02",
+          "text": "El sábado Lena visita a sus padres. Su madre cocina su plato favorito y su padre le muestra el nuevo jardín. Por la noche todos están sentados juntos y cuentan historias.",
+          "questions": [
+            { "q": "¿A quién visita Lena el sábado?", "options": ["A sus amigos", "A sus padres", "A su hermano"], "answer": 1 },
+            { "q": "¿Qué le muestra su padre?", "options": ["El nuevo jardín", "El coche nuevo", "Las fotos"], "answer": 0 },
+            { "q": "¿Qué hace la familia por la noche?", "options": ["Va al cine", "Está sentada junta y cuenta historias", "Trabaja"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_02_03",
+          "text": "Mi mejor amigo se llama Karim. Nos conocemos desde el colegio. Ahora vive en otra ciudad, pero hablamos por teléfono cada semana. En verano lo visito.",
+          "questions": [
+            { "q": "¿De dónde se conocen los dos?", "options": ["Del club de deportes", "Desde el colegio", "De las vacaciones"], "answer": 1 },
+            { "q": "¿Con qué frecuencia hablan por teléfono?", "options": ["Cada día", "Cada semana", "Cada mes"], "answer": 1 },
+            { "q": "¿Cuándo visita la persona a su amigo?", "options": ["En invierno", "En primavera", "En verano"], "answer": 2 }
+          ]
+        },
+        {
+          "id": "reading_02_04",
+          "text": "La abuela Hilde ya tiene 82 años. Tiene tres hijos y seis nietos. Cada domingo vienen todos a tomar café. Entonces la abuela hace su famosa tarta de manzana.",
+          "questions": [
+            { "q": "¿Cuántos años tiene la abuela Hilde?", "options": ["72", "82", "92"], "answer": 1 },
+            { "q": "¿Cuántos nietos tiene?", "options": ["Tres", "Seis", "Ocho"], "answer": 1 },
+            { "q": "¿Qué hace la abuela Hilde el domingo?", "options": ["Hace tarta de manzana", "Da un paseo", "Duerme"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_02_05",
+          "text": "Tengo muchos amigos en mi curso de alemán. Aprendemos juntos y a veces hacemos excursiones. El fin de semana pasado estuvimos en el museo. Después estuvimos sentados en un café y nos reímos mucho.",
+          "questions": [
+            { "q": "¿Dónde tiene la persona muchos amigos?", "options": ["En la oficina", "En el curso de alemán", "En el club"], "answer": 1 },
+            { "q": "¿Dónde estuvieron el fin de semana pasado?", "options": ["En el cine", "En el museo", "En el parque"], "answer": 1 },
+            { "q": "¿Qué hicieron en el café?", "options": ["Estudiar", "Reírse", "Dormir"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_02_06",
+          "text": "La familia Özdemir tiene un piso grande. Los abuelos, los padres y los dos niños viven juntos. Todos ayudan en las tareas de la casa. Por la noche la abuela cocina y los niños ponen la mesa.",
+          "questions": [
+            { "q": "¿Quién vive junto en el piso?", "options": ["Solo los padres", "Abuelos, padres y niños", "Solo los niños"], "answer": 1 },
+            { "q": "¿Quién cocina por la noche?", "options": ["El padre", "La abuela", "Los niños"], "answer": 1 },
+            { "q": "¿Qué hacen los niños?", "options": ["Ponen la mesa", "Van a hacer la compra", "Duermen"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_02_07",
+          "text": "Tengo una buena amiga, se llama Sofia. Ya nos conocemos desde hace diez años. Es muy divertida y siempre servicial. Cuando tengo problemas, a menudo me llama.",
+          "questions": [
+            { "q": "¿Desde hace cuánto tiempo se conocen las dos?", "options": ["Dos años", "Diez años", "Veinte años"], "answer": 1 },
+            { "q": "¿Cómo es Sofia?", "options": ["Divertida y servicial", "Tranquila y tímida", "Cansada y enferma"], "answer": 0 },
+            { "q": "¿Qué hace Sofia cuando hay problemas?", "options": ["Llama", "Escribe cartas", "Se calla"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_02_08",
+          "text": "Max cumple años la semana que viene. Va a cumplir 30 años. Sus amigos planean una fiesta sorpresa. Compran una tarta y decoran el piso en secreto.",
+          "questions": [
+            { "q": "¿Cuántos años va a cumplir Max?", "options": ["20", "25", "30"], "answer": 2 },
+            { "q": "¿Qué planean sus amigos?", "options": ["Un viaje", "Una fiesta sorpresa", "Un concierto"], "answer": 1 },
+            { "q": "¿Qué compran?", "options": ["Flores", "Una tarta", "Un libro"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_02_09",
+          "text": "Mi hermana y yo somos gemelos, pero somos muy diferentes. A ella le gustan el deporte y la música, yo prefiero leer libros. Aun así hacemos mucho juntos. Los fines de semana a menudo cocinamos juntos.",
+          "questions": [
+            { "q": "¿Cómo son los gemelos?", "options": ["Iguales", "Muy diferentes", "Siempre juntos"], "answer": 1 },
+            { "q": "¿Qué le gusta hacer a la hermana?", "options": ["Deporte y música", "Solo leer", "Solo cocinar"], "answer": 0 },
+            { "q": "¿Qué hacen a menudo los fines de semana?", "options": ["Cocinan juntos", "Van al cine", "Se pelean"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_02_10",
+          "text": "Ali tiene muchos parientes en Turquía. Su prima viene de visita en verano. Se queda tres semanas. Después van juntos a la costa.",
+          "questions": [
+            { "q": "¿Dónde tiene Ali muchos parientes?", "options": ["En Alemania", "En Turquía", "En España"], "answer": 1 },
+            { "q": "¿Quién viene en verano?", "options": ["Su prima", "Su hermano", "Su abuela"], "answer": 0 },
+            { "q": "¿Cuánto tiempo se queda?", "options": ["Tres días", "Tres semanas", "Tres meses"], "answer": 1 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wohnen_zuhause",
+      "title": "Vivienda & Hogar",
+      "level": "A1",
+      "texts": [
+        {
+          "id": "reading_03_01",
+          "text": "Vivo en un piso pequeño en el tercer piso. Tiene dos habitaciones, una cocina y un baño. El balcón es pequeño, pero muy bonito. Desde allí veo el parque.",
+          "questions": [
+            { "q": "¿En qué piso vive la persona?", "options": ["En el primero", "En el segundo", "En el tercero"], "answer": 2 },
+            { "q": "¿Cuántas habitaciones tiene el piso?", "options": ["Una habitación", "Dos habitaciones", "Tres habitaciones"], "answer": 1 },
+            { "q": "¿Qué ve la persona desde el balcón?", "options": ["El parque", "La escuela", "El mar"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_03_02",
+          "text": "La familia Klein busca un piso nuevo. El piso viejo es demasiado pequeño para cuatro personas. Necesitan al menos tres habitaciones y un jardín. El alquiler no debe ser demasiado alto.",
+          "questions": [
+            { "q": "¿Por qué busca la familia un piso nuevo?", "options": ["El viejo es demasiado caro", "El viejo es demasiado pequeño", "El viejo está demasiado lejos"], "answer": 1 },
+            { "q": "¿Cuántas habitaciones necesitan?", "options": ["Dos", "Tres", "Cuatro"], "answer": 1 },
+            { "q": "¿Qué no debe ser demasiado alto?", "options": ["El alquiler", "El balcón", "La cocina"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_03_03",
+          "text": "El sábado es la mudanza. Todos los amigos ayudan. Llevan cajas y muebles escaleras arriba. Por la noche piden pizzas y están muy cansados.",
+          "questions": [
+            { "q": "¿Cuándo es la mudanza?", "options": ["El viernes", "El sábado", "El domingo"], "answer": 1 },
+            { "q": "¿Qué llevan los amigos?", "options": ["Cajas y muebles", "Solo cajas", "Solo libros"], "answer": 0 },
+            { "q": "¿Qué hacen por la noche?", "options": ["Cocinan", "Piden pizzas", "Van al cine"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_03_04",
+          "text": "Mi vecino es muy simpático. Vive en la casa desde hace veinte años. Siempre que estoy de vacaciones, riega mis flores. Por eso a veces lo invito a comer.",
+          "questions": [
+            { "q": "¿Cómo es el vecino?", "options": ["Antipático", "Simpático", "Ruidoso"], "answer": 1 },
+            { "q": "¿Qué hace cuando la persona está de vacaciones?", "options": ["Riega las flores", "Cocina", "Limpia el piso"], "answer": 0 },
+            { "q": "¿Qué hace la persona en cambio?", "options": ["Lo invita a comer", "Le escribe cartas", "Le paga"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_03_05",
+          "text": "El salón es claro y acogedor. Hay un sofá grande, una mesa y muchas plantas. En la pared hay colgado un cuadro de mi familia. Junto a la ventana hay una lámpara pequeña.",
+          "questions": [
+            { "q": "¿Cómo es el salón?", "options": ["Oscuro y frío", "Claro y acogedor", "Ruidoso y vacío"], "answer": 1 },
+            { "q": "¿Qué hay colgado en la pared?", "options": ["Un cuadro", "Una estantería", "Una alfombra"], "answer": 0 },
+            { "q": "¿Dónde está la lámpara?", "options": ["Junto a la ventana", "En el suelo", "En el pasillo"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_03_06",
+          "text": "Por fin tengo mi propia habitación. No es grande, pero tengo muchas cosas dentro. Mi cama está contra la pared y mi escritorio junto a la ventana. Me gusta mucho.",
+          "questions": [
+            { "q": "¿Cómo es la habitación?", "options": ["Grande", "No es grande", "Muy grande"], "answer": 1 },
+            { "q": "¿Dónde está la cama?", "options": ["Junto a la ventana", "Contra la pared", "En el medio"], "answer": 1 },
+            { "q": "¿Cómo le parece la habitación a la persona?", "options": ["Le gusta mucho", "La odia", "La encuentra demasiado pequeña"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_03_07",
+          "text": "El piso está en el centro. Junto a la casa hay una panadería y enfrente hay una farmacia. La parada del autobús está a solo dos minutos. Eso es muy práctico.",
+          "questions": [
+            { "q": "¿Dónde está el piso?", "options": ["En las afueras", "En el centro", "En el pueblo"], "answer": 1 },
+            { "q": "¿Qué hay enfrente?", "options": ["Una farmacia", "Una escuela", "Un parque"], "answer": 0 },
+            { "q": "¿A qué distancia está la parada del autobús?", "options": ["Dos minutos", "Diez minutos", "Una hora"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_03_08",
+          "text": "Cada mañana limpio la cocina. Después hago la cama y ventilo las habitaciones. Una vez por semana paso la aspiradora. Eso solo dura una hora.",
+          "questions": [
+            { "q": "¿Qué hace la persona cada mañana primero?", "options": ["Limpia la cocina", "Hace la cama", "Pasa la aspiradora"], "answer": 0 },
+            { "q": "¿Con qué frecuencia pasa la aspiradora?", "options": ["Cada día", "Una vez por semana", "Nunca"], "answer": 1 },
+            { "q": "¿Cuánto duran las tareas de la casa?", "options": ["Una hora", "Tres horas", "Todo el día"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_03_09",
+          "text": "De niño viví con mis abuelos en una granja. Había muchos animales y un jardín grande. Hoy vivo en la ciudad, pero a veces echo de menos la vida en el campo.",
+          "questions": [
+            { "q": "¿Dónde vivió la persona de niño?", "options": ["En la ciudad", "En una granja", "En el extranjero"], "answer": 1 },
+            { "q": "¿Qué había en la granja?", "options": ["Muchos animales", "Solo campos", "Un museo"], "answer": 0 },
+            { "q": "¿Qué echa de menos la persona hoy?", "options": ["La vida en el campo", "La escuela", "Su trabajo"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_03_10",
+          "text": "Queremos renovar la cocina. Los armarios son viejos y las paredes blancas. Primero pintamos todo de nuevo. Después compramos una mesa nueva. El trabajo dura dos fines de semana.",
+          "questions": [
+            { "q": "¿Qué quieren renovar?", "options": ["El baño", "La cocina", "El dormitorio"], "answer": 1 },
+            { "q": "¿Qué hacen primero?", "options": ["Pintan todo de nuevo", "Compran muebles", "Limpian"], "answer": 0 },
+            { "q": "¿Cuánto tiempo dura el trabajo?", "options": ["Dos días", "Dos fines de semana", "Dos meses"], "answer": 1 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "essen_einkaufen",
+      "title": "Comida & Compras",
+      "level": "A1",
+      "texts": [
+        {
+          "id": "reading_04_01",
+          "text": "Cada sábado la familia Roth va a la compra. Compran fruta, verdura, leche y pan. Los niños pueden elegir una tarta. Al final pagan en la caja.",
+          "questions": [
+            { "q": "¿Cuándo va la familia a la compra?", "options": ["Cada viernes", "Cada sábado", "Cada domingo"], "answer": 1 },
+            { "q": "¿Qué pueden elegir los niños?", "options": ["Una tarta", "Helado", "Zumo"], "answer": 0 },
+            { "q": "¿Dónde pagan?", "options": ["En la caja", "En la entrada", "En casa"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_04_02",
+          "text": "En el mercado semanal hay verduras y fruta fresca. Los precios son a menudo mejores que en el supermercado. Allí también compro queso y huevos de un agricultor. Entonces todo sabe mucho más fresco.",
+          "questions": [
+            { "q": "¿Qué hay en el mercado semanal?", "options": ["Verduras y fruta fresca", "Solo flores", "Solo carne"], "answer": 0 },
+            { "q": "¿Cómo son los precios?", "options": ["Peores que en el supermercado", "A menudo mejores que en el supermercado", "Exactamente iguales"], "answer": 1 },
+            { "q": "¿Qué compra la persona además?", "options": ["Queso y huevos", "Pasta", "Arroz"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_04_03",
+          "text": "Me gusta cocinar, pero tengo poco tiempo. Por eso a menudo hago platos sencillos con pasta o arroz. Por la noche ya corto las verduras para el día siguiente. Así todo va más rápido.",
+          "questions": [
+            { "q": "¿Qué hace la persona a menudo porque tiene poco tiempo?", "options": ["Platos sencillos", "Solo comida preparada", "Nada"], "answer": 0 },
+            { "q": "¿Cuándo corta las verduras?", "options": ["Por la mañana", "Por la noche", "Al mediodía"], "answer": 1 },
+            { "q": "¿Por qué lo hace?", "options": ["Para que todo vaya más rápido", "Porque le gusta", "Porque tiene que hacerlo"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_04_04",
+          "text": "Ayer estuve en el restaurante con mi amiga. Los dos pedimos pizza. La comida estaba deliciosa, pero el servicio era lento. Al final pagamos juntos.",
+          "questions": [
+            { "q": "¿Dónde estuvo la persona ayer?", "options": ["En el cine", "En el restaurante", "En el café"], "answer": 1 },
+            { "q": "¿Qué pidieron?", "options": ["Pizza", "Pasta", "Ensalada"], "answer": 0 },
+            { "q": "¿Cómo era el servicio?", "options": ["Rápido", "Lento", "Amable"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_04_05",
+          "text": "Para desayunar la mayoría de las veces como cereales con yogur y fruta. Con eso bebo café con leche. Mi hermano prefiere panecillos con mantequilla y mermelada. Rara vez desayunamos juntos.",
+          "questions": [
+            { "q": "¿Qué come la persona para desayunar?", "options": ["Panecillos", "Cereales con yogur", "Huevos"], "answer": 1 },
+            { "q": "¿Qué bebe con eso?", "options": ["Té", "Zumo", "Café con leche"], "answer": 2 },
+            { "q": "¿Qué prefiere el hermano?", "options": ["Cereales", "Panecillos con mantequilla y mermelada", "Café"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_04_06",
+          "text": "Mis padres no comen carne. Son vegetarianos desde hace cinco años. Por eso en nuestra casa a menudo hay platos de verduras. El domingo mi padre cocina una sopa especial con muchas hierbas.",
+          "questions": [
+            { "q": "¿Qué no comen los padres?", "options": ["Carne", "Verdura", "Sopa"], "answer": 0 },
+            { "q": "¿Desde cuándo son vegetarianos?", "options": ["Un año", "Cinco años", "Diez años"], "answer": 1 },
+            { "q": "¿Qué cocina el padre el domingo?", "options": ["Una sopa", "Un asado", "Pasta"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_04_07",
+          "text": "Para una ensalada sencilla solo se necesitan unos pocos ingredientes. Se toman tomates, pepinos y cebollas. Después se añade un poco de aceite y sal. Para terminar se mezcla todo bien y la ensalada está lista.",
+          "questions": [
+            { "q": "¿Qué se necesita para la ensalada?", "options": ["Solo unos pocos ingredientes", "Muchos ingredientes", "Solo carne"], "answer": 0 },
+            { "q": "¿Qué se añade?", "options": ["Azúcar", "Aceite y sal", "Solo agua"], "answer": 1 },
+            { "q": "¿Qué se hace para terminar?", "options": ["Se cocina todo", "Se mezcla todo bien", "Se hornea todo"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_04_08",
+          "text": "A menudo voy a la panadería de la esquina. Allí compro panecillos frescos y a veces un trozo de tarta. El vendedor es muy amable y conoce mi nombre. En la carnicería de al lado compro embutido y queso.",
+          "questions": [
+            { "q": "¿Dónde compra la persona panecillos?", "options": ["En la panadería", "En el supermercado", "En la carnicería"], "answer": 0 },
+            { "q": "¿Qué compra además en la panadería?", "options": ["Embutido", "A veces un trozo de tarta", "Solo pan"], "answer": 1 },
+            { "q": "¿Dónde está la carnicería?", "options": ["Junto a la panadería", "En el centro", "Lejos"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_04_09",
+          "text": "Los viernes a menudo pedimos comida en línea. La entrega dura unos treinta minutos. Nos gusta especialmente la comida asiática. La mayoría de las veces pedimos fideos con pollo o sushi.",
+          "questions": [
+            { "q": "¿Cuándo pide la persona en línea?", "options": ["El lunes", "El viernes", "El domingo"], "answer": 1 },
+            { "q": "¿Cuánto tarda la entrega?", "options": ["Diez minutos", "Treinta minutos", "Una hora"], "answer": 1 },
+            { "q": "¿Qué piden la mayoría de las veces?", "options": ["Pizza", "Fideos con pollo o sushi", "Ensalada"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_04_10",
+          "text": "Intento comer más sano. Por eso como más fruta y verdura y menos dulces. Ahora bebo agua en lugar de cola. Después de dos semanas ya me siento mejor.",
+          "questions": [
+            { "q": "¿Qué intenta hacer la persona?", "options": ["Más deporte", "Comer más sano", "Dormir más"], "answer": 1 },
+            { "q": "¿Qué come más ahora?", "options": ["Dulces", "Fruta y verdura", "Carne"], "answer": 1 },
+            { "q": "¿Qué bebe en lugar de cola?", "options": ["Zumo", "Agua", "Té"], "answer": 1 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arbeit_schule",
+      "title": "Trabajo & Escuela",
+      "level": "A1",
+      "texts": [
+        {
+          "id": "reading_05_01",
+          "text": "Lisa hace una formación como enfermera. Trabaja en el hospital y allí aprende mucho cada día. La formación dura tres años. Después le gustaría trabajar en una clínica infantil.",
+          "questions": [
+            { "q": "¿Qué hace Lisa?", "options": ["Una carrera", "Una formación", "Una práctica"], "answer": 1 },
+            { "q": "¿Dónde trabaja?", "options": ["En una escuela", "En el hospital", "En la oficina"], "answer": 1 },
+            { "q": "¿Cuánto dura la formación?", "options": ["Un año", "Dos años", "Tres años"], "answer": 2 }
+          ]
+        },
+        {
+          "id": "reading_05_02",
+          "text": "Mi primer día de trabajo fue muy emocionante. Conocí a todos los colegas y me mostraron mi oficina. Al mediodía comimos juntos. Por la noche estaba muy cansado, pero feliz.",
+          "questions": [
+            { "q": "¿Cómo fue el primer día de trabajo?", "options": ["Aburrido", "Emocionante", "Malo"], "answer": 1 },
+            { "q": "¿Qué hizo la persona al mediodía?", "options": ["Comió solo", "Comió con colegas", "Trabajó"], "answer": 1 },
+            { "q": "¿Cómo estaba la persona por la noche?", "options": ["Cansada pero feliz", "Triste", "Enfadada"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_05_03",
+          "text": "En la escuela Tom tiene muchas asignaturas. Le gustan especialmente las matemáticas y el inglés, pero encuentra la física difícil. Después de clase a menudo hace los deberes en la biblioteca. A las cuatro se va a casa.",
+          "questions": [
+            { "q": "¿Qué asignaturas le gustan especialmente a Tom?", "options": ["Matemáticas e inglés", "Física y química", "Solo inglés"], "answer": 0 },
+            { "q": "¿Qué asignatura encuentra difícil?", "options": ["Matemáticas", "Física", "Inglés"], "answer": 1 },
+            { "q": "¿Dónde hace los deberes?", "options": ["En casa", "En la biblioteca", "En el parque"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_05_04",
+          "text": "La Sra. Meier es profesora en una escuela primaria. Enseña alemán y arte. Sus alumnos tienen entre seis y diez años. Dice que le gusta mucho trabajar con niños.",
+          "questions": [
+            { "q": "¿Qué enseña la Sra. Meier?", "options": ["Matemáticas y deporte", "Alemán y arte", "Solo alemán"], "answer": 1 },
+            { "q": "¿Cuántos años tienen sus alumnos?", "options": ["Entre 6 y 10", "Entre 10 y 14", "Entre 14 y 18"], "answer": 0 },
+            { "q": "¿Le gusta su trabajo?", "options": ["No, en absoluto", "Sí, mucho", "A veces"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_05_05",
+          "text": "Hago una práctica en una agencia de publicidad. Trabajo tres veces por semana de nueve a cinco. Mis tareas son investigación y diseño. Aprendo mucho y los colegas son simpáticos.",
+          "questions": [
+            { "q": "¿Dónde hace la persona una práctica?", "options": ["En un banco", "En una agencia de publicidad", "En una escuela"], "answer": 1 },
+            { "q": "¿Con qué frecuencia trabaja?", "options": ["Cada día", "Tres veces por semana", "Una vez por semana"], "answer": 1 },
+            { "q": "¿Cómo son los colegas?", "options": ["Antipáticos", "Simpáticos", "Estrictos"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_05_06",
+          "text": "El examen es la semana que viene. Anna estudia tres horas cada día. Lee sus apuntes y hace ejercicios en el ordenador. Antes del examen se acuesta temprano para estar en forma.",
+          "questions": [
+            { "q": "¿Cuándo es el examen?", "options": ["Hoy", "La semana que viene", "El mes que viene"], "answer": 1 },
+            { "q": "¿Cuánto tiempo estudia Anna cada día?", "options": ["Una hora", "Dos horas", "Tres horas"], "answer": 2 },
+            { "q": "¿Qué hace antes del examen?", "options": ["Se acuesta temprano", "Estudia toda la noche", "Sale"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_05_07",
+          "text": "Mi padre trabaja como mecánico desde hace veinte años. Tiene su propio taller. Por la mañana empieza a las siete y por la noche termina hacia las seis. El trabajo a veces es agotador, pero le gusta.",
+          "questions": [
+            { "q": "¿Cuál es la profesión del padre?", "options": ["Profesor", "Mecánico", "Cocinero"], "answer": 1 },
+            { "q": "¿Cuándo empieza por la mañana?", "options": ["A las siete", "A las ocho", "A las nueve"], "answer": 0 },
+            { "q": "¿Cómo encuentra el trabajo?", "options": ["Agotador, pero le gusta", "Solo aburrido", "Demasiado fácil"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_05_08",
+          "text": "Después del bachillerato Maria quiere estudiar. Le interesan la biología y la medicina. Sus padres la apoyan en eso. Para sus estudios tiene que inscribirse en línea.",
+          "questions": [
+            { "q": "¿Qué quiere hacer Maria después del bachillerato?", "options": ["Trabajar", "Estudiar", "Viajar"], "answer": 1 },
+            { "q": "¿Qué le interesa?", "options": ["Biología y medicina", "Solo deporte", "Solo arte"], "answer": 0 },
+            { "q": "¿Cómo tiene que inscribirse?", "options": ["Por carta", "En línea", "En persona"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_05_09",
+          "text": "El curso empieza a las nueve. El profesor primero explica la gramática y luego hacemos ejercicios. Durante la pausa los participantes hablan entre ellos. Al final hay deberes.",
+          "questions": [
+            { "q": "¿Cuándo empieza el curso?", "options": ["A las ocho", "A las nueve", "A las diez"], "answer": 1 },
+            { "q": "¿Qué hace el profesor primero?", "options": ["Explica la gramática", "Da deberes", "Hace un examen"], "answer": 0 },
+            { "q": "¿Qué hacen los participantes durante la pausa?", "options": ["Hablan entre ellos", "Duermen", "Leen"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_05_10",
+          "text": "La semana pasada tuve una entrevista de trabajo. Estaba muy nervioso, pero la entrevista salió bien. El jefe hizo muchas preguntas. Dos días después recibí la respuesta positiva.",
+          "questions": [
+            { "q": "¿Cuándo tuvo la persona la entrevista?", "options": ["La semana pasada", "El mes pasado", "Ayer"], "answer": 0 },
+            { "q": "¿Cómo fue la entrevista?", "options": ["Salió bien", "Fue mala", "Fue aburrida"], "answer": 0 },
+            { "q": "¿Qué recibió la persona más tarde?", "options": ["Un correo electrónico", "La respuesta positiva", "Una respuesta negativa"], "answer": 1 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "freizeit_hobbys",
+      "title": "Tiempo libre & Aficiones",
+      "level": "A1",
+      "texts": [
+        {
+          "id": "reading_06_01",
+          "text": "En mi tiempo libre me gusta jugar al fútbol. Estoy en un club y entrenamos dos veces por semana. Los fines de semana a menudo tenemos un partido. Después vamos juntos a tomar algo.",
+          "questions": [
+            { "q": "¿Qué le gusta hacer a la persona en su tiempo libre?", "options": ["Leer", "Jugar al fútbol", "Cocinar"], "answer": 1 },
+            { "q": "¿Con qué frecuencia entrena?", "options": ["Una vez por semana", "Dos veces por semana", "Cada día"], "answer": 1 },
+            { "q": "¿Qué hacen después del partido?", "options": ["Van a tomar algo", "Se van a casa", "Siguen entrenando"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_06_02",
+          "text": "A mi hermana le gusta mucho escuchar música. También toca el piano desde hace diez años. Cada noche practica media hora. A veces toca con un pequeño grupo en el café.",
+          "questions": [
+            { "q": "¿Qué le gusta hacer a la hermana?", "options": ["Escucha música y toca el piano", "Lee", "Pinta"], "answer": 0 },
+            { "q": "¿Desde hace cuánto tiempo toca el piano?", "options": ["Dos años", "Diez años", "Veinte años"], "answer": 1 },
+            { "q": "¿Dónde toca a veces con un grupo?", "options": ["En el parque", "En el café", "En la escuela"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_06_03",
+          "text": "Los fines de semana a menudo voy de excursión a pie. Cojo temprano el tren a la montaña. Los caminos a veces son difíciles, pero las vistas son preciosas. Después de tres horas hago una pausa y como un bocadillo.",
+          "questions": [
+            { "q": "¿Qué hace la persona a menudo los fines de semana?", "options": ["Va de excursión a pie", "Se queda en casa", "Va a nadar"], "answer": 0 },
+            { "q": "¿Cómo va a la montaña?", "options": ["En coche", "En tren", "En bicicleta"], "answer": 1 },
+            { "q": "¿Qué hace después de tres horas?", "options": ["Se va a casa", "Hace una pausa y come", "Sigue subiendo"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_06_04",
+          "text": "Leo cada noche antes de dormir. Me gustan las novelas policiacas y las novelas. Ya he leído mi libro favorito tres veces. En la biblioteca tomo prestados libros nuevos.",
+          "questions": [
+            { "q": "¿Cuándo lee la persona?", "options": ["Por la mañana", "Cada noche antes de dormir", "Solo en vacaciones"], "answer": 1 },
+            { "q": "¿Qué libros le gustan?", "options": ["Solo de no ficción", "Novelas policiacas y novelas", "Solo cómics"], "answer": 1 },
+            { "q": "¿Dónde consigue libros nuevos?", "options": ["En internet", "En la biblioteca", "En el supermercado"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_06_05",
+          "text": "El sábado estuvimos en el cine. La película era emocionante y los actores eran muy buenos. Después fuimos todavía a un restaurante. Fue una noche bonita.",
+          "questions": [
+            { "q": "¿Cuándo estuvieron en el cine?", "options": ["El viernes", "El sábado", "El domingo"], "answer": 1 },
+            { "q": "¿Cómo era la película?", "options": ["Aburrida", "Emocionante", "Triste"], "answer": 1 },
+            { "q": "¿Adónde fueron después?", "options": ["A casa", "A un restaurante", "A un parque"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_06_06",
+          "text": "Mi afición es la fotografía. Hago fotos de animales y paisajes. Los fines de semana a menudo voy en bicicleta a la naturaleza. En casa luego edito las imágenes en el ordenador.",
+          "questions": [
+            { "q": "¿Cuál es la afición de la persona?", "options": ["La pintura", "La fotografía", "La música"], "answer": 1 },
+            { "q": "¿Qué le gusta fotografiar?", "options": ["Personas", "Animales y paisajes", "Solo edificios"], "answer": 1 },
+            { "q": "¿Dónde edita las imágenes?", "options": ["En el ordenador en casa", "En el estudio fotográfico", "En la escuela"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_06_07",
+          "text": "Me gusta mucho nadar. Dos veces por semana voy a la piscina. Allí nado una hora y después me siento en la sauna. Eso me relaja totalmente.",
+          "questions": [
+            { "q": "¿Con qué frecuencia va la persona a la piscina?", "options": ["Una vez por semana", "Dos veces por semana", "Cada día"], "answer": 1 },
+            { "q": "¿Cuánto tiempo nada?", "options": ["Media hora", "Una hora", "Dos horas"], "answer": 1 },
+            { "q": "¿Qué hace después?", "options": ["Se va inmediatamente a casa", "Se sienta en la sauna", "Corre"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_06_08",
+          "text": "El domingo hicimos una excursión al lago. Salimos temprano y preparamos un pícnic. Los niños jugaron en el agua. Por la noche todos estaban muy cansados.",
+          "questions": [
+            { "q": "¿Adónde fueron?", "options": ["Al lago", "A la montaña", "A la ciudad"], "answer": 0 },
+            { "q": "¿Qué prepararon?", "options": ["Un pícnic", "Un juego", "Solo bebidas"], "answer": 0 },
+            { "q": "¿Cómo estaban todos por la noche?", "options": ["Enfadados", "Muy cansados", "No estaban en casa"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_06_09",
+          "text": "Me interesan los cursos de cocina. Una vez al mes hago un curso con amigos. Aprendemos recetas nuevas de diferentes países. Después, por supuesto, comemos todo juntos.",
+          "questions": [
+            { "q": "¿Qué le interesa a la persona?", "options": ["El deporte", "Los cursos de cocina", "La música"], "answer": 1 },
+            { "q": "¿Con qué frecuencia hace un curso?", "options": ["Cada semana", "Una vez al mes", "Cada día"], "answer": 1 },
+            { "q": "¿Qué hacen después del curso?", "options": ["Comen juntos", "Se van a casa", "Compran ingredientes"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_06_10",
+          "text": "Mis abuelos juegan a las cartas cada tarde. Están sentados en el jardín y se ríen mucho mientras tanto. A veces vienen vecinos y juegan con ellos. Jugar a las cartas es su afición favorita.",
+          "questions": [
+            { "q": "¿A qué juegan los abuelos?", "options": ["Al fútbol", "A las cartas", "Al piano"], "answer": 1 },
+            { "q": "¿Dónde están sentados?", "options": ["En el jardín", "En el salón", "En el café"], "answer": 0 },
+            { "q": "¿Cuál es su afición favorita?", "options": ["Pasear", "Jugar a las cartas", "Leer"], "answer": 1 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reisen_verkehr",
+      "title": "Viajes & Transporte",
+      "level": "A1",
+      "texts": [
+        {
+          "id": "reading_07_01",
+          "text": "En verano la familia Braun va al mar. Van en coche a Italia. El viaje dura unas diez horas. Por el camino hacen una pausa y comen un helado.",
+          "questions": [
+            { "q": "¿Adónde va la familia en verano?", "options": ["A la montaña", "Al mar", "A la ciudad"], "answer": 1 },
+            { "q": "¿Cómo viajan?", "options": ["En tren", "En coche", "En avión"], "answer": 1 },
+            { "q": "¿Qué hacen por el camino?", "options": ["Duermen", "Hacen una pausa y comen un helado", "Telefonean"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_07_02",
+          "text": "A menudo cojo el tren para ir al trabajo. El tren sale puntualmente a las siete. Compro el billete en línea o en la máquina. A veces el tren está lleno y tengo que ir de pie.",
+          "questions": [
+            { "q": "¿Qué coge la persona para ir al trabajo?", "options": ["El autobús", "El tren", "La bicicleta"], "answer": 1 },
+            { "q": "¿Cuándo sale el tren?", "options": ["A las siete", "A las ocho", "A las nueve"], "answer": 0 },
+            { "q": "¿Dónde compra el billete?", "options": ["Solo en línea", "En línea o en la máquina", "Solo en la oficina"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_07_03",
+          "text": "El verano pasado estuve en España. Allí pasé una semana de vacaciones. Visité muchas ciudades y comí mucha paella. El tiempo era estupendo y la gente era simpática.",
+          "questions": [
+            { "q": "¿Dónde estuvo la persona el verano pasado?", "options": ["En Italia", "En España", "En Grecia"], "answer": 1 },
+            { "q": "¿Cuánto tiempo estuvo allí?", "options": ["Una semana", "Dos semanas", "Un mes"], "answer": 0 },
+            { "q": "¿Qué comió?", "options": ["Pizza", "Paella", "Sushi"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_07_04",
+          "text": "En el aeropuerto hay que estar temprano. Estoy allí dos horas antes del desembarque. Primero facturo mi maleta y después paso por el control de seguridad. Luego espero en la puerta de embarque.",
+          "questions": [
+            { "q": "¿Con cuánta antelación está la persona en el aeropuerto?", "options": ["Una hora antes del desembarque", "Dos horas antes del desembarque", "Tres horas antes del desembarque"], "answer": 1 },
+            { "q": "¿Qué hace primero?", "options": ["Pasa por el control", "Factura la maleta", "Espera en la puerta"], "answer": 1 },
+            { "q": "¿Dónde espera después?", "options": ["En la puerta de embarque", "En el café", "En la máquina"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_07_05",
+          "text": "En la ciudad me gusta coger el metro. Es rápido y pasa cada cinco minutos. Solo necesito media hora para ir al trabajo. En autobús tarda más.",
+          "questions": [
+            { "q": "¿Qué le gusta coger a la persona?", "options": ["El autobús", "El metro", "El taxi"], "answer": 1 },
+            { "q": "¿Con qué frecuencia pasa el metro?", "options": ["Cada cinco minutos", "Cada diez minutos", "Cada hora"], "answer": 0 },
+            { "q": "¿Qué tarda más?", "options": ["El metro", "El autobús", "La bicicleta"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_07_06",
+          "text": "Los fines de semana hacemos una excursión a la montaña. Cogemos el autobús hasta el pueblo y luego caminamos tres horas. Por el camino hacemos fotos. Por la noche volvemos cansados a casa.",
+          "questions": [
+            { "q": "¿Adónde hacen una excursión?", "options": ["Al mar", "A la montaña", "A la ciudad"], "answer": 1 },
+            { "q": "¿Cómo llegan al pueblo?", "options": ["En coche", "En autobús", "A pie"], "answer": 1 },
+            { "q": "¿Qué hacen por el camino?", "options": ["Duermen", "Hacen fotos", "Comen"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_07_07",
+          "text": "Todavía nunca he cogido un avión. Me da un poco de miedo. Pero el año que viene quiero ir a Japón en avión. Para eso tengo que comprar un billete y solicitar un pasaporte.",
+          "questions": [
+            { "q": "¿Ha volado ya la persona?", "options": ["Sí, a menudo", "Sí, una vez", "No, nunca"], "answer": 2 },
+            { "q": "¿Adónde quiere ir en avión el año que viene?", "options": ["A Japón", "A España", "A América"], "answer": 0 },
+            { "q": "¿Qué tiene que solicitar?", "options": ["Un visado", "Un pasaporte", "Un billete"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_07_08",
+          "text": "En el centro de la ciudad hay muchos medios de transporte. Se puede ir en autobús, en tranvía o en bicicleta. Mucha gente también usa el coche compartido. Eso es práctico y a menudo barato.",
+          "questions": [
+            { "q": "¿Qué medios de transporte hay?", "options": ["Solo autobús", "Autobús, tranvía y bicicleta", "Solo bicicleta"], "answer": 1 },
+            { "q": "¿Qué usa también mucha gente?", "options": ["El coche compartido", "Solo taxis", "Solo motos"], "answer": 0 },
+            { "q": "¿Cómo encuentra la persona el coche compartido?", "options": ["Caro y poco práctico", "Práctico y a menudo barato", "Malo"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_07_09",
+          "text": "Ayer llegué tarde. Quería coger el autobús, pero se fue justo delante de mí. Luego tuve que coger un taxi. Eso fue caro, pero llegué puntual a la oficina.",
+          "questions": [
+            { "q": "¿Por qué llegó tarde la persona?", "options": ["Se quedó dormida", "El autobús se fue", "No tenía dinero"], "answer": 1 },
+            { "q": "¿Qué cogió entonces?", "options": ["Un taxi", "Una bicicleta", "El tren"], "answer": 0 },
+            { "q": "¿Llegó puntual al final?", "options": ["No, todavía tarde", "Sí, a la oficina", "No, se quedó en casa"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_07_10",
+          "text": "Me gusta viajar en bicicleta. Las últimas vacaciones fui de Múnich hasta el lago de Constanza. Tenía una mochila y una tienda pequeña. Fue agotador, pero vi muchos lugares bonitos.",
+          "questions": [
+            { "q": "¿Cómo le gusta viajar a la persona?", "options": ["En coche", "En bicicleta", "En tren"], "answer": 1 },
+            { "q": "¿Adónde fue las últimas vacaciones?", "options": ["De Berlín a Hamburgo", "De Múnich al lago de Constanza", "De Viena a Salzburgo"], "answer": 1 },
+            { "q": "¿Qué llevaba consigo?", "options": ["Una mochila y una tienda", "Solo una maleta", "Nada"], "answer": 0 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gesundheit_koerper",
+      "title": "Salud & Cuerpo",
+      "level": "A1",
+      "texts": [
+        {
+          "id": "reading_08_01",
+          "text": "Ayer estuve en el médico porque tenía dolor de garganta. El médico me examinó y me tomó la temperatura. Dijo que debía beber mucho y quedarme en la cama. Hoy ya me siento mejor.",
+          "questions": [
+            { "q": "¿Por qué estuvo la persona en el médico?", "options": ["Por dolor de barriga", "Por dolor de garganta", "Por fiebre"], "answer": 1 },
+            { "q": "¿Qué debe hacer la persona?", "options": ["Beber mucho y quedarse en la cama", "Hacer deporte", "Ir al trabajo"], "answer": 0 },
+            { "q": "¿Cómo se siente hoy?", "options": ["Peor", "Ya mejor", "Igual"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_08_02",
+          "text": "En la farmacia se pueden comprar medicamentos. Para el dolor de cabeza a veces tomo pastillas. Pero siempre voy primero al médico. Él me dice qué puedo tomar.",
+          "questions": [
+            { "q": "¿Dónde se compran medicamentos?", "options": ["En el supermercado", "En la farmacia", "En la panadería"], "answer": 1 },
+            { "q": "¿Qué toma la persona para el dolor de cabeza?", "options": ["Té", "A veces pastillas", "Nada"], "answer": 1 },
+            { "q": "¿A quién va primero?", "options": ["Al médico", "A la farmacia", "A la escuela"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_08_03",
+          "text": "Hago deporte tres veces por semana. Voy a correr o a nadar. Eso es bueno para mi cuerpo y mi cabeza. Después del deporte siempre me siento mejor.",
+          "questions": [
+            { "q": "¿Con qué frecuencia hace deporte la persona?", "options": ["Una vez por semana", "Tres veces por semana", "Cada día"], "answer": 1 },
+            { "q": "¿Qué deporte hace?", "options": ["Solo fútbol", "Correr o nadar", "Solo yoga"], "answer": 1 },
+            { "q": "¿Cómo se siente después del deporte?", "options": ["Cansada", "Mejor", "Enferma"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_08_04",
+          "text": "Mi madre tiene dolor de espalda desde hace tres días. Ha pedido cita con el ortopedista. El médico le ha mostrado ejercicios. Ahora hace sus ejercicios en casa cada mañana.",
+          "questions": [
+            { "q": "¿Qué tiene la madre?", "options": ["Dolor de cabeza", "Dolor de espalda", "Dolor de garganta"], "answer": 1 },
+            { "q": "¿Con qué médico tiene cita?", "options": ["Con el dentista", "Con el ortopedista", "Con el médico de cabecera"], "answer": 1 },
+            { "q": "¿Qué hace cada mañana?", "options": ["Duerme más tiempo", "Hace ejercicios", "Va a correr"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_08_05",
+          "text": "Cuando se tiene fiebre, se debería quedar en casa. Se bebe mucha agua y se duerme mucho. Con fiebre alta se va al médico. No se debe ir al trabajo para que los demás no se pongan enfermos.",
+          "questions": [
+            { "q": "¿Qué se debería hacer con fiebre?", "options": ["Hacer deporte", "Quedarse en casa", "Ir al trabajo"], "answer": 1 },
+            { "q": "¿Cuándo se va al médico?", "options": ["Con fiebre leve", "Con fiebre alta", "Nunca"], "answer": 1 },
+            { "q": "¿Por qué no se debe ir al trabajo?", "options": ["Para que los demás no se pongan enfermos", "Porque está prohibido", "Porque se está cansado"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_08_06",
+          "text": "Tengo un estilo de vida sano. Como mucha fruta y verdura y poco azúcar. Duermo de siete a ocho horas por noche. No bebo alcohol y no fumo.",
+          "questions": [
+            { "q": "¿Qué come la persona mucho?", "options": ["Azúcar", "Fruta y verdura", "Carne"], "answer": 1 },
+            { "q": "¿Cuánto tiempo duerme por noche?", "options": ["De cuatro a cinco horas", "De siete a ocho horas", "Diez horas"], "answer": 1 },
+            { "q": "¿Qué no bebe?", "options": ["Agua", "Alcohol", "Té"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_08_07",
+          "text": "Mi hermano se ha roto la pierna ayer. Se cayó jugando al fútbol. Ahora tiene una escayola y tiene que quedarse en casa. Por suerte no es tan grave.",
+          "questions": [
+            { "q": "¿Qué se ha roto el hermano?", "options": ["El brazo", "La pierna", "La mano"], "answer": 1 },
+            { "q": "¿Cómo ocurrió?", "options": ["Jugando al fútbol", "En bicicleta", "En casa"], "answer": 0 },
+            { "q": "¿Qué tiene que hacer ahora?", "options": ["Tiene que quedarse en casa", "Tiene que trabajar", "Tiene que hacer deporte"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_08_08",
+          "text": "Hago diez minutos de yoga cada noche. Eso me ayuda a relajarme. Mis músculos ya no están tan tensos. Antes de dormir me siento mucho más tranquilo.",
+          "questions": [
+            { "q": "¿Cuándo hace la persona yoga?", "options": ["Por la mañana", "Cada noche", "Solo los fines de semana"], "answer": 1 },
+            { "q": "¿Cuánto tiempo hace yoga?", "options": ["Diez minutos", "Treinta minutos", "Una hora"], "answer": 0 },
+            { "q": "¿Cómo se siente antes de dormir?", "options": ["Más nerviosa", "Más tranquila", "Más cansada"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_08_09",
+          "text": "En el médico a menudo hay que esperar mucho tiempo. Por eso siempre llevo un libro. En la sala de espera hay muchas personas sentadas. Después de diez minutos la médica llama mi nombre.",
+          "questions": [
+            { "q": "¿Qué hay que hacer a menudo en el médico?", "options": ["Deporte", "Esperar mucho tiempo", "Nada"], "answer": 1 },
+            { "q": "¿Qué lleva la persona?", "options": ["Un libro", "Un móvil", "Un café"], "answer": 0 },
+            { "q": "¿Quién llama su nombre?", "options": ["El médico (hombre)", "La médica (mujer)", "La farmacéutica"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_08_10",
+          "text": "Intento tener menos estrés. Hago pausas en el trabajo y voy a pasear al mediodía. Los fines de semana a menudo apago el móvil. Eso me hace mucho bien.",
+          "questions": [
+            { "q": "¿Qué intenta reducir la persona?", "options": ["El deporte", "El estrés", "El sueño"], "answer": 1 },
+            { "q": "¿Qué hace en el trabajo?", "options": ["Hace pausas", "Trabaja más tiempo", "Telefonea"], "answer": 0 },
+            { "q": "¿Qué hace con el móvil los fines de semana?", "options": ["Compra uno nuevo", "A menudo lo apaga", "Lo pierde"], "answer": 1 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "feste_kultur",
+      "title": "Fiestas & Cultura",
+      "level": "A1",
+      "texts": [
+        {
+          "id": "reading_09_01",
+          "text": "La semana que viene Anna cumple años. Va a cumplir 25 años y quiere celebrar una fiesta. Invita a sus amigos y a su familia. Todos traen algo de comer o de beber.",
+          "questions": [
+            { "q": "¿Cuántos años va a cumplir Anna?", "options": ["20", "25", "30"], "answer": 1 },
+            { "q": "¿Qué quiere hacer?", "options": ["Un viaje", "Celebrar una fiesta", "Trabajar"], "answer": 1 },
+            { "q": "¿Qué traen los invitados?", "options": ["Regalos y comida", "Solo bebidas", "Nada"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_09_02",
+          "text": "Celebramos la Navidad tradicionalmente con la familia. El 24 de diciembre decoramos el árbol y comemos juntos. Los niños reciben regalos. Después cantamos canciones y bebemos té.",
+          "questions": [
+            { "q": "¿Cuándo celebran la Navidad?", "options": ["El 23 de diciembre", "El 24 de diciembre", "El 25 de diciembre"], "answer": 1 },
+            { "q": "¿Qué decoran?", "options": ["El árbol", "La puerta", "El coche"], "answer": 0 },
+            { "q": "¿Qué hacen después de comer?", "options": ["Duermen", "Cantan canciones y beben té", "Van a pasear"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_09_03",
+          "text": "Muchas personas celebran la Nochevieja con amigos. Comen bien y beben cava. A medianoche todos miran los fuegos artificiales. Después se desean un feliz año nuevo.",
+          "questions": [
+            { "q": "¿Con quién celebran muchas personas la Nochevieja?", "options": ["Con la familia", "Con amigos", "Solos"], "answer": 1 },
+            { "q": "¿Qué miran a medianoche?", "options": ["Una película", "Los fuegos artificiales", "El reloj"], "answer": 1 },
+            { "q": "¿Qué se desean después?", "options": ["Un feliz año nuevo", "Vacaciones", "Dinero"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_09_04",
+          "text": "La Pascua es en primavera. Muchas familias pintan huevos y los esconden en el jardín. Los niños buscan los huevos y están muy contentos. Por la noche todos comen juntos.",
+          "questions": [
+            { "q": "¿Cuándo es la Pascua?", "options": ["En invierno", "En primavera", "En otoño"], "answer": 1 },
+            { "q": "¿Qué hacen las familias con los huevos?", "options": ["Se los comen enseguida", "Los pintan y los esconden", "Los tiran"], "answer": 1 },
+            { "q": "¿Qué hacen los niños?", "options": ["Buscan los huevos", "Duermen", "Cocinan"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_09_05",
+          "text": "En una boda los novios celebran su amor. Los invitados traen regalos y desean felicidad a la pareja. A menudo hay música y baile. La fiesta a veces dura hasta tarde en la noche.",
+          "questions": [
+            { "q": "¿Quién celebra en una boda?", "options": ["Solo la familia", "Los novios", "Solo los amigos"], "answer": 1 },
+            { "q": "¿Qué traen los invitados?", "options": ["Flores", "Regalos", "Nada"], "answer": 1 },
+            { "q": "¿Cuánto tiempo dura a veces la fiesta?", "options": ["Una hora", "Hasta tarde en la noche", "Una semana"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_09_06",
+          "text": "El carnaval es una gran fiesta en muchas ciudades. La gente lleva disfraces coloridos y máscaras. En las calles hay música y baile. Todos cantan y ríen juntos.",
+          "questions": [
+            { "q": "¿Qué es el carnaval?", "options": ["Una fiesta", "Una gran fiesta", "Un concierto"], "answer": 1 },
+            { "q": "¿Qué lleva la gente?", "options": ["Trajes", "Disfraces y máscaras", "Ropa de deporte"], "answer": 1 },
+            { "q": "¿Qué hay en las calles?", "options": ["Solo comida", "Música y baile", "Solo silencio"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_09_07",
+          "text": "En Alemania, cuando se recibe una invitación, a menudo se llevan flores o vino. Se llega puntual o unos minutos más tarde. Al principio se dice 'buenos días' y se da la mano. Al final se le da las gracias al anfitrión.",
+          "questions": [
+            { "q": "¿Qué se lleva a una invitación?", "options": ["Solo comida", "Flores o vino", "Nada"], "answer": 1 },
+            { "q": "¿Cuándo se llega?", "options": ["Muy temprano", "Puntual o unos minutos más tarde", "Muy tarde"], "answer": 1 },
+            { "q": "¿Qué se hace al final?", "options": ["Se va uno sin despedirse", "Se le dan las gracias al anfitrión", "Se duerme allí"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_09_08",
+          "text": "En mi país hay una gran fiesta de la cosecha. Tiene lugar en otoño. La gente da gracias por la cosecha y celebra en la plaza del mercado. Hay comida tradicional y música.",
+          "questions": [
+            { "q": "¿Cuándo tiene lugar la fiesta de la cosecha?", "options": ["En primavera", "En otoño", "En invierno"], "answer": 1 },
+            { "q": "¿Dónde celebra la gente?", "options": ["En la iglesia", "En la plaza del mercado", "En casa"], "answer": 1 },
+            { "q": "¿Qué hay en la fiesta?", "options": ["Solo música", "Comida tradicional y música", "Solo comida"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_09_09",
+          "text": "En Alemania hay muchos días festivos. En Navidad y en Pascua las tiendas están cerradas. El 1 de mayo es el Día del Trabajo. En estos días la mayoría de la gente tiene libre.",
+          "questions": [
+            { "q": "¿Cuándo están cerradas las tiendas?", "options": ["En Navidad y en Pascua", "Cada día", "En verano"], "answer": 0 },
+            { "q": "¿Qué es el 1 de mayo?", "options": ["Navidad", "El Día del Trabajo", "La Nochevieja"], "answer": 1 },
+            { "q": "¿Qué tiene la mayoría de la gente en los días festivos?", "options": ["Libre", "Vacaciones en el extranjero", "Más trabajo"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_09_10",
+          "text": "Mi amiga se casa el mes que viene. Me ha invitado a la boda. Todavía tengo que comprar un regalo. Creo que le voy a regalar algo para el nuevo piso.",
+          "questions": [
+            { "q": "¿Qué hace la amiga el mes que viene?", "options": ["Se muda", "Se casa", "Celebra su cumpleaños"], "answer": 1 },
+            { "q": "¿A qué ha invitado a la persona?", "options": ["A la boda", "Al cumpleaños", "A la mudanza"], "answer": 0 },
+            { "q": "¿Qué quiere regalar la persona?", "options": ["Algo para el nuevo piso", "Dinero", "Flores"], "answer": 0 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wetter_jahreszeiten",
+      "title": "Tiempo & Estaciones",
+      "level": "A1",
+      "texts": [
+        {
+          "id": "reading_10_01",
+          "text": "En primavera poco a poco hace más calor. Los árboles tienen hojas verdes y muchas flores florecen. La gente vuelve a pasear más a menudo fuera. Pero también llueve a menudo.",
+          "questions": [
+            { "q": "¿Cómo se vuelve el tiempo en primavera?", "options": ["Más frío", "Más cálido", "Igual"], "answer": 1 },
+            { "q": "¿Qué pasa con los árboles?", "options": ["Pierden las hojas", "Tienen hojas verdes", "Se vuelven grises"], "answer": 1 },
+            { "q": "¿Qué hace a menudo la gente?", "options": ["Se queda en casa", "Va a pasear", "Duerme"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_10_02",
+          "text": "En verano a menudo hace mucho calor. Las temperaturas a veces están por encima de 30 grados. Mucha gente va a la piscina o al lago. Por la noche entonces hace un poco más fresco.",
+          "questions": [
+            { "q": "¿Cómo hace a menudo en verano?", "options": ["Frío", "Mucho calor", "Viento"], "answer": 1 },
+            { "q": "¿Adónde va mucha gente?", "options": ["Al cine", "A la piscina o al lago", "A la montaña"], "answer": 1 },
+            { "q": "¿Cómo hace por la noche?", "options": ["Más calor", "Un poco más fresco", "Igual de calor"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_10_03",
+          "text": "En otoño las hojas caen de los árboles. Hace más fresco y llueve más. Los días se vuelven más cortos y las noches más largas. Mucha gente ahora vuelve a beber té.",
+          "questions": [
+            { "q": "¿Qué pasa con las hojas en otoño?", "options": ["Crecen", "Caen de los árboles", "Se vuelven verdes"], "answer": 1 },
+            { "q": "¿Cómo se vuelven los días?", "options": ["Más largos", "Más cortos", "Iguales"], "answer": 1 },
+            { "q": "¿Qué bebe mucha gente en otoño?", "options": ["Café", "Té", "Zumo"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_10_04",
+          "text": "En invierno a menudo hace frío y nieva. Las calles a veces están resbaladizas, por eso hay que conducir con cuidado. Muchos niños construyen un muñeco de nieve. Por la noche las familias están sentadas cómodamente en casa.",
+          "questions": [
+            { "q": "¿Cómo es a menudo el tiempo en invierno?", "options": ["Cálido y soleado", "Frío y nieva", "Solo viento"], "answer": 1 },
+            { "q": "¿Por qué hay que conducir con cuidado?", "options": ["Porque las calles están resbaladizas", "Porque está oscuro", "Porque llueve"], "answer": 0 },
+            { "q": "¿Qué construyen muchos niños?", "options": ["Una casa", "Un muñeco de nieve", "Un coche"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_10_05",
+          "text": "Ayer el tiempo era malo. Llovió todo el día y hacía viento. Me quedé en casa y leí. Hoy vuelve a brillar el sol.",
+          "questions": [
+            { "q": "¿Cómo era el tiempo ayer?", "options": ["Soleado", "Malo", "Cálido"], "answer": 1 },
+            { "q": "¿Qué hizo la persona en casa?", "options": ["Leyó", "Vio la televisión", "Cocinó"], "answer": 0 },
+            { "q": "¿Cómo es el tiempo hoy?", "options": ["Llueve", "Brilla el sol", "Nieva"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_10_06",
+          "text": "En el pronóstico del tiempo se dice qué tiempo hará mañana. Para mañana esperan sol y nubes. Las temperaturas están entre 15 y 20 grados. Por la tarde puede llover.",
+          "questions": [
+            { "q": "¿Qué se dice en el pronóstico del tiempo?", "options": ["Qué tiempo hacía ayer", "Qué tiempo hará mañana", "Solo la hora"], "answer": 1 },
+            { "q": "¿Qué temperaturas esperan para mañana?", "options": ["5 y 10 grados", "15 y 20 grados", "25 y 30 grados"], "answer": 1 },
+            { "q": "¿Cuándo puede llover?", "options": ["Por la mañana", "Por la tarde", "Por la noche"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_10_07",
+          "text": "Cuando llueve siempre necesito un paraguas. Cuando llueve fuerte, a veces me quedo en casa. Con buen tiempo me gusta ir a pasear. La lluvia me parece bien, pero prefiero el sol.",
+          "questions": [
+            { "q": "¿Qué necesita la persona cuando llueve?", "options": ["Una chaqueta", "Un paraguas", "Un sombrero"], "answer": 1 },
+            { "q": "¿Qué hace con buen tiempo?", "options": ["Se queda en casa", "Va a pasear", "Duerme"], "answer": 1 },
+            { "q": "¿Qué prefiere?", "options": ["La lluvia", "El sol", "La nieve"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_10_08",
+          "text": "En los Alpes nieva mucho en invierno. Mucha gente va allí a esquiar. Pero también hay peligros: pueden producirse avalanchas. Por eso hay que prestar atención a las advertencias.",
+          "questions": [
+            { "q": "¿Dónde nieva mucho en invierno?", "options": ["Junto al mar", "En los Alpes", "En la ciudad"], "answer": 1 },
+            { "q": "¿Qué hace mucha gente allí?", "options": ["Nada", "Esquía", "Hace senderismo en la nieve"], "answer": 1 },
+            { "q": "¿A qué hay que prestar atención?", "options": ["A las advertencias", "A la comida", "A la ropa"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "reading_10_09",
+          "text": "En otoño e invierno llevo ropa de abrigo. Necesito una chaqueta, una bufanda y guantes. Cuando hace frío me abrigo bien. En verano entonces basta con una camiseta y un pantalón corto.",
+          "questions": [
+            { "q": "¿Cuándo lleva la persona ropa de abrigo?", "options": ["En verano", "En otoño e invierno", "En primavera"], "answer": 1 },
+            { "q": "¿Qué necesita en invierno?", "options": ["Una camiseta", "Chaqueta, bufanda y guantes", "Solo sandalias"], "answer": 1 },
+            { "q": "¿Qué basta en verano?", "options": ["Un abrigo", "Una camiseta y un pantalón corto", "Botas"], "answer": 1 }
+          ]
+        },
+        {
+          "id": "reading_10_10",
+          "text": "El verano pasado el tiempo era fantástico. Teníamos sol casi cada día y 28 grados. Pasé mucho tiempo en el lago. Este año espero un tiempo igual de bueno.",
+          "questions": [
+            { "q": "¿Cómo era el tiempo el verano pasado?", "options": ["Malo", "Fantástico", "Frío"], "answer": 1 },
+            { "q": "¿Cuántos grados tenían?", "options": ["18", "28", "38"], "answer": 1 },
+            { "q": "¿Qué espera la persona este año?", "options": ["Nieve", "Un tiempo igual de bueno", "Lluvia"], "answer": 1 }
+          ]
+        }
+      ]
+    }
+  ]
+}
