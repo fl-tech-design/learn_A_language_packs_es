@@ -1,6 +1,11 @@
 {
   "infinitive": "venir",
   "ipa": "beˈniɾ",
+  "tags": {
+    "topic": "transport",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "irregular",
   "collocations": [
     "venir a casa",

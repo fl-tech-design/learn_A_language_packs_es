@@ -1,6 +1,11 @@
 {
   "infinitive": "leer",
   "ipa": "leˈeɾ",
+  "tags": {
+    "topic": "leisure",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "regular",
   "past": {
     "translations": [

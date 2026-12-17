@@ -1,6 +1,11 @@
 {
   "infinitive": "entender",
   "ipa": "entenˈdeɾ",
+  "tags": {
+    "topic": "people",
+    "freq": "medium",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "irregular",
   "past": {
     "translations": [

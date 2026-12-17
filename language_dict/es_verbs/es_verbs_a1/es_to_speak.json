@@ -1,6 +1,11 @@
 {
   "infinitive": "hablar",
   "ipa": "aˈβlaɾ",
+  "tags": {
+    "topic": "people",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "regular",
   "collocations": [
     "hablar español",

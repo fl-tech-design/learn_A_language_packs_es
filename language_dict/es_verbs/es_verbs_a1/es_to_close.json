@@ -1,6 +1,11 @@
 {
   "infinitive": "cerrar",
   "ipa": "θeˈraɾ",
+  "tags": {
+    "topic": "home",
+    "freq": "medium",
+    "sublevel": "a1_2"
+  },
   "conjugation_type": "irregular",
   "collocations": [
     "cerrar la puerta",

@@ -11,6 +11,11 @@
       "plural": "los hombres",
       "plural_type": "regular",
       "ipa": "ˈombɾe",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El hombre es alto.",
         "Conozco al hombre."
@@ -42,6 +47,11 @@
       "plural": "las mujeres",
       "plural_type": "regular",
       "ipa": "muˈxeɾ",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La mujer es profesora.",
         "La mujer vive aquí."
@@ -73,6 +83,11 @@
       "plural": "los niños",
       "plural_type": "regular",
       "ipa": "ˈniɲo",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El niño juega en el jardín.",
         "Veo a un niño."
@@ -104,6 +119,11 @@
       "plural": "las familias",
       "plural_type": "regular",
       "ipa": "faˈmilja",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Mi familia es grande.",
         "La familia vive en Berlín."
@@ -135,6 +155,11 @@
       "plural": "los amigos",
       "plural_type": "regular",
       "ipa": "aˈmiɣo",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Este es mi amigo.",
         "Mi amigo es de España."
@@ -166,6 +191,11 @@
       "plural": "las amigas",
       "plural_type": "regular",
       "ipa": "aˈmiɣa",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Mi amiga se llama Anna.",
         "Me encuentro con mi amiga."
@@ -197,6 +227,11 @@
       "plural": "los padres",
       "plural_type": "regular",
       "ipa": "ˈpaðɾe",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Mi padre trabaja mucho.",
         "El padre cocina hoy."
@@ -228,6 +263,11 @@
       "plural": "las madres",
       "plural_type": "regular",
       "ipa": "ˈmaðɾe",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Mi madre es médica.",
         "La madre lee un libro."
@@ -259,6 +299,11 @@
       "plural": "los hermanos",
       "plural_type": "regular",
       "ipa": "eɾˈmano",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Mi hermano tiene diez años.",
         "Tengo un hermano."
@@ -290,6 +335,11 @@
       "plural": "las hermanas",
       "plural_type": "regular",
       "ipa": "eɾˈmana",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Mi hermana vive en Hamburgo.",
         "Quiero a mi hermana."
@@ -321,6 +371,11 @@
       "plural": "los hijos",
       "plural_type": "regular",
       "ipa": "ˈixo",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "El hijo juega al fútbol.",
         "Este es mi hijo."
@@ -352,6 +407,11 @@
       "plural": "las hijas",
       "plural_type": "regular",
       "ipa": "ˈixa",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Mi hija va a la escuela.",
         "Ella tiene una hija."
@@ -383,6 +443,11 @@
       "plural": "los chicos",
       "plural_type": "regular",
       "ipa": "ˈtʃiko",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El chico es muy simpático.",
         "Al chico le gusta jugar."
@@ -414,6 +479,11 @@
       "plural": "las chicas",
       "plural_type": "regular",
       "ipa": "ˈtʃika",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La chica canta bonito.",
         "Conozco a la chica."
@@ -445,6 +515,11 @@
       "plural": "los vecinos",
       "plural_type": "regular",
       "ipa": "beˈθino",
+      "tags": {
+        "topic": "people",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Mi vecino es amable.",
         "El vecino me ayuda."
@@ -476,6 +551,11 @@
       "plural": "los pisos",
       "plural_type": "regular",
       "ipa": "ˈpiso",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El piso es pequeño.",
         "Busco un piso."
@@ -511,6 +591,11 @@
       "plural": "las casas",
       "plural_type": "regular",
       "ipa": "ˈkasa",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La casa es vieja.",
         "Tenemos una casa."
@@ -542,6 +627,11 @@
       "plural": "las habitaciones",
       "plural_type": "regular",
       "ipa": "abitaˈθjon",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Mi habitación es grande.",
         "La habitación tiene una ventana."
@@ -577,6 +667,11 @@
       "plural": "las cocinas",
       "plural_type": "regular",
       "ipa": "koˈθina",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La cocina es moderna.",
         "Cocino en la cocina."
@@ -608,6 +703,11 @@
       "plural": "los baños",
       "plural_type": "regular",
       "ipa": "ˈbaɲo",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El baño está limpio.",
         "Limpio el baño."
@@ -639,6 +739,11 @@
       "plural": "los dormitorios",
       "plural_type": "regular",
       "ipa": "doɾmiˈtoɾjo",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "El dormitorio está arriba.",
         "Duermo en el dormitorio."
@@ -670,6 +775,11 @@
       "plural": "los salones",
       "plural_type": "regular",
       "ipa": "saˈlon",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "En el salón hay un sofá.",
         "Nos sentamos en el salón."
@@ -701,6 +811,11 @@
       "plural": "las mesas",
       "plural_type": "regular",
       "ipa": "ˈmesa",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La mesa es grande.",
         "El libro está sobre la mesa."
@@ -732,6 +847,11 @@
       "plural": "las sillas",
       "plural_type": "regular",
       "ipa": "ˈsiʝa",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La silla es cómoda.",
         "Me siento en la silla."
@@ -763,6 +883,11 @@
       "plural": "las camas",
       "plural_type": "regular",
       "ipa": "ˈkama",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La cama es blanda.",
         "Voy a la cama."
@@ -794,6 +919,11 @@
       "plural": "los armarios",
       "plural_type": "regular",
       "ipa": "aɾˈmaɾjo",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "El armario es nuevo.",
         "La ropa está en el armario."
@@ -825,6 +955,11 @@
       "plural": "los sofás",
       "plural_type": "regular",
       "ipa": "soˈfa",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "El sofá es gris.",
         "Nos sentamos en el sofá."
@@ -856,6 +991,11 @@
       "plural": "las lámparas",
       "plural_type": "regular",
       "ipa": "ˈlampaɾa",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "La lámpara está rota.",
         "La lámpara está sobre la mesa."
@@ -887,6 +1027,11 @@
       "plural": "las puertas",
       "plural_type": "regular",
       "ipa": "ˈpweɾta",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La puerta está abierta.",
         "Por favor, cierra la puerta."
@@ -918,6 +1063,11 @@
       "plural": "las ventanas",
       "plural_type": "regular",
       "ipa": "benˈtana",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La ventana es grande.",
         "Por favor, abre la ventana."
@@ -949,6 +1099,11 @@
       "plural": "los balcones",
       "plural_type": "regular",
       "ipa": "balˈkon",
+      "tags": {
+        "topic": "home",
+        "freq": "low",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Tenemos un balcón.",
         "Me gusta sentarme en el balcón."
@@ -980,6 +1135,11 @@
       "plural": "los jardines",
       "plural_type": "regular",
       "ipa": "xaɾˈðin",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "El jardín es bonito.",
         "Los niños juegan en el jardín."
@@ -1011,6 +1171,11 @@
       "plural": "los alquileres",
       "plural_type": "regular",
       "ipa": "alkiˈleɾ",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "El alquiler es caro.",
         "Pago el alquiler a fin de mes."
@@ -1042,6 +1207,11 @@
       "plural": "los panes",
       "plural_type": "regular",
       "ipa": "pan",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El pan está fresco.",
         "Compro pan en la panadería."
@@ -1073,6 +1243,11 @@
       "plural": "los quesos",
       "plural_type": "regular",
       "ipa": "ˈkeso",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El queso sabe bien.",
         "Como pan con queso."
@@ -1104,6 +1279,11 @@
       "plural": "las manzanas",
       "plural_type": "regular",
       "ipa": "manˈθana",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La manzana es roja.",
         "Como una manzana cada día."
@@ -1135,6 +1315,11 @@
       "plural": "los plátanos",
       "plural_type": "regular",
       "ipa": "ˈplatano",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El plátano es amarillo.",
         "Compro tres plátanos."
@@ -1166,6 +1351,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈaɣwa",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "El agua está fría.",
@@ -1194,6 +1384,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "kaˈfe",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "El café está caliente.",
@@ -1226,6 +1421,11 @@
       "plural": "los tés",
       "plural_type": "regular",
       "ipa": "te",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El té sabe bien.",
         "Me gusta beber té."
@@ -1257,6 +1457,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈletʃe",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually no plural",
       "examples": [
         "La leche está fresca.",
@@ -1285,6 +1490,11 @@
       "plural": "los huevos",
       "plural_type": "regular",
       "ipa": "ˈweβo",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El huevo está cocido.",
         "Como dos huevos para desayunar."
@@ -1316,6 +1526,11 @@
       "plural": "los pescados",
       "plural_type": "regular",
       "ipa": "pesˈkaðo",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El pescado está delicioso.",
         "Me gusta comer pescado."
@@ -1347,6 +1562,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈkaɾne",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "La carne es cara.",
@@ -1375,6 +1595,11 @@
       "plural": "las ensaladas",
       "plural_type": "regular",
       "ipa": "ensaˈlaða",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "La ensalada está fresca.",
         "Tomo la ensalada."
@@ -1406,6 +1631,11 @@
       "plural": "las sopas",
       "plural_type": "regular",
       "ipa": "ˈsopa",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "La sopa está caliente.",
         "La sopa sabe bien."
@@ -1437,6 +1667,11 @@
       "plural": "los pasteles",
       "plural_type": "regular",
       "ipa": "pasˈtel",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El pastel es dulce.",
         "Horneo un pastel."
@@ -1468,6 +1703,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "eˈlaðo",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "El helado está frío.",
@@ -1496,6 +1736,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈfɾuta",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "usually singular",
       "examples": [
         "La fruta está fresca.",
@@ -1524,6 +1769,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "beɾˈduɾa",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "usually singular",
       "examples": [
         "La verdura es sana.",
@@ -1552,6 +1802,11 @@
       "plural": "los zumos",
       "plural_type": "regular",
       "ipa": "ˈθumo",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "El zumo es dulce.",
         "Bebo un zumo."
@@ -1583,6 +1838,11 @@
       "plural": "los trabajos",
       "plural_type": "regular",
       "ipa": "tɾaˈβaxo",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El trabajo me gusta.",
         "Voy al trabajo."
@@ -1618,6 +1878,11 @@
       "plural": "las profesiones",
       "plural_type": "regular",
       "ipa": "pɾofeˈsjon",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "¿Cuál es tu profesión?",
         "Mi profesión es profesor."
@@ -1649,6 +1914,11 @@
       "plural": "las oficinas",
       "plural_type": "regular",
       "ipa": "ofiˈθina",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "La oficina está en el tercer piso.",
         "Trabajo en la oficina."
@@ -1680,6 +1950,11 @@
       "plural": "las citas",
       "plural_type": "regular",
       "ipa": "ˈθita",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Tengo una cita a las 10.",
         "La cita es importante."
@@ -1715,6 +1990,11 @@
       "plural": "las pausas",
       "plural_type": "regular",
       "ipa": "ˈpausa",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Hacemos una pausa.",
         "La pausa es a las 12."
@@ -1750,6 +2030,11 @@
       "plural": "los ordenadores",
       "plural_type": "regular",
       "ipa": "oɾðenaˈðoɾ",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El ordenador es nuevo.",
         "Trabajo con el ordenador."
@@ -1781,6 +2066,11 @@
       "plural": "los teléfonos",
       "plural_type": "regular",
       "ipa": "teˈlefono",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El teléfono suena.",
         "Mi teléfono está roto."
@@ -1812,6 +2102,11 @@
       "plural": "los correos electrónicos",
       "plural_type": "regular",
       "ipa": "koˈreo elekˈtɾoniko",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Escribo un correo electrónico.",
         "He recibido un correo electrónico."
@@ -1847,6 +2142,11 @@
       "plural": "los días",
       "plural_type": "regular",
       "ipa": "ˈdia",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El día es bonito.",
         "Tengo un buen día."
@@ -1878,6 +2178,11 @@
       "plural": "las semanas",
       "plural_type": "regular",
       "ipa": "seˈmana",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La semana es larga.",
         "Trabajo cinco días por semana."
@@ -1909,6 +2214,11 @@
       "plural": "los meses",
       "plural_type": "regular",
       "ipa": "mes",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El mes casi ha terminado.",
         "Pago el alquiler cada mes."
@@ -1940,6 +2250,11 @@
       "plural": "los años",
       "plural_type": "regular",
       "ipa": "ˈaɲo",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El año tiene doce meses.",
         "Llevo un año aprendiendo alemán."
@@ -1971,6 +2286,11 @@
       "plural": "los relojes",
       "plural_type": "regular",
       "ipa": "reˈlox",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El reloj está roto.",
         "¿Qué hora es?"
@@ -2002,6 +2322,11 @@
       "plural": "las mañanas",
       "plural_type": "regular",
       "ipa": "maˈɲana",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La mañana es tranquila.",
         "Por la mañana bebo café."
@@ -2033,6 +2358,11 @@
       "plural": "las tardes",
       "plural_type": "regular",
       "ipa": "ˈtaɾðe",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La tarde es bonita.",
         "Por la tarde veo la tele."
@@ -2064,6 +2394,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "deˈpoɾte",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "El deporte es sano.",
@@ -2096,6 +2431,11 @@
       "plural": "los cines",
       "plural_type": "regular",
       "ipa": "ˈθine",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El cine es nuevo.",
         "Vamos al cine."
@@ -2131,6 +2471,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈmusika",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "La música está alta.",
@@ -2163,6 +2508,11 @@
       "plural": "los parques",
       "plural_type": "regular",
       "ipa": "ˈpaɾke",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El parque es grande.",
         "Vamos al parque."
@@ -2194,6 +2544,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈtjempo",
+      "tags": {
+        "topic": "weather",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "El tiempo es bueno.",
@@ -2222,6 +2577,11 @@
       "plural": "los libros",
       "plural_type": "regular",
       "ipa": "ˈliβɾo",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El libro es interesante.",
         "Leo un libro."
@@ -2253,6 +2613,11 @@
       "plural": "las películas",
       "plural_type": "regular",
       "ipa": "peˈlikula",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La película es buena.",
         "Veo una película."
@@ -2284,6 +2649,11 @@
       "plural": "los juegos",
       "plural_type": "regular",
       "ipa": "ˈxweɣo",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El juego es divertido.",
         "Jugamos un juego."
@@ -2315,6 +2685,11 @@
       "plural": "las pelotas",
       "plural_type": "regular",
       "ipa": "peˈlota",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La pelota es redonda.",
         "Los niños juegan con la pelota."
@@ -2346,6 +2721,11 @@
       "plural": "las bicicletas",
       "plural_type": "regular",
       "ipa": "biθiˈkleta",
+      "tags": {
+        "topic": "transport",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La bicicleta es nueva.",
         "Monto en bicicleta."
@@ -2377,6 +2757,11 @@
       "plural": "los lagos",
       "plural_type": "regular",
       "ipa": "ˈlaɣo",
+      "tags": {
+        "topic": "nature",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "El lago es profundo.",
         "Nadamos en el lago."
@@ -2408,6 +2793,11 @@
       "plural": "las montañas",
       "plural_type": "regular",
       "ipa": "monˈtaɲa",
+      "tags": {
+        "topic": "nature",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La montaña es alta.",
         "Hacemos senderismo en las montañas."
@@ -2439,6 +2829,11 @@
       "plural": "las ciudades",
       "plural_type": "regular",
       "ipa": "θjuˈðað",
+      "tags": {
+        "topic": "nature",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La ciudad es grande.",
         "Vivo en una ciudad pequeña."
@@ -2470,6 +2865,11 @@
       "plural": "los países",
       "plural_type": "regular",
       "ipa": "paˈis",
+      "tags": {
+        "topic": "nature",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El país es bonito.",
         "Soy de un país cálido."
@@ -2501,6 +2901,11 @@
       "plural": "las calles",
       "plural_type": "regular",
       "ipa": "ˈkaʝe",
+      "tags": {
+        "topic": "transport",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La calle es larga.",
         "Vivo en esta calle."

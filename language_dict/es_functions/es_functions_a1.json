@@ -8,6 +8,11 @@
       "group": "numbers",
       "word": "cero",
       "ipa": "ˈθeɾo",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Tengo cero errores.",
         "La temperatura es cero grados."
@@ -32,6 +37,11 @@
       "group": "numbers",
       "word": "uno",
       "ipa": "ˈuno",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "antes de sustantivo: un/una",
       "examples": [
         "¡Uno, dos, tres!",
@@ -57,6 +67,11 @@
       "group": "numbers",
       "word": "dos",
       "ipa": "dos",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Tengo dos hijos.",
         "Dos cafés, por favor."
@@ -81,6 +96,11 @@
       "group": "numbers",
       "word": "tres",
       "ipa": "tɾes",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Somos tres personas.",
         "Vivo en la habitación tres."
@@ -105,6 +125,11 @@
       "group": "numbers",
       "word": "cuatro",
       "ipa": "ˈkwatɾo",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La mesa tiene cuatro patas.",
         "Vengo a las cuatro."
@@ -129,6 +154,11 @@
       "group": "numbers",
       "word": "cinco",
       "ipa": "ˈθinko",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Trabajo cinco días a la semana.",
         "Cuesta cinco euros."
@@ -153,6 +183,11 @@
       "group": "numbers",
       "word": "seis",
       "ipa": "seis",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Mi hijo tiene seis años.",
         "Me levanto a las seis."
@@ -177,6 +212,11 @@
       "group": "numbers",
       "word": "siete",
       "ipa": "ˈsjete",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La semana tiene siete días.",
         "Me levanto a las siete."
@@ -201,6 +241,11 @@
       "group": "numbers",
       "word": "ocho",
       "ipa": "ˈotʃo",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El curso empieza a las ocho.",
         "Trabajo ocho horas."
@@ -225,6 +270,11 @@
       "group": "numbers",
       "word": "nueve",
       "ipa": "ˈnweβe",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La tienda abre a las nueve.",
         "Las nueve es demasiado tarde."
@@ -249,6 +299,11 @@
       "group": "numbers",
       "word": "diez",
       "ipa": "djeθ",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Cuento hasta diez.",
         "Diez minutos, por favor."
@@ -273,6 +328,11 @@
       "group": "numbers",
       "word": "once",
       "ipa": "ˈonθe",
+      "tags": {
+        "topic": "numbers",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Son las once.",
         "Once niños están aquí."
@@ -297,6 +357,11 @@
       "group": "numbers",
       "word": "doce",
       "ipa": "ˈdoθe",
+      "tags": {
+        "topic": "numbers",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El año tiene doce meses.",
         "Son las doce."
@@ -321,6 +386,11 @@
       "group": "numbers",
       "word": "trece",
       "ipa": "ˈtɾeθe",
+      "tags": {
+        "topic": "numbers",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Mi hijo tiene trece años.",
         "Somos trece personas."
@@ -345,6 +415,11 @@
       "group": "numbers",
       "word": "veinte",
       "ipa": "ˈbeinte",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Cuesta veinte euros.",
         "Tengo veinte años."
@@ -369,6 +444,11 @@
       "group": "numbers",
       "word": "treinta",
       "ipa": "ˈtɾeinta",
+      "tags": {
+        "topic": "numbers",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "El mes tiene treinta días.",
         "Necesito treinta minutos."
@@ -393,6 +473,11 @@
       "group": "numbers",
       "word": "cien",
       "ipa": "θjen",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Cuesta cien euros.",
         "Cuento hasta cien."
@@ -417,6 +502,11 @@
       "group": "numbers",
       "word": "mil",
       "ipa": "mil",
+      "tags": {
+        "topic": "numbers",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Cuesta mil euros.",
         "¡Mil gracias!"
@@ -441,6 +531,11 @@
       "group": "numbers",
       "word": "primero",
       "ipa": "pɾiˈmeɾo",
+      "tags": {
+        "topic": "numbers",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "ordinal, se declina; ante sustantivo masculino: primer",
       "examples": [
         "Es mi primer día.",
@@ -466,6 +561,11 @@
       "group": "numbers",
       "word": "segundo",
       "ipa": "seˈɣundo",
+      "tags": {
+        "topic": "numbers",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "ordinal, se declina",
       "examples": [
         "Vivo en el segundo piso.",
@@ -491,6 +591,11 @@
       "group": "time",
       "word": "¿Qué hora es?",
       "ipa": "ˈke ˈoɾa es",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "¿Qué hora es?",
         "¿Qué hora es ahora?"
@@ -515,6 +620,11 @@
       "group": "time",
       "word": "las ocho",
       "ipa": "las ˈotʃo",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Son las ocho.",
         "El tren llega a las ocho."
@@ -539,6 +649,11 @@
       "group": "time",
       "word": "las ocho y media",
       "ipa": "las ˈotʃo i ˈmeðja",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "= 8:30",
       "examples": [
         "Son las ocho y media.",
@@ -564,6 +679,11 @@
       "group": "time",
       "word": "las ocho y cuarto",
       "ipa": "las ˈotʃo i ˈkwaɾto",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "= 8:15",
       "examples": [
         "Son las ocho y cuarto.",
@@ -589,6 +709,11 @@
       "group": "time",
       "word": "las nueve menos cuarto",
       "ipa": "las ˈnweβe ˈmenos ˈkwaɾto",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "= 8:45",
       "examples": [
         "Son las nueve menos cuarto.",
@@ -614,6 +739,11 @@
       "group": "time",
       "word": "las ocho en punto",
       "ipa": "las ˈotʃo en ˈpunto",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "exactamente 8:00",
       "examples": [
         "La cita es a las ocho en punto.",
@@ -639,6 +769,11 @@
       "group": "time",
       "word": "poco después de las ocho",
       "ipa": "ˈpoko ðesˈpwes ðe las ˈotʃo",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "aprox. 8:05",
       "examples": [
         "Son poco después de las ocho.",
@@ -664,6 +799,11 @@
       "group": "time",
       "word": "poco antes de las ocho",
       "ipa": "ˈpoko ˈantes ðe las ˈotʃo",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "aprox. 7:55",
       "examples": [
         "Son poco antes de las ocho.",
@@ -689,6 +829,11 @@
       "group": "time",
       "word": "el mediodía",
       "ipa": "el meðjoˈdia",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Es el mediodía.",
         "Comemos al mediodía."
@@ -713,6 +858,11 @@
       "group": "time",
       "word": "la medianoche",
       "ipa": "la meðjaˈnotʃe",
+      "tags": {
+        "topic": "time",
+        "freq": "low",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Es la medianoche.",
         "El tren sale a la medianoche."
@@ -737,6 +887,11 @@
       "group": "time",
       "word": "por la mañana",
       "ipa": "poɾ la maˈɲana",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "temprano",
       "examples": [
         "Me levanto a las siete por la mañana.",
@@ -762,6 +917,11 @@
       "group": "time",
       "word": "por la mañana",
       "ipa": "poɾ la maˈɲana",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "media mañana",
       "examples": [
         "El curso es por la mañana.",
@@ -787,6 +947,11 @@
       "group": "time",
       "word": "al mediodía",
       "ipa": "al meðjoˈdia",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Comemos al mediodía.",
         "Al mediodía la calle está llena."
@@ -811,6 +976,11 @@
       "group": "time",
       "word": "por la tarde",
       "ipa": "poɾ la ˈtaɾðe",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Por la tarde tengo tiempo.",
         "Estudio alemán por la tarde."
@@ -835,6 +1005,11 @@
       "group": "time",
       "word": "por la noche",
       "ipa": "poɾ la ˈnotʃe",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "temprano en la noche",
       "examples": [
         "Por la noche veo la tele.",
@@ -860,6 +1035,11 @@
       "group": "time",
       "word": "por la noche",
       "ipa": "poɾ la ˈnotʃe",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "tarde en la noche",
       "examples": [
         "Por la noche hay silencio.",
@@ -885,6 +1065,11 @@
       "group": "time",
       "word": "temprano",
       "ipa": "temˈpɾano",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Me levanto temprano.",
         "Por la mañana todavía es temprano."
@@ -909,6 +1094,11 @@
       "group": "time",
       "word": "tarde",
       "ipa": "ˈtaɾðe",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Ya es tarde.",
         "Llego tarde a casa."
@@ -933,6 +1123,11 @@
       "group": "days",
       "word": "lunes",
       "ipa": "ˈlunes",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Hoy es lunes.",
         "El lunes tengo una cita."
@@ -957,6 +1152,11 @@
       "group": "days",
       "word": "martes",
       "ipa": "ˈmaɾtes",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Mañana es martes.",
         "El martes trabajo."
@@ -981,6 +1181,11 @@
       "group": "days",
       "word": "miércoles",
       "ipa": "ˈmjeɾkoles",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Hoy es miércoles.",
         "El miércoles hay curso."
@@ -1005,6 +1210,11 @@
       "group": "days",
       "word": "jueves",
       "ipa": "ˈxweβes",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "La cita es el jueves.",
         "El jueves voy a nadar."
@@ -1029,6 +1239,11 @@
       "group": "days",
       "word": "viernes",
       "ipa": "ˈbjeɾnes",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El viernes termino el trabajo.",
         "El viernes es mi día favorito."
@@ -1053,6 +1268,11 @@
       "group": "days",
       "word": "sábado",
       "ipa": "ˈsaβaðo",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El sábado hago la compra.",
         "Los sábados duermo hasta tarde."
@@ -1077,6 +1297,11 @@
       "group": "days",
       "word": "domingo",
       "ipa": "doˈmiŋɡo",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El domingo visito a mi familia.",
         "Los domingos todo está cerrado."
@@ -1101,6 +1326,11 @@
       "group": "days",
       "word": "el fin de semana",
       "ipa": "el ˈfin de seˈmana",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El fin de semana estoy libre.",
         "¡Buen fin de semana!"
@@ -1125,6 +1355,11 @@
       "group": "days",
       "word": "el día laborable",
       "ipa": "el ˈdia laβoˈɾaβle",
+      "tags": {
+        "topic": "time",
+        "freq": "low",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "En los días laborables trabajo.",
         "En días laborables hay mucho ruido aquí."
@@ -1149,6 +1384,11 @@
       "group": "days",
       "word": "el día festivo",
       "ipa": "el ˈdia fesˈtiβo",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Hoy es un día festivo.",
         "En el día festivo estoy libre."
@@ -1173,6 +1413,11 @@
       "group": "days",
       "word": "la vida cotidiana",
       "ipa": "la ˈbiða kotiˈðjana",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "En la vida cotidiana tengo poco tiempo.",
         "La vida cotidiana a veces es estresante."
@@ -1197,6 +1442,11 @@
       "group": "months",
       "word": "enero",
       "ipa": "eˈneɾo",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "En enero hace frío.",
         "Mi cumpleaños es en enero."
@@ -1221,6 +1471,11 @@
       "group": "months",
       "word": "febrero",
       "ipa": "feβˈɾeɾo",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "En febrero hay carnaval.",
         "Febrero tiene 28 días."
@@ -1245,6 +1500,11 @@
       "group": "months",
       "word": "marzo",
       "ipa": "ˈmaɾθo",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "En marzo empieza la primavera.",
         "Mi curso empieza en marzo."
@@ -1269,6 +1529,11 @@
       "group": "months",
       "word": "abril",
       "ipa": "aˈβɾil",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "En abril llueve mucho.",
         "¡Tontos de abril!"
@@ -1293,6 +1558,11 @@
       "group": "months",
       "word": "mayo",
       "ipa": "ˈmaʝo",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "En mayo hace buen tiempo.",
         "Mayo tiene 31 días."
@@ -1317,6 +1587,11 @@
       "group": "months",
       "word": "junio",
       "ipa": "ˈxunjo",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "En junio llega el verano.",
         "Mis vacaciones son en junio."
@@ -1341,6 +1616,11 @@
       "group": "months",
       "word": "julio",
       "ipa": "ˈxuljo",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "En julio hace calor.",
         "Las vacaciones son en julio."
@@ -1365,6 +1645,11 @@
       "group": "months",
       "word": "agosto",
       "ipa": "aˈɣosto",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "En agosto vamos al mar.",
         "Agosto es cálido."
@@ -1389,6 +1674,11 @@
       "group": "months",
       "word": "septiembre",
       "ipa": "sepˈtjembɾe",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "En septiembre empieza la escuela.",
         "El otoño empieza en septiembre."
@@ -1413,6 +1703,11 @@
       "group": "months",
       "word": "octubre",
       "ipa": "okˈtuβɾe",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "En octubre es la Oktoberfest.",
         "Las hojas caen en octubre."
@@ -1437,6 +1732,11 @@
       "group": "months",
       "word": "noviembre",
       "ipa": "noˈβjembɾe",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "En noviembre el cielo está gris.",
         "Noviembre es frío."
@@ -1461,6 +1761,11 @@
       "group": "months",
       "word": "diciembre",
       "ipa": "diˈθjembɾe",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "En diciembre es Navidad.",
         "Diciembre es mi mes favorito."
@@ -1485,6 +1790,11 @@
       "group": "seasons",
       "word": "la primavera",
       "ipa": "la pɾimaˈβeɾa",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Ya es primavera.",
         "En primavera florecen las flores."
@@ -1509,6 +1819,11 @@
       "group": "seasons",
       "word": "el verano",
       "ipa": "el beˈɾano",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El verano es caluroso.",
         "En verano vamos a nadar."
@@ -1533,6 +1848,11 @@
       "group": "seasons",
       "word": "el otoño",
       "ipa": "el oˈtoɲo",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El otoño es colorido.",
         "En otoño llueve mucho."
@@ -1557,6 +1877,11 @@
       "group": "seasons",
       "word": "el invierno",
       "ipa": "el imˈbjeɾno",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "El invierno es frío.",
         "En invierno nieva."
@@ -1581,6 +1906,11 @@
       "group": "seasons",
       "word": "en primavera",
       "ipa": "en pɾimaˈβeɾa",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "en + estación, sin artículo",
       "examples": [
         "En primavera hace calor.",
@@ -1606,6 +1936,11 @@
       "group": "seasons",
       "word": "en verano",
       "ipa": "en beˈɾano",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "en + estación, sin artículo",
       "examples": [
         "En verano vamos al mar.",
@@ -1631,6 +1966,11 @@
       "group": "seasons",
       "word": "en otoño",
       "ipa": "en oˈtoɲo",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "en + estación, sin artículo",
       "examples": [
         "En otoño las hojas son coloridas.",
@@ -1656,6 +1996,11 @@
       "group": "seasons",
       "word": "en invierno",
       "ipa": "en imˈbjeɾno",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "en + estación, sin artículo",
       "examples": [
         "En invierno oscurece temprano.",
@@ -1681,6 +2026,11 @@
       "group": "colors",
       "word": "rojo",
       "ipa": "ˈroxo",
+      "tags": {
+        "topic": "colours",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "adjetivo de color, se declina",
       "examples": [
         "La rosa es roja.",
@@ -1706,6 +2056,11 @@
       "group": "colors",
       "word": "azul",
       "ipa": "aˈθul",
+      "tags": {
+        "topic": "colours",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "adjetivo de color, invariable en género",
       "examples": [
         "El cielo es azul.",
@@ -1731,6 +2086,11 @@
       "group": "colors",
       "word": "amarillo",
       "ipa": "amaˈɾiʝo",
+      "tags": {
+        "topic": "colours",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "adjetivo de color, se declina",
       "examples": [
         "El sol es amarillo.",
@@ -1756,6 +2116,11 @@
       "group": "colors",
       "word": "verde",
       "ipa": "ˈbeɾðe",
+      "tags": {
+        "topic": "colours",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "adjetivo de color, invariable en género",
       "examples": [
         "La hierba es verde.",
@@ -1781,6 +2146,11 @@
       "group": "colors",
       "word": "negro",
       "ipa": "ˈneɣɾo",
+      "tags": {
+        "topic": "colours",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "adjetivo de color, se declina",
       "examples": [
         "El café es negro.",
@@ -1806,6 +2176,11 @@
       "group": "colors",
       "word": "blanco",
       "ipa": "ˈblanko",
+      "tags": {
+        "topic": "colours",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "adjetivo de color, se declina",
       "examples": [
         "La nieve es blanca.",
@@ -1831,6 +2206,11 @@
       "group": "colors",
       "word": "gris",
       "ipa": "ɡɾis",
+      "tags": {
+        "topic": "colours",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "adjetivo de color, invariable en género",
       "examples": [
         "El cielo es gris.",
@@ -1856,6 +2236,11 @@
       "group": "colors",
       "word": "marrón",
       "ipa": "maˈron",
+      "tags": {
+        "topic": "colours",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "adjetivo de color, se declina",
       "examples": [
         "La mesa es marrón.",
@@ -1881,6 +2266,11 @@
       "group": "colors",
       "word": "naranja",
       "ipa": "naˈɾanxa",
+      "tags": {
+        "topic": "colours",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "adjetivo de color, invariable en género",
       "examples": [
         "La naranja es naranja.",
@@ -1906,6 +2296,11 @@
       "group": "colors",
       "word": "rosa",
       "ipa": "ˈrosa",
+      "tags": {
+        "topic": "colours",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "adjetivo de color, invariable en género",
       "examples": [
         "El vestido es rosa.",
@@ -1931,6 +2326,11 @@
       "group": "colors",
       "word": "morado",
       "ipa": "moˈɾaðo",
+      "tags": {
+        "topic": "colours",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "adjetivo de color, se declina",
       "examples": [
         "La flor es morada.",
@@ -1956,6 +2356,11 @@
       "group": "colors",
       "word": "el color",
       "ipa": "el koˈloɾ",
+      "tags": {
+        "topic": "colours",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "¿Qué color te gusta?",
         "El azul es mi color favorito."
@@ -1980,6 +2385,11 @@
       "group": "prepositions",
       "word": "en",
       "ipa": "en",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "lugar dentro de",
       "examples": [
         "Estoy en la escuela.",
@@ -2005,6 +2415,11 @@
       "group": "prepositions",
       "word": "en",
       "ipa": "en",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "lugar sobre superficie vertical",
       "examples": [
         "El cuadro está en la pared.",
@@ -2030,6 +2445,11 @@
       "group": "prepositions",
       "word": "sobre",
       "ipa": "ˈsoβɾe",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "lugar sobre",
       "examples": [
         "El libro está sobre la mesa.",
@@ -2055,6 +2475,11 @@
       "group": "prepositions",
       "word": "debajo de",
       "ipa": "deˈbaxo ðe",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "lugar debajo",
       "examples": [
         "El gato está debajo de la mesa.",
@@ -2080,6 +2505,11 @@
       "group": "prepositions",
       "word": "encima de",
       "ipa": "enˈθima ðe",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "lugar arriba",
       "examples": [
         "La lámpara cuelga encima de la mesa.",
@@ -2105,6 +2535,11 @@
       "group": "prepositions",
       "word": "delante de",
       "ipa": "deˈlante ðe",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "lugar delante",
       "examples": [
         "Estoy delante de la puerta.",
@@ -2130,6 +2565,11 @@
       "group": "prepositions",
       "word": "detrás de",
       "ipa": "deˈtɾas ðe",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "lugar detrás",
       "examples": [
         "El jardín está detrás de la casa.",
@@ -2155,6 +2595,11 @@
       "group": "prepositions",
       "word": "al lado de",
       "ipa": "al ˈlaðo ðe",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "lugar al lado",
       "examples": [
         "El banco está al lado del árbol.",
@@ -2180,6 +2625,11 @@
       "group": "prepositions",
       "word": "entre",
       "ipa": "ˈentɾe",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "lugar en medio",
       "examples": [
         "El libro está entre los CD.",
@@ -2205,6 +2655,11 @@
       "group": "prepositions",
       "word": "con",
       "ipa": "kon",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "acompañamiento",
       "examples": [
         "Voy al cine con mi amigo.",
@@ -2230,6 +2685,11 @@
       "group": "prepositions",
       "word": "sin",
       "ipa": "sin",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "ausencia",
       "examples": [
         "Tomo café sin azúcar.",
@@ -2255,6 +2715,11 @@
       "group": "prepositions",
       "word": "en casa de / en",
       "ipa": "en ˈkasa ðe / en",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "en casa de alguien / en una empresa",
       "examples": [
         "Vivo en casa de mis padres.",
@@ -2280,6 +2745,11 @@
       "group": "prepositions",
       "word": "a",
       "ipa": "a",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "dirección",
       "examples": [
         "Voy a pie.",
@@ -2305,6 +2775,11 @@
       "group": "prepositions",
       "word": "de",
       "ipa": "de",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "origen",
       "examples": [
         "Vengo del trabajo.",
@@ -2330,6 +2805,11 @@
       "group": "prepositions",
       "word": "a / después de",
       "ipa": "a / ðesˈpwes ðe",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "a (ciudades/países), después de (tiempo)",
       "examples": [
         "Viajo a Berlín.",
@@ -2355,6 +2835,11 @@
       "group": "prepositions",
       "word": "de",
       "ipa": "de",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "origen",
       "examples": [
         "Soy de España.",
@@ -2380,6 +2865,11 @@
       "group": "prepositions",
       "word": "desde",
       "ipa": "ˈdesðe",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "desde hace + duración",
       "examples": [
         "Estudio alemán desde hace un año.",
@@ -2405,6 +2895,11 @@
       "group": "prepositions",
       "word": "para",
       "ipa": "ˈpaɾa",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "fin / beneficio",
       "examples": [
         "El regalo es para ti.",
@@ -2430,6 +2925,11 @@
       "group": "question_words",
       "word": "quién",
       "ipa": "ˈkjen",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "personas",
       "examples": [
         "¿Quién es?",
@@ -2455,6 +2955,11 @@
       "group": "question_words",
       "word": "qué",
       "ipa": "ke",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "cosas",
       "examples": [
         "¿Qué es eso?",
@@ -2480,6 +2985,11 @@
       "group": "question_words",
       "word": "dónde",
       "ipa": "ˈdonde",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "lugar",
       "examples": [
         "¿Dónde vives?",
@@ -2505,6 +3015,11 @@
       "group": "question_words",
       "word": "cuándo",
       "ipa": "ˈkwando",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "tiempo",
       "examples": [
         "¿Cuándo vienes?",
@@ -2530,6 +3045,11 @@
       "group": "question_words",
       "word": "cómo",
       "ipa": "ˈkomo",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "manera",
       "examples": [
         "¿Cómo estás?",
@@ -2555,6 +3075,11 @@
       "group": "question_words",
       "word": "por qué",
       "ipa": "poɾ ˈke",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "razón",
       "examples": [
         "¿Por qué estudias alemán?",
@@ -2580,6 +3105,11 @@
       "group": "question_words",
       "word": "de dónde",
       "ipa": "de ˈdonde",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "origen",
       "examples": [
         "¿De dónde eres?",
@@ -2605,6 +3135,11 @@
       "group": "question_words",
       "word": "adónde",
       "ipa": "aˈðonde",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "destino",
       "examples": [
         "¿Adónde vas?",
@@ -2630,6 +3165,11 @@
       "group": "question_words",
       "word": "cuánto",
       "ipa": "ˈkwanto",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "cantidad (singular)",
       "examples": [
         "¿Cuánto cuesta?",
@@ -2655,6 +3195,11 @@
       "group": "question_words",
       "word": "cuántos",
       "ipa": "ˈkwantos",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "cantidad (plural)",
       "examples": [
         "¿Cuántos hijos tienes?",
@@ -2680,6 +3225,11 @@
       "group": "question_words",
       "word": "cuál",
       "ipa": "kwal",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "elección",
       "examples": [
         "¿Cuál tren va a Berlín?",
@@ -2705,6 +3255,11 @@
       "group": "question_words",
       "word": "cuánto tiempo",
       "ipa": "ˈkwanto ˈtjempo",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "duración",
       "examples": [
         "¿Cuánto tiempo llevas estudiando alemán?",
@@ -2730,6 +3285,11 @@
       "group": "question_words",
       "word": "con qué frecuencia",
       "ipa": "kon ˈke fɾeˈkwentθja",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "frecuencia",
       "examples": [
         "¿Con qué frecuencia vas al cine?",
@@ -2755,6 +3315,11 @@
       "group": "question_words",
       "word": "cuántos años",
       "ipa": "ˈkwantos ˈaɲos",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "edad",
       "examples": [
         "¿Cuántos años tienes?",
@@ -2780,6 +3345,11 @@
       "group": "possessives",
       "word": "mi",
       "ipa": "mi",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "yo → mi",
       "examples": [
         "Este es mi hermano.",
@@ -2805,6 +3375,11 @@
       "group": "possessives",
       "word": "tu",
       "ipa": "tu",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "tú → tu",
       "examples": [
         "¿Es tu libro?",
@@ -2830,6 +3405,11 @@
       "group": "possessives",
       "word": "su",
       "ipa": "su",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "él → su",
       "examples": [
         "Este es su padre.",
@@ -2855,6 +3435,11 @@
       "group": "possessives",
       "word": "su",
       "ipa": "su",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "ella → su",
       "examples": [
         "Este es su hermano.",
@@ -2880,6 +3465,11 @@
       "group": "possessives",
       "word": "nuestro",
       "ipa": "ˈnwestɾo",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "nosotros → nuestro",
       "examples": [
         "Esta es nuestra casa.",
@@ -2905,6 +3495,11 @@
       "group": "possessives",
       "word": "vuestro",
       "ipa": "ˈbwestɾo",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "vosotros → vuestro",
       "examples": [
         "¿Es vuestro perro?",
@@ -2930,6 +3525,11 @@
       "group": "possessives",
       "word": "su",
       "ipa": "su",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "ellos → su",
       "examples": [
         "Esta es su casa.",
@@ -2955,6 +3555,11 @@
       "group": "possessives",
       "word": "su",
       "ipa": "su",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "usted → su (formal)",
       "examples": [
         "¿Es su abrigo?",
@@ -2980,6 +3585,11 @@
       "group": "possessives",
       "word": "mi",
       "ipa": "mi",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "sustantivo femenino: mi + sustantivo",
       "examples": [
         "Mi madre es médica.",
@@ -3005,6 +3615,11 @@
       "group": "possessives",
       "word": "tu",
       "ipa": "tu",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "sustantivo femenino: tu + sustantivo",
       "examples": [
         "Tu bolso es bonito.",
@@ -3030,6 +3645,11 @@
       "group": "possessives",
       "word": "su",
       "ipa": "su",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "sustantivo femenino: su + sustantivo",
       "examples": [
         "Su hermana es simpática.",
@@ -3055,6 +3675,11 @@
       "group": "possessives",
       "word": "su",
       "ipa": "su",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "sustantivo femenino/plural: su + sustantivo",
       "examples": [
         "Su hija va a la escuela.",

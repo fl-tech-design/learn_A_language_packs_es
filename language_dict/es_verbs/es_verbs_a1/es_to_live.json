@@ -1,6 +1,11 @@
 {
   "infinitive": "vivir",
   "ipa": "biˈβiɾ",
+  "tags": {
+    "topic": "home",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "regular",
   "past": {
     "translations": [

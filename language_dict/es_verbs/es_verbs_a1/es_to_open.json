@@ -1,6 +1,11 @@
 {
   "infinitive": "abrir",
   "ipa": "aˈβɾiɾ",
+  "tags": {
+    "topic": "home",
+    "freq": "medium",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "regular",
   "collocations": [
     "abrir la puerta",
