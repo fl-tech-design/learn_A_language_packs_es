@@ -7,7 +7,9 @@
       "id": "people_01",
       "group": "people",
       "word": "el hombre",
+      "gender": "m",
       "plural": "los hombres",
+      "plural_type": "regular",
       "ipa": "ˈombɾe",
       "examples": [
         "El hombre es alto.",
@@ -36,7 +38,9 @@
       "id": "people_02",
       "group": "people",
       "word": "la mujer",
+      "gender": "f",
       "plural": "las mujeres",
+      "plural_type": "regular",
       "ipa": "muˈxeɾ",
       "examples": [
         "La mujer es profesora.",
@@ -65,7 +69,9 @@
       "id": "people_03",
       "group": "people",
       "word": "el niño",
+      "gender": "m",
       "plural": "los niños",
+      "plural_type": "regular",
       "ipa": "ˈniɲo",
       "examples": [
         "El niño juega en el jardín.",
@@ -94,7 +100,9 @@
       "id": "people_04",
       "group": "people",
       "word": "la familia",
+      "gender": "f",
       "plural": "las familias",
+      "plural_type": "regular",
       "ipa": "faˈmilja",
       "examples": [
         "Mi familia es grande.",
@@ -123,7 +131,9 @@
       "id": "people_05",
       "group": "people",
       "word": "el amigo",
+      "gender": "m",
       "plural": "los amigos",
+      "plural_type": "regular",
       "ipa": "aˈmiɣo",
       "examples": [
         "Este es mi amigo.",
@@ -152,7 +162,9 @@
       "id": "people_06",
       "group": "people",
       "word": "la amiga",
+      "gender": "f",
       "plural": "las amigas",
+      "plural_type": "regular",
       "ipa": "aˈmiɣa",
       "examples": [
         "Mi amiga se llama Anna.",
@@ -181,7 +193,9 @@
       "id": "people_07",
       "group": "people",
       "word": "el padre",
+      "gender": "m",
       "plural": "los padres",
+      "plural_type": "regular",
       "ipa": "ˈpaðɾe",
       "examples": [
         "Mi padre trabaja mucho.",
@@ -210,7 +224,9 @@
       "id": "people_08",
       "group": "people",
       "word": "la madre",
+      "gender": "f",
       "plural": "las madres",
+      "plural_type": "regular",
       "ipa": "ˈmaðɾe",
       "examples": [
         "Mi madre es médica.",
@@ -239,7 +255,9 @@
       "id": "people_09",
       "group": "people",
       "word": "el hermano",
+      "gender": "m",
       "plural": "los hermanos",
+      "plural_type": "regular",
       "ipa": "eɾˈmano",
       "examples": [
         "Mi hermano tiene diez años.",
@@ -268,7 +286,9 @@
       "id": "people_10",
       "group": "people",
       "word": "la hermana",
+      "gender": "f",
       "plural": "las hermanas",
+      "plural_type": "regular",
       "ipa": "eɾˈmana",
       "examples": [
         "Mi hermana vive en Hamburgo.",
@@ -297,7 +317,9 @@
       "id": "people_11",
       "group": "people",
       "word": "el hijo",
+      "gender": "m",
       "plural": "los hijos",
+      "plural_type": "regular",
       "ipa": "ˈixo",
       "examples": [
         "El hijo juega al fútbol.",
@@ -326,7 +348,9 @@
       "id": "people_12",
       "group": "people",
       "word": "la hija",
+      "gender": "f",
       "plural": "las hijas",
+      "plural_type": "regular",
       "ipa": "ˈixa",
       "examples": [
         "Mi hija va a la escuela.",
@@ -355,7 +379,9 @@
       "id": "people_13",
       "group": "people",
       "word": "el chico",
+      "gender": "m",
       "plural": "los chicos",
+      "plural_type": "regular",
       "ipa": "ˈtʃiko",
       "examples": [
         "El chico es muy simpático.",
@@ -384,7 +410,9 @@
       "id": "people_14",
       "group": "people",
       "word": "la chica",
+      "gender": "f",
       "plural": "las chicas",
+      "plural_type": "regular",
       "ipa": "ˈtʃika",
       "examples": [
         "La chica canta bonito.",
@@ -413,7 +441,9 @@
       "id": "people_15",
       "group": "people",
       "word": "el vecino",
+      "gender": "m",
       "plural": "los vecinos",
+      "plural_type": "regular",
       "ipa": "beˈθino",
       "examples": [
         "Mi vecino es amable.",
@@ -442,7 +472,9 @@
       "id": "home_01",
       "group": "home",
       "word": "el piso",
+      "gender": "m",
       "plural": "los pisos",
+      "plural_type": "regular",
       "ipa": "ˈpiso",
       "examples": [
         "El piso es pequeño.",
@@ -471,7 +503,9 @@
       "id": "home_02",
       "group": "home",
       "word": "la casa",
+      "gender": "f",
       "plural": "las casas",
+      "plural_type": "regular",
       "ipa": "ˈkasa",
       "examples": [
         "La casa es vieja.",
@@ -500,7 +534,9 @@
       "id": "home_03",
       "group": "home",
       "word": "la habitación",
+      "gender": "f",
       "plural": "las habitaciones",
+      "plural_type": "regular",
       "ipa": "abitaˈθjon",
       "examples": [
         "Mi habitación es grande.",
@@ -529,7 +565,9 @@
       "id": "home_04",
       "group": "home",
       "word": "la cocina",
+      "gender": "f",
       "plural": "las cocinas",
+      "plural_type": "regular",
       "ipa": "koˈθina",
       "examples": [
         "La cocina es moderna.",
@@ -558,7 +596,9 @@
       "id": "home_05",
       "group": "home",
       "word": "el baño",
+      "gender": "m",
       "plural": "los baños",
+      "plural_type": "regular",
       "ipa": "ˈbaɲo",
       "examples": [
         "El baño está limpio.",
@@ -587,7 +627,9 @@
       "id": "home_06",
       "group": "home",
       "word": "el dormitorio",
+      "gender": "m",
       "plural": "los dormitorios",
+      "plural_type": "regular",
       "ipa": "doɾmiˈtoɾjo",
       "examples": [
         "El dormitorio está arriba.",
@@ -616,7 +658,9 @@
       "id": "home_07",
       "group": "home",
       "word": "el salón",
+      "gender": "m",
       "plural": "los salones",
+      "plural_type": "regular",
       "ipa": "saˈlon",
       "examples": [
         "En el salón hay un sofá.",
@@ -645,7 +689,9 @@
       "id": "home_08",
       "group": "home",
       "word": "la mesa",
+      "gender": "f",
       "plural": "las mesas",
+      "plural_type": "regular",
       "ipa": "ˈmesa",
       "examples": [
         "La mesa es grande.",
@@ -674,7 +720,9 @@
       "id": "home_09",
       "group": "home",
       "word": "la silla",
+      "gender": "f",
       "plural": "las sillas",
+      "plural_type": "regular",
       "ipa": "ˈsiʝa",
       "examples": [
         "La silla es cómoda.",
@@ -703,7 +751,9 @@
       "id": "home_10",
       "group": "home",
       "word": "la cama",
+      "gender": "f",
       "plural": "las camas",
+      "plural_type": "regular",
       "ipa": "ˈkama",
       "examples": [
         "La cama es blanda.",
@@ -732,7 +782,9 @@
       "id": "home_11",
       "group": "home",
       "word": "el armario",
+      "gender": "m",
       "plural": "los armarios",
+      "plural_type": "regular",
       "ipa": "aɾˈmaɾjo",
       "examples": [
         "El armario es nuevo.",
@@ -761,7 +813,9 @@
       "id": "home_12",
       "group": "home",
       "word": "el sofá",
+      "gender": "m",
       "plural": "los sofás",
+      "plural_type": "regular",
       "ipa": "soˈfa",
       "examples": [
         "El sofá es gris.",
@@ -790,7 +844,9 @@
       "id": "home_13",
       "group": "home",
       "word": "la lámpara",
+      "gender": "f",
       "plural": "las lámparas",
+      "plural_type": "regular",
       "ipa": "ˈlampaɾa",
       "examples": [
         "La lámpara está rota.",
@@ -819,7 +875,9 @@
       "id": "home_14",
       "group": "home",
       "word": "la puerta",
+      "gender": "f",
       "plural": "las puertas",
+      "plural_type": "regular",
       "ipa": "ˈpweɾta",
       "examples": [
         "La puerta está abierta.",
@@ -848,7 +906,9 @@
       "id": "home_15",
       "group": "home",
       "word": "la ventana",
+      "gender": "f",
       "plural": "las ventanas",
+      "plural_type": "regular",
       "ipa": "benˈtana",
       "examples": [
         "La ventana es grande.",
@@ -877,7 +937,9 @@
       "id": "home_16",
       "group": "home",
       "word": "el balcón",
+      "gender": "m",
       "plural": "los balcones",
+      "plural_type": "regular",
       "ipa": "balˈkon",
       "examples": [
         "Tenemos un balcón.",
@@ -906,7 +968,9 @@
       "id": "home_17",
       "group": "home",
       "word": "el jardín",
+      "gender": "m",
       "plural": "los jardines",
+      "plural_type": "regular",
       "ipa": "xaɾˈðin",
       "examples": [
         "El jardín es bonito.",
@@ -935,7 +999,9 @@
       "id": "home_18",
       "group": "home",
       "word": "el alquiler",
+      "gender": "m",
       "plural": "los alquileres",
+      "plural_type": "regular",
       "ipa": "alkiˈleɾ",
       "examples": [
         "El alquiler es caro.",
@@ -964,7 +1030,9 @@
       "id": "food_01",
       "group": "food",
       "word": "el pan",
+      "gender": "m",
       "plural": "los panes",
+      "plural_type": "regular",
       "ipa": "pan",
       "examples": [
         "El pan está fresco.",
@@ -993,7 +1061,9 @@
       "id": "food_02",
       "group": "food",
       "word": "el queso",
+      "gender": "m",
       "plural": "los quesos",
+      "plural_type": "regular",
       "ipa": "ˈkeso",
       "examples": [
         "El queso sabe bien.",
@@ -1022,7 +1092,9 @@
       "id": "food_03",
       "group": "food",
       "word": "la manzana",
+      "gender": "f",
       "plural": "las manzanas",
+      "plural_type": "regular",
       "ipa": "manˈθana",
       "examples": [
         "La manzana es roja.",
@@ -1051,7 +1123,9 @@
       "id": "food_04",
       "group": "food",
       "word": "el plátano",
+      "gender": "m",
       "plural": "los plátanos",
+      "plural_type": "regular",
       "ipa": "ˈplatano",
       "examples": [
         "El plátano es amarillo.",
@@ -1080,7 +1154,9 @@
       "id": "food_05",
       "group": "food",
       "word": "el agua",
+      "gender": "f",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈaɣwa",
       "note": "usually singular",
       "examples": [
@@ -1106,7 +1182,9 @@
       "id": "food_06",
       "group": "food",
       "word": "el café",
+      "gender": "m",
       "plural": null,
+      "plural_type": "none",
       "ipa": "kaˈfe",
       "note": "usually singular",
       "examples": [
@@ -1132,7 +1210,9 @@
       "id": "food_07",
       "group": "food",
       "word": "el té",
+      "gender": "m",
       "plural": "los tés",
+      "plural_type": "regular",
       "ipa": "te",
       "examples": [
         "El té sabe bien.",
@@ -1161,7 +1241,9 @@
       "id": "food_08",
       "group": "food",
       "word": "la leche",
+      "gender": "f",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈletʃe",
       "note": "usually no plural",
       "examples": [
@@ -1187,7 +1269,9 @@
       "id": "food_09",
       "group": "food",
       "word": "el huevo",
+      "gender": "m",
       "plural": "los huevos",
+      "plural_type": "regular",
       "ipa": "ˈweβo",
       "examples": [
         "El huevo está cocido.",
@@ -1216,7 +1300,9 @@
       "id": "food_10",
       "group": "food",
       "word": "el pescado",
+      "gender": "m",
       "plural": "los pescados",
+      "plural_type": "regular",
       "ipa": "pesˈkaðo",
       "examples": [
         "El pescado está delicioso.",
@@ -1245,7 +1331,9 @@
       "id": "food_11",
       "group": "food",
       "word": "la carne",
+      "gender": "f",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈkaɾne",
       "note": "usually singular",
       "examples": [
@@ -1271,7 +1359,9 @@
       "id": "food_12",
       "group": "food",
       "word": "la ensalada",
+      "gender": "f",
       "plural": "las ensaladas",
+      "plural_type": "regular",
       "ipa": "ensaˈlaða",
       "examples": [
         "La ensalada está fresca.",
@@ -1300,7 +1390,9 @@
       "id": "food_13",
       "group": "food",
       "word": "la sopa",
+      "gender": "f",
       "plural": "las sopas",
+      "plural_type": "regular",
       "ipa": "ˈsopa",
       "examples": [
         "La sopa está caliente.",
@@ -1329,7 +1421,9 @@
       "id": "food_14",
       "group": "food",
       "word": "el pastel",
+      "gender": "m",
       "plural": "los pasteles",
+      "plural_type": "regular",
       "ipa": "pasˈtel",
       "examples": [
         "El pastel es dulce.",
@@ -1358,7 +1452,9 @@
       "id": "food_15",
       "group": "food",
       "word": "el helado",
+      "gender": "m",
       "plural": null,
+      "plural_type": "none",
       "ipa": "eˈlaðo",
       "note": "usually singular",
       "examples": [
@@ -1384,7 +1480,9 @@
       "id": "food_16",
       "group": "food",
       "word": "la fruta",
+      "gender": "f",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈfɾuta",
       "note": "usually singular",
       "examples": [
@@ -1410,7 +1508,9 @@
       "id": "food_17",
       "group": "food",
       "word": "la verdura",
+      "gender": "f",
       "plural": null,
+      "plural_type": "none",
       "ipa": "beɾˈduɾa",
       "note": "usually singular",
       "examples": [
@@ -1436,7 +1536,9 @@
       "id": "food_18",
       "group": "food",
       "word": "el zumo",
+      "gender": "m",
       "plural": "los zumos",
+      "plural_type": "regular",
       "ipa": "ˈθumo",
       "examples": [
         "El zumo es dulce.",
@@ -1465,7 +1567,9 @@
       "id": "work_01",
       "group": "work",
       "word": "el trabajo",
+      "gender": "m",
       "plural": "los trabajos",
+      "plural_type": "regular",
       "ipa": "tɾaˈβaxo",
       "examples": [
         "El trabajo me gusta.",
@@ -1494,7 +1598,9 @@
       "id": "work_02",
       "group": "work",
       "word": "la profesión",
+      "gender": "f",
       "plural": "las profesiones",
+      "plural_type": "regular",
       "ipa": "pɾofeˈsjon",
       "examples": [
         "¿Cuál es tu profesión?",
@@ -1523,7 +1629,9 @@
       "id": "work_03",
       "group": "work",
       "word": "la oficina",
+      "gender": "f",
       "plural": "las oficinas",
+      "plural_type": "regular",
       "ipa": "ofiˈθina",
       "examples": [
         "La oficina está en el tercer piso.",
@@ -1552,7 +1660,9 @@
       "id": "work_04",
       "group": "work",
       "word": "la cita",
+      "gender": "f",
       "plural": "las citas",
+      "plural_type": "regular",
       "ipa": "ˈθita",
       "examples": [
         "Tengo una cita a las 10.",
@@ -1581,7 +1691,9 @@
       "id": "work_05",
       "group": "work",
       "word": "la pausa",
+      "gender": "f",
       "plural": "las pausas",
+      "plural_type": "regular",
       "ipa": "ˈpausa",
       "examples": [
         "Hacemos una pausa.",
@@ -1610,7 +1722,9 @@
       "id": "work_06",
       "group": "work",
       "word": "el ordenador",
+      "gender": "m",
       "plural": "los ordenadores",
+      "plural_type": "regular",
       "ipa": "oɾðenaˈðoɾ",
       "examples": [
         "El ordenador es nuevo.",
@@ -1639,7 +1753,9 @@
       "id": "work_07",
       "group": "work",
       "word": "el teléfono",
+      "gender": "m",
       "plural": "los teléfonos",
+      "plural_type": "regular",
       "ipa": "teˈlefono",
       "examples": [
         "El teléfono suena.",
@@ -1668,7 +1784,9 @@
       "id": "work_08",
       "group": "work",
       "word": "el correo electrónico",
+      "gender": "m",
       "plural": "los correos electrónicos",
+      "plural_type": "regular",
       "ipa": "koˈreo elekˈtɾoniko",
       "examples": [
         "Escribo un correo electrónico.",
@@ -1697,7 +1815,9 @@
       "id": "work_09",
       "group": "work",
       "word": "el día",
+      "gender": "m",
       "plural": "los días",
+      "plural_type": "regular",
       "ipa": "ˈdia",
       "examples": [
         "El día es bonito.",
@@ -1726,7 +1846,9 @@
       "id": "work_10",
       "group": "work",
       "word": "la semana",
+      "gender": "f",
       "plural": "las semanas",
+      "plural_type": "regular",
       "ipa": "seˈmana",
       "examples": [
         "La semana es larga.",
@@ -1755,7 +1877,9 @@
       "id": "work_11",
       "group": "work",
       "word": "el mes",
+      "gender": "m",
       "plural": "los meses",
+      "plural_type": "regular",
       "ipa": "mes",
       "examples": [
         "El mes casi ha terminado.",
@@ -1784,7 +1908,9 @@
       "id": "work_12",
       "group": "work",
       "word": "el año",
+      "gender": "m",
       "plural": "los años",
+      "plural_type": "regular",
       "ipa": "ˈaɲo",
       "examples": [
         "El año tiene doce meses.",
@@ -1813,7 +1939,9 @@
       "id": "work_13",
       "group": "work",
       "word": "el reloj",
+      "gender": "m",
       "plural": "los relojes",
+      "plural_type": "regular",
       "ipa": "reˈlox",
       "examples": [
         "El reloj está roto.",
@@ -1842,7 +1970,9 @@
       "id": "work_14",
       "group": "work",
       "word": "la mañana",
+      "gender": "f",
       "plural": "las mañanas",
+      "plural_type": "regular",
       "ipa": "maˈɲana",
       "examples": [
         "La mañana es tranquila.",
@@ -1871,7 +2001,9 @@
       "id": "work_15",
       "group": "work",
       "word": "la tarde",
+      "gender": "f",
       "plural": "las tardes",
+      "plural_type": "regular",
       "ipa": "ˈtaɾðe",
       "examples": [
         "La tarde es bonita.",
@@ -1900,7 +2032,9 @@
       "id": "leisure_01",
       "group": "leisure",
       "word": "el deporte",
+      "gender": "m",
       "plural": null,
+      "plural_type": "none",
       "ipa": "deˈpoɾte",
       "note": "usually singular",
       "examples": [
@@ -1926,7 +2060,9 @@
       "id": "leisure_02",
       "group": "leisure",
       "word": "el cine",
+      "gender": "m",
       "plural": "los cines",
+      "plural_type": "regular",
       "ipa": "ˈθine",
       "examples": [
         "El cine es nuevo.",
@@ -1955,7 +2091,9 @@
       "id": "leisure_03",
       "group": "leisure",
       "word": "la música",
+      "gender": "f",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈmusika",
       "note": "usually singular",
       "examples": [
@@ -1981,7 +2119,9 @@
       "id": "leisure_04",
       "group": "leisure",
       "word": "el parque",
+      "gender": "m",
       "plural": "los parques",
+      "plural_type": "regular",
       "ipa": "ˈpaɾke",
       "examples": [
         "El parque es grande.",
@@ -2010,7 +2150,9 @@
       "id": "leisure_05",
       "group": "leisure",
       "word": "el tiempo",
+      "gender": "m",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈtjempo",
       "note": "usually singular",
       "examples": [
@@ -2036,7 +2178,9 @@
       "id": "leisure_06",
       "group": "leisure",
       "word": "el libro",
+      "gender": "m",
       "plural": "los libros",
+      "plural_type": "regular",
       "ipa": "ˈliβɾo",
       "examples": [
         "El libro es interesante.",
@@ -2065,7 +2209,9 @@
       "id": "leisure_07",
       "group": "leisure",
       "word": "la película",
+      "gender": "f",
       "plural": "las películas",
+      "plural_type": "regular",
       "ipa": "peˈlikula",
       "examples": [
         "La película es buena.",
@@ -2094,7 +2240,9 @@
       "id": "leisure_08",
       "group": "leisure",
       "word": "el juego",
+      "gender": "m",
       "plural": "los juegos",
+      "plural_type": "regular",
       "ipa": "ˈxweɣo",
       "examples": [
         "El juego es divertido.",
@@ -2123,7 +2271,9 @@
       "id": "leisure_09",
       "group": "leisure",
       "word": "la pelota",
+      "gender": "f",
       "plural": "las pelotas",
+      "plural_type": "regular",
       "ipa": "peˈlota",
       "examples": [
         "La pelota es redonda.",
@@ -2152,7 +2302,9 @@
       "id": "leisure_10",
       "group": "leisure",
       "word": "la bicicleta",
+      "gender": "f",
       "plural": "las bicicletas",
+      "plural_type": "regular",
       "ipa": "biθiˈkleta",
       "examples": [
         "La bicicleta es nueva.",
@@ -2181,7 +2333,9 @@
       "id": "leisure_11",
       "group": "leisure",
       "word": "el lago",
+      "gender": "m",
       "plural": "los lagos",
+      "plural_type": "regular",
       "ipa": "ˈlaɣo",
       "examples": [
         "El lago es profundo.",
@@ -2210,7 +2364,9 @@
       "id": "leisure_12",
       "group": "leisure",
       "word": "la montaña",
+      "gender": "f",
       "plural": "las montañas",
+      "plural_type": "regular",
       "ipa": "monˈtaɲa",
       "examples": [
         "La montaña es alta.",
@@ -2239,7 +2395,9 @@
       "id": "leisure_13",
       "group": "leisure",
       "word": "la ciudad",
+      "gender": "f",
       "plural": "las ciudades",
+      "plural_type": "regular",
       "ipa": "θjuˈðað",
       "examples": [
         "La ciudad es grande.",
@@ -2268,7 +2426,9 @@
       "id": "leisure_14",
       "group": "leisure",
       "word": "el país",
+      "gender": "m",
       "plural": "los países",
+      "plural_type": "regular",
       "ipa": "paˈis",
       "examples": [
         "El país es bonito.",
@@ -2297,7 +2457,9 @@
       "id": "leisure_15",
       "group": "leisure",
       "word": "la calle",
+      "gender": "f",
       "plural": "las calles",
+      "plural_type": "regular",
       "ipa": "ˈkaʝe",
       "examples": [
         "La calle es larga.",
