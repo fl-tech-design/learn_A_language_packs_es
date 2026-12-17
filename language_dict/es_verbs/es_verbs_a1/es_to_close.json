@@ -2,6 +2,17 @@
   "infinitive": "cerrar",
   "ipa": "θeˈraɾ",
   "conjugation_type": "irregular",
+  "collocations": [
+    "cerrar la puerta",
+    "cerrar la ventana"
+  ],
+  "word_family": [
+    "cerrado",
+    "el cierre"
+  ],
+  "antonyms": [
+    "abrir"
+  ],
   "past": {
     "translations": [
       "yo cerré",

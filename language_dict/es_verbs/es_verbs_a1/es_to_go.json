@@ -2,6 +2,16 @@
   "infinitive": "ir",
   "ipa": "iɾ",
   "conjugation_type": "irregular",
+  "collocations": [
+    "ir a casa",
+    "ir de compras"
+  ],
+  "synonyms": [
+    "irse"
+  ],
+  "antonyms": [
+    "venir"
+  ],
   "past": {
     "translations": [
       "yo fui",

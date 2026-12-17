@@ -2,6 +2,17 @@
   "infinitive": "abrir",
   "ipa": "aˈβɾiɾ",
   "conjugation_type": "regular",
+  "collocations": [
+    "abrir la puerta",
+    "abrir la ventana"
+  ],
+  "word_family": [
+    "abierto",
+    "la abertura"
+  ],
+  "antonyms": [
+    "cerrar"
+  ],
   "past": {
     "translations": [
       "yo abrí",

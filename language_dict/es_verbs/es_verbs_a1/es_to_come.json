@@ -2,6 +2,16 @@
   "infinitive": "venir",
   "ipa": "beˈniɾ",
   "conjugation_type": "irregular",
+  "collocations": [
+    "venir a casa",
+    "venir tarde"
+  ],
+  "synonyms": [
+    "llegar"
+  ],
+  "antonyms": [
+    "ir"
+  ],
   "past": {
     "translations": [
       "yo vine",

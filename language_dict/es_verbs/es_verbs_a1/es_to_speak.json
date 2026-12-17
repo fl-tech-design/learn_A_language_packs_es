@@ -2,6 +2,17 @@
   "infinitive": "hablar",
   "ipa": "aˈβlaɾ",
   "conjugation_type": "regular",
+  "collocations": [
+    "hablar español",
+    "hablar por teléfono"
+  ],
+  "word_family": [
+    "el habla",
+    "el hablante"
+  ],
+  "synonyms": [
+    "conversar"
+  ],
   "past": {
     "translations": [
       "yo hablé",

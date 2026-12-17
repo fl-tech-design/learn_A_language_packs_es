@@ -2,6 +2,17 @@
   "infinitive": "vender",
   "ipa": "benˈdeɾ",
   "conjugation_type": "regular",
+  "collocations": [
+    "vender un coche",
+    "vender una casa"
+  ],
+  "word_family": [
+    "la venta",
+    "el vendedor"
+  ],
+  "antonyms": [
+    "comprar"
+  ],
   "past": {
     "translations": [
       "yo vendí",

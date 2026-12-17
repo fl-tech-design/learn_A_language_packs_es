@@ -2,6 +2,16 @@
   "infinitive": "empezar",
   "ipa": "empeˈθaɾ",
   "conjugation_type": "irregular",
+  "collocations": [
+    "empezar el trabajo",
+    "empezar una conversación"
+  ],
+  "synonyms": [
+    "comenzar"
+  ],
+  "antonyms": [
+    "terminar"
+  ],
   "past": {
     "translations": [
       "yo empecé",

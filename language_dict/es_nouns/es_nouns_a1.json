@@ -480,6 +480,10 @@
         "El piso es pequeño.",
         "Busco un piso."
       ],
+      "collocations": [
+        "alquilar un piso",
+        "vivir en un piso"
+      ],
       "audio": {
         "male": "audio/es/nouns/es_noun_el_piso_m.mp3",
         "female": "audio/es/nouns/es_noun_el_piso_f.mp3"
@@ -541,6 +545,10 @@
       "examples": [
         "Mi habitación es grande.",
         "La habitación tiene una ventana."
+      ],
+      "collocations": [
+        "reservar una habitación",
+        "ordenar la habitación"
       ],
       "audio": {
         "male": "audio/es/nouns/es_noun_la_habitacion_m.mp3",
@@ -1191,6 +1199,10 @@
         "El café está caliente.",
         "Quisiera un café, por favor."
       ],
+      "collocations": [
+        "tomar café",
+        "hacer café"
+      ],
       "audio": {
         "male": "audio/es/nouns/es_noun_el_cafe_m.mp3",
         "female": "audio/es/nouns/es_noun_el_cafe_f.mp3"
@@ -1575,6 +1587,10 @@
         "El trabajo me gusta.",
         "Voy al trabajo."
       ],
+      "collocations": [
+        "ir al trabajo",
+        "buscar trabajo"
+      ],
       "audio": {
         "male": "audio/es/nouns/es_noun_el_trabajo_m.mp3",
         "female": "audio/es/nouns/es_noun_el_trabajo_f.mp3"
@@ -1668,6 +1684,10 @@
         "Tengo una cita a las 10.",
         "La cita es importante."
       ],
+      "collocations": [
+        "tener una cita",
+        "pedir una cita"
+      ],
       "audio": {
         "male": "audio/es/nouns/es_noun_la_cita_m.mp3",
         "female": "audio/es/nouns/es_noun_la_cita_f.mp3"
@@ -1698,6 +1718,10 @@
       "examples": [
         "Hacemos una pausa.",
         "La pausa es a las 12."
+      ],
+      "collocations": [
+        "hacer una pausa",
+        "tener una pausa"
       ],
       "audio": {
         "male": "audio/es/nouns/es_noun_la_pausa_m.mp3",
@@ -1791,6 +1815,10 @@
       "examples": [
         "Escribo un correo electrónico.",
         "He recibido un correo electrónico."
+      ],
+      "collocations": [
+        "escribir un correo electrónico",
+        "enviar un correo electrónico"
       ],
       "audio": {
         "male": "audio/es/nouns/es_noun_el_correo_electronico_m.mp3",
@@ -2041,6 +2069,10 @@
         "El deporte es sano.",
         "Hago deporte todos los días."
       ],
+      "collocations": [
+        "hacer deporte",
+        "practicar deporte"
+      ],
       "audio": {
         "male": "audio/es/nouns/es_noun_el_deporte_m.mp3",
         "female": "audio/es/nouns/es_noun_el_deporte_f.mp3"
@@ -2067,6 +2099,10 @@
       "examples": [
         "El cine es nuevo.",
         "Vamos al cine."
+      ],
+      "collocations": [
+        "ir al cine",
+        "ver una película en el cine"
       ],
       "audio": {
         "male": "audio/es/nouns/es_noun_el_cine_m.mp3",
@@ -2099,6 +2135,10 @@
       "examples": [
         "La música está alta.",
         "Me gusta escuchar música."
+      ],
+      "collocations": [
+        "escuchar música",
+        "tocar música"
       ],
       "audio": {
         "male": "audio/es/nouns/es_noun_la_musica_m.mp3",
