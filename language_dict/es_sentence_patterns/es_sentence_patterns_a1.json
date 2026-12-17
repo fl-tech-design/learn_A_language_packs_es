@@ -1,0 +1,107 @@
+{
+    "pack": "satzmuster_es_a1",
+    "language": "es",
+    "level": "A1",
+    "type": "sentence_patterns",
+    "version": "1.0",
+    "groups": [
+        {
+            "id": "wunsch_besitz",
+            "title": "Deseos y posesión",
+            "level": "A1",
+            "patterns": [
+                {
+                    "id": "want_01",
+                    "pattern": "Quiero {X}.",
+                    "example": "Quiero un café.",
+                    "variations": [
+                        "Quiero un agua.",
+                        "Quiero un té.",
+                        "Quiero un sándwich."
+                    ],
+                    "note": "Höflicher: 'Me gustaría ...'; 'un agua' – Femininum mit 'un' (el agua)."
+                },
+                {
+                    "id": "have_01",
+                    "pattern": "Tengo {X}.",
+                    "example": "Tengo un perro.",
+                    "variations": [
+                        "Tengo un coche.",
+                        "Tengo una pregunta.",
+                        "Tengo tiempo."
+                    ],
+                    "note": "'tener' + unbestimmter Artikel; bei 'tiempo' steht kein Artikel."
+                }
+            ]
+        },
+        {
+            "id": "fragen",
+            "title": "Preguntas",
+            "level": "A1",
+            "patterns": [
+                {
+                    "id": "where_01",
+                    "pattern": "¿Dónde está {X}?",
+                    "example": "¿Dónde está la estación?",
+                    "variations": [
+                        "¿Dónde está el baño?",
+                        "¿Dónde está el hotel?",
+                        "¿Dónde está la farmacia?"
+                    ],
+                    "note": "Ortsangaben mit 'estar'; Artikel: el/la."
+                },
+                {
+                    "id": "cost_01",
+                    "pattern": "¿Cuánto cuesta {X}?",
+                    "example": "¿Cuánto cuesta el pan?",
+                    "variations": [
+                        "¿Cuánto cuesta un café?",
+                        "¿Cuánto cuesta el billete?",
+                        "¿Cuánto cuesta una habitación?"
+                    ],
+                    "note": "Singular 'cuesta', Plural 'cuestan': '¿Cuánto cuestan las manzanas?'"
+                }
+            ]
+        },
+        {
+            "id": "person",
+            "title": "Origen, vivienda y profesión",
+            "level": "A1",
+            "patterns": [
+                {
+                    "id": "from_01",
+                    "pattern": "Vengo de {X}.",
+                    "example": "Vengo de Alemania.",
+                    "variations": [
+                        "Vengo de España.",
+                        "Vengo de Turquía.",
+                        "Vengo de Suiza."
+                    ],
+                    "note": "'venir de' = Herkunft; 'ser de' ist ebenfalls üblich."
+                },
+                {
+                    "id": "live_01",
+                    "pattern": "Vivo en {X}.",
+                    "example": "Vivo en Berlín.",
+                    "variations": [
+                        "Vivo en Hamburgo.",
+                        "Vivo en una ciudad pequeña.",
+                        "Vivo en un pueblo."
+                    ],
+                    "note": "'vivir en' + Ort; Städte und Länder stehen ohne Artikel."
+                },
+                {
+                    "id": "work_01",
+                    "pattern": "Trabajo como {X}.",
+                    "example": "Trabajo como profesor.",
+                    "variations": [
+                        "Trabajo como médica.",
+                        "Trabajo como cocinero.",
+                        "Trabajo como vendedor."
+                    ],
+                    "note": "Nach 'como' steht der Beruf ohne Artikel."
+                }
+            ]
+        }
+    ]
+}
