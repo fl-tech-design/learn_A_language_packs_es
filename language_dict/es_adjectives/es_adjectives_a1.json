@@ -1,6 +1,7 @@
 {
     "grande": {
         "word": "grande",
+        "ipa": "ˈɡɾande",
         "id": "size_01",
         "group": "size",
         "examples": [
@@ -27,6 +28,7 @@
     },
     "pequeño": {
         "word": "pequeño",
+        "ipa": "peˈkeɲo",
         "id": "size_02",
         "group": "size",
         "examples": [
@@ -53,6 +55,7 @@
     },
     "largo": {
         "word": "largo",
+        "ipa": "ˈlaɾɣo",
         "id": "size_03",
         "group": "size",
         "examples": [
@@ -79,6 +82,7 @@
     },
     "corto": {
         "word": "corto",
+        "ipa": "ˈkoɾto",
         "id": "size_04",
         "group": "size",
         "examples": [
@@ -105,6 +109,7 @@
     },
     "alto": {
         "word": "alto",
+        "ipa": "ˈalto",
         "id": "size_05",
         "group": "size",
         "examples": [
@@ -131,6 +136,7 @@
     },
     "bajo": {
         "word": "bajo",
+        "ipa": "ˈbaxo",
         "id": "size_06",
         "group": "size",
         "examples": [
@@ -157,6 +163,7 @@
     },
     "profundo": {
         "word": "profundo",
+        "ipa": "pɾoˈfundo",
         "id": "size_07",
         "group": "size",
         "examples": [
@@ -183,6 +190,7 @@
     },
     "ancho": {
         "word": "ancho",
+        "ipa": "ˈantʃo",
         "id": "size_08",
         "group": "size",
         "examples": [
@@ -209,6 +217,7 @@
     },
     "angosto": {
         "word": "angosto",
+        "ipa": "anˈɡosto",
         "id": "size_09",
         "group": "size",
         "examples": [
@@ -235,6 +244,7 @@
     },
     "grueso": {
         "word": "grueso",
+        "ipa": "ɡɾuˈeso",
         "id": "size_10",
         "group": "size",
         "examples": [
@@ -261,6 +271,7 @@
     },
     "fino": {
         "word": "fino",
+        "ipa": "ˈfino",
         "id": "size_11",
         "group": "size",
         "examples": [
@@ -287,6 +298,7 @@
     },
     "lejano": {
         "word": "lejano",
+        "ipa": "leˈxano",
         "id": "size_12",
         "group": "size",
         "examples": [
@@ -313,6 +325,7 @@
     },
     "estrecho": {
         "word": "estrecho",
+        "ipa": "esˈtɾetʃo",
         "id": "size_13",
         "group": "size",
         "examples": [
@@ -339,6 +352,7 @@
     },
     "ligero": {
         "word": "ligero",
+        "ipa": "liˈxeɾo",
         "id": "size_14",
         "group": "size",
         "examples": [
@@ -365,6 +379,7 @@
     },
     "pesado": {
         "word": "pesado",
+        "ipa": "peˈsaðo",
         "id": "size_15",
         "group": "size",
         "examples": [
@@ -391,6 +406,7 @@
     },
     "bueno": {
         "word": "bueno",
+        "ipa": "ˈbweno",
         "id": "quality_01",
         "group": "quality",
         "examples": [
@@ -417,6 +433,7 @@
     },
     "malo": {
         "word": "malo",
+        "ipa": "ˈmalo",
         "id": "quality_02",
         "group": "quality",
         "examples": [
@@ -443,6 +460,7 @@
     },
     "barato": {
         "word": "barato",
+        "ipa": "baˈɾato",
         "id": "quality_03",
         "group": "quality",
         "examples": [
@@ -469,6 +487,7 @@
     },
     "caro": {
         "word": "caro",
+        "ipa": "ˈkaɾo",
         "id": "quality_04",
         "group": "quality",
         "examples": [
@@ -495,6 +514,7 @@
     },
     "fácil": {
         "word": "fácil",
+        "ipa": "ˈfaθil",
         "id": "quality_05",
         "group": "quality",
         "examples": [
@@ -521,6 +541,7 @@
     },
     "difícil": {
         "word": "difícil",
+        "ipa": "diˈfiθil",
         "id": "quality_06",
         "group": "quality",
         "examples": [
@@ -547,6 +568,7 @@
     },
     "importante": {
         "word": "importante",
+        "ipa": "impoɾˈtante",
         "id": "quality_07",
         "group": "quality",
         "examples": [
@@ -573,6 +595,7 @@
     },
     "correcto": {
         "word": "correcto",
+        "ipa": "koˈrekto",
         "id": "quality_08",
         "group": "quality",
         "examples": [
@@ -597,6 +620,7 @@
     },
     "incorrecto": {
         "word": "incorrecto",
+        "ipa": "inkoˈrekto",
         "id": "quality_09",
         "group": "quality",
         "examples": [
@@ -621,6 +645,7 @@
     },
     "bonito": {
         "word": "bonito",
+        "ipa": "boˈnito",
         "id": "quality_10",
         "group": "quality",
         "examples": [
@@ -647,6 +672,7 @@
     },
     "feo": {
         "word": "feo",
+        "ipa": "ˈfeo",
         "id": "quality_11",
         "group": "quality",
         "examples": [
@@ -673,6 +699,7 @@
     },
     "interesante": {
         "word": "interesante",
+        "ipa": "inteɾeˈsante",
         "id": "quality_12",
         "group": "quality",
         "examples": [
@@ -699,6 +726,7 @@
     },
     "aburrido": {
         "word": "aburrido",
+        "ipa": "aβuˈriðo",
         "id": "quality_13",
         "group": "quality",
         "examples": [
@@ -725,6 +753,7 @@
     },
     "cómodo": {
         "word": "cómodo",
+        "ipa": "ˈkomoðo",
         "id": "quality_14",
         "group": "quality",
         "examples": [
@@ -751,6 +780,7 @@
     },
     "práctico": {
         "word": "práctico",
+        "ipa": "ˈpɾaktiko",
         "id": "quality_15",
         "group": "quality",
         "examples": [
@@ -777,6 +807,7 @@
     },
     "viejo": {
         "word": "viejo",
+        "ipa": "ˈbjexo",
         "id": "state_01",
         "group": "state",
         "examples": [
@@ -803,6 +834,7 @@
     },
     "joven": {
         "word": "joven",
+        "ipa": "ˈxoβen",
         "id": "state_02",
         "group": "state",
         "examples": [
@@ -829,6 +861,7 @@
     },
     "nuevo": {
         "word": "nuevo",
+        "ipa": "ˈnweβo",
         "id": "state_03",
         "group": "state",
         "examples": [
@@ -855,6 +888,7 @@
     },
     "terminado": {
         "word": "terminado",
+        "ipa": "teɾmiˈnaðo",
         "id": "state_04",
         "group": "state",
         "examples": [
@@ -879,6 +913,7 @@
     },
     "roto": {
         "word": "roto",
+        "ipa": "ˈroto",
         "id": "state_05",
         "group": "state",
         "examples": [
@@ -903,6 +938,7 @@
     },
     "abierto": {
         "word": "abierto",
+        "ipa": "aˈβjeɾto",
         "id": "state_06",
         "group": "state",
         "examples": [
@@ -927,6 +963,7 @@
     },
     "cerrado": {
         "word": "cerrado",
+        "ipa": "θeˈraðo",
         "id": "state_07",
         "group": "state",
         "examples": [
@@ -951,6 +988,7 @@
     },
     "libre": {
         "word": "libre",
+        "ipa": "ˈliβɾe",
         "id": "state_08",
         "group": "state",
         "examples": [
@@ -977,6 +1015,7 @@
     },
     "ocupado": {
         "word": "ocupado",
+        "ipa": "okuˈpaðo",
         "id": "state_09",
         "group": "state",
         "examples": [
@@ -1001,6 +1040,7 @@
     },
     "lleno": {
         "word": "lleno",
+        "ipa": "ˈʝeno",
         "id": "state_10",
         "group": "state",
         "examples": [
@@ -1027,6 +1067,7 @@
     },
     "vacío": {
         "word": "vacío",
+        "ipa": "baˈθio",
         "id": "state_11",
         "group": "state",
         "examples": [
@@ -1053,6 +1094,7 @@
     },
     "limpio": {
         "word": "limpio",
+        "ipa": "ˈlimpjo",
         "id": "state_12",
         "group": "state",
         "examples": [
@@ -1079,6 +1121,7 @@
     },
     "sucio": {
         "word": "sucio",
+        "ipa": "ˈsuθjo",
         "id": "state_13",
         "group": "state",
         "examples": [
@@ -1105,6 +1148,7 @@
     },
     "casado": {
         "word": "casado",
+        "ipa": "kaˈsaðo",
         "id": "state_14",
         "group": "state",
         "examples": [
@@ -1129,6 +1173,7 @@
     },
     "soltero": {
         "word": "soltero",
+        "ipa": "solˈteɾo",
         "id": "state_15",
         "group": "state",
         "examples": [
@@ -1153,6 +1198,7 @@
     },
     "templado": {
         "word": "templado",
+        "ipa": "temˈplaðo",
         "id": "senses_01",
         "group": "senses",
         "examples": [
@@ -1179,6 +1225,7 @@
     },
     "frío": {
         "word": "frío",
+        "ipa": "ˈfɾio",
         "id": "senses_02",
         "group": "senses",
         "examples": [
@@ -1205,6 +1252,7 @@
     },
     "caliente": {
         "word": "caliente",
+        "ipa": "kaˈljente",
         "id": "senses_03",
         "group": "senses",
         "examples": [
@@ -1231,6 +1279,7 @@
     },
     "fresco": {
         "word": "fresco",
+        "ipa": "ˈfɾesko",
         "id": "senses_04",
         "group": "senses",
         "examples": [
@@ -1257,6 +1306,7 @@
     },
     "mojado": {
         "word": "mojado",
+        "ipa": "moˈxaðo",
         "id": "senses_05",
         "group": "senses",
         "examples": [
@@ -1283,6 +1333,7 @@
     },
     "seco": {
         "word": "seco",
+        "ipa": "ˈseko",
         "id": "senses_06",
         "group": "senses",
         "examples": [
@@ -1309,6 +1360,7 @@
     },
     "claro": {
         "word": "claro",
+        "ipa": "ˈklaɾo",
         "id": "senses_07",
         "group": "senses",
         "examples": [
@@ -1335,6 +1387,7 @@
     },
     "oscuro": {
         "word": "oscuro",
+        "ipa": "osˈkuɾo",
         "id": "senses_08",
         "group": "senses",
         "examples": [
@@ -1361,6 +1414,7 @@
     },
     "ruidoso": {
         "word": "ruidoso",
+        "ipa": "rwiˈðoso",
         "id": "senses_09",
         "group": "senses",
         "examples": [
@@ -1387,6 +1441,7 @@
     },
     "silencioso": {
         "word": "silencioso",
+        "ipa": "silenˈθjoso",
         "id": "senses_10",
         "group": "senses",
         "examples": [
@@ -1413,6 +1468,7 @@
     },
     "sano": {
         "word": "sano",
+        "ipa": "ˈsano",
         "id": "senses_11",
         "group": "senses",
         "examples": [
@@ -1439,6 +1495,7 @@
     },
     "enfermo": {
         "word": "enfermo",
+        "ipa": "emˈfeɾmo",
         "id": "senses_12",
         "group": "senses",
         "examples": [
@@ -1465,6 +1522,7 @@
     },
     "hambriento": {
         "word": "hambriento",
+        "ipa": "ambɾiˈento",
         "id": "senses_13",
         "group": "senses",
         "examples": [
@@ -1491,6 +1549,7 @@
     },
     "sediento": {
         "word": "sediento",
+        "ipa": "seˈðjento",
         "id": "senses_14",
         "group": "senses",
         "examples": [
@@ -1516,6 +1575,7 @@
     },
     "cansado": {
         "word": "cansado",
+        "ipa": "kanˈsaðo",
         "id": "senses_15",
         "group": "senses",
         "examples": [
@@ -1542,6 +1602,7 @@
     },
     "tarde": {
         "word": "tarde",
+        "ipa": "ˈtaɾðe",
         "id": "feelings_01",
         "group": "feelings",
         "examples": [
@@ -1568,6 +1629,7 @@
     },
     "temprano": {
         "word": "temprano",
+        "ipa": "temˈpɾano",
         "id": "feelings_02",
         "group": "feelings",
         "examples": [
@@ -1594,6 +1656,7 @@
     },
     "rápido": {
         "word": "rápido",
+        "ipa": "ˈrapiðo",
         "id": "feelings_03",
         "group": "feelings",
         "examples": [
@@ -1620,6 +1683,7 @@
     },
     "lento": {
         "word": "lento",
+        "ipa": "ˈlento",
         "id": "feelings_04",
         "group": "feelings",
         "examples": [
@@ -1646,6 +1710,7 @@
     },
     "amable": {
         "word": "amable",
+        "ipa": "aˈmaβle",
         "id": "feelings_05",
         "group": "feelings",
         "examples": [
@@ -1672,6 +1737,7 @@
     },
     "simpático": {
         "word": "simpático",
+        "ipa": "simˈpatiko",
         "id": "feelings_06",
         "group": "feelings",
         "examples": [
@@ -1698,6 +1764,7 @@
     },
     "divertido": {
         "word": "divertido",
+        "ipa": "diβeɾˈtiðo",
         "id": "feelings_07",
         "group": "feelings",
         "examples": [
@@ -1724,6 +1791,7 @@
     },
     "triste": {
         "word": "triste",
+        "ipa": "ˈtɾiste",
         "id": "feelings_08",
         "group": "feelings",
         "examples": [
@@ -1750,6 +1818,7 @@
     },
     "feliz": {
         "word": "feliz",
+        "ipa": "feˈliθ",
         "id": "feelings_09",
         "group": "feelings",
         "examples": [
@@ -1776,6 +1845,7 @@
     },
     "enfadado": {
         "word": "enfadado",
+        "ipa": "emfaˈðaðo",
         "id": "feelings_10",
         "group": "feelings",
         "examples": [
@@ -1802,6 +1872,7 @@
     },
     "tranquilo": {
         "word": "tranquilo",
+        "ipa": "tɾaŋˈkilo",
         "id": "feelings_11",
         "group": "feelings",
         "examples": [
@@ -1828,6 +1899,7 @@
     },
     "delicioso": {
         "word": "delicioso",
+        "ipa": "deliˈθjoso",
         "id": "feelings_12",
         "group": "feelings",
         "examples": [
@@ -1853,6 +1925,7 @@
     },
     "dulce": {
         "word": "dulce",
+        "ipa": "ˈdulθe",
         "id": "feelings_13",
         "group": "feelings",
         "examples": [
@@ -1879,6 +1952,7 @@
     },
     "salado": {
         "word": "salado",
+        "ipa": "saˈlaðo",
         "id": "feelings_14",
         "group": "feelings",
         "examples": [
@@ -1904,6 +1978,7 @@
     },
     "ácido": {
         "word": "ácido",
+        "ipa": "ˈaθiðo",
         "id": "feelings_15",
         "group": "feelings",
         "examples": [
