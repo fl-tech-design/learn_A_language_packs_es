@@ -1,0 +1,1950 @@
+{
+ "schema_version": "2.0.0",
+ "content_version": "0.1.0",
+ "generated": "2026-12-19",
+ "framework": "CEFR",
+ "direction": {
+  "l1": "es",
+  "l2": "pt"
+ },
+ "ui_languages": [
+  "es"
+ ],
+ "l1_variant": "es-ES",
+ "l2_variant": "pt-PT",
+ "content_status": "draft",
+ "review": {
+  "status": "draft",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "sources": [
+   "CEFR A1 descriptors",
+   "Common European Framework for Portuguese",
+   "CIPLE A1",
+   "Instituto Camões A1 curriculum"
+  ]
+ },
+ "field_docs": {
+  "id": "Estable, único, nunca reutilizar. Recomendación: prefijo de L2, p. ej. pt_a1_syn_001.",
+  "level": "Nivel CEFR, p. ej. A1.",
+  "category": "ID de una categoría de categories.",
+  "order": "Orden dentro de la categoría, en pasos de 10.",
+  "title": "Título UI, por idioma de ui_languages.",
+  "summary": "Una frase para la vista de lista, por idioma.",
+  "explanation": "Explicación detallada, por idioma.",
+  "contrast": "Diferencia clave L1-L2, por idioma.",
+  "examples": "Lista de {l1, l2, hint?}; hint por idioma.",
+  "pitfall": "{wrong, correct, why}; wrong/correct en L2, why por idioma.",
+  "quick_check": "{task (idiomas UI), solution (L2), accepted (L2, opcional)}.",
+  "prerequisites": "Opcional, IDs de bloques que deberían leerse antes.",
+  "exam_focus": "Opcional, indicación de examen, por idioma.",
+  "tags": "Palabras clave libres para filtro/búsqueda."
+ },
+ "levels": [
+  "A1"
+ ],
+ "levels_info": [
+  {
+   "level": "A1",
+   "title": {
+    "es": "Primeros pasos",
+    "pt": "Primeiros passos"
+   },
+   "can_do": {
+    "es": "Formar y comprender frases sencillas sobre uno mismo y la vida cotidiana.",
+    "pt": "Formar e compreender frases simples sobre si próprio e a vida quotidiana."
+   },
+   "exams": [
+    "CIPLE A1",
+    "Instituto Camões A1",
+    "CEFR A1 school tasks"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": "sentence_structure",
+   "order": 1,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Orden de palabras y estructura de la frase",
+    "pt": "Ordem das palavras e estrutura da frase"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "verbs_tenses",
+   "order": 2,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Verbos y tiempos",
+    "pt": "Verbos e tempos"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "be_and_have",
+   "order": 3,
+   "scope": "pt",
+   "parent": "verbs_tenses",
+   "title": {
+    "es": "ser/estar y haver/ter",
+    "pt": "ser/estar e haver/ter"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "modal_verbs",
+   "order": 4,
+   "scope": "pt",
+   "parent": "verbs_tenses",
+   "title": {
+    "es": "Verbos modales",
+    "pt": "Verbos modais"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "questions_negation",
+   "order": 5,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Preguntas y negación",
+    "pt": "Perguntas e negação"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "nouns_articles",
+   "order": 6,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Sustantivos y artículos",
+    "pt": "Substantivos e artigos"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "determiners_quantifiers",
+   "order": 7,
+   "scope": "shared",
+   "parent": "nouns_articles",
+   "title": {
+    "es": "Determinantes y cuantificadores",
+    "pt": "Determinantes e quantificadores"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "pronouns",
+   "order": 8,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Pronombres",
+    "pt": "Pronomes"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "adjectives_adverbs",
+   "order": 9,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Adjetivos, adverbios y comparación",
+    "pt": "Adjetivos, advérbios e comparação"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "prepositions",
+   "order": 10,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Preposiciones",
+    "pt": "Preposições"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "conjunctions",
+   "order": 11,
+   "scope": "shared",
+   "parent": "sentence_structure",
+   "title": {
+    "es": "Conjunciones",
+    "pt": "Conjunções"
+   },
+   "levels": [
+    "A1"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "gr_a1_pt_syn_001",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 10,
+   "title": {
+    "es": "Orden básico: sujeto - verbo - objeto",
+    "pt": "Ordem básica: sujeito - verbo - objeto"
+   },
+   "summary": {
+    "es": "El portugués mantiene SVO y no usa el signo de apertura ¿.",
+    "pt": "O português mantém SVO e não usa o sinal de abertura ¿."
+   },
+   "explanation": {
+    "es": "En A1, mantén el orden sujeto - verbo - objeto: 'Eu falo português.' Como en español, el sujeto puede omitirse cuando está claro: 'Falo português.' En portugués europeo, el artículo delante de nombres propios es frecuente: 'A Maria come pão.'",
+    "pt": "Em A1, mantém a ordem sujeito - verbo - objeto: 'Eu falo português.' Como em espanhol, o sujeito pode omitir-se quando está claro: 'Falo português.' No português europeu, o artigo antes de nomes próprios é frequente: 'A Maria come pão.'"
+   },
+   "contrast": {
+    "es": "Español: orden flexible y signos dobles en preguntas. Portugués: SVO estable, solo '?' en preguntas, artículo frecuente antes de nombres propios.",
+    "pt": "Espanhol: ordem flexível e sinais duplos em perguntas. Português: SVO estável, apenas '?' em perguntas, artigo frequente antes de nomes próprios."
+   },
+   "examples": [
+    {
+     "l1": "Hablo portugués.",
+     "l2": "Falo português.",
+     "hint": {
+      "es": "sujeto omitido",
+      "pt": "sujeito omitido"
+     }
+    },
+    {
+     "l1": "María come pan.",
+     "l2": "A Maria come pão.",
+     "hint": {
+      "es": "artículo delante del nombre",
+      "pt": "artigo antes do nome"
+     }
+    },
+    {
+     "l1": "¿Hablas portugués?",
+     "l2": "Falas português?",
+     "hint": {
+      "es": "solo '?'",
+      "pt": "apenas '?'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "¿Falas português?",
+    "correct": "Falas português?",
+    "why": {
+     "es": "El portugués no usa el signo de apertura '¿'.",
+     "pt": "O português não usa o sinal de abertura '¿'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'María come pan.'",
+     "pt": "Traduz: 'María come pan.'"
+    },
+    "solution": "A Maria come pão.",
+    "accepted": [
+     "Maria come pão."
+    ]
+   },
+   "tags": [
+    "word_order",
+    "svo",
+    "punctuation"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_syn_002",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 20,
+   "title": {
+    "es": "Haber de existencia: 'hay' corresponde a 'há'",
+    "pt": "Haver de existência: 'hay' corresponde a 'há'"
+   },
+   "summary": {
+    "es": "Para decir que algo existe, usa 'há', no 'tem' en portugués europeo estándar.",
+    "pt": "Para dizer que algo existe, usa 'há', não 'tem' no português europeu padrão."
+   },
+   "explanation": {
+    "es": "El español usa 'hay' para existencia: 'Hay un café.' El portugués usa 'há': 'Há um café.' La forma no cambia en plural: 'Há duas salas.' En portugués europeo estándar no se usa 'hão' para existencia. En Brasil es común 'tem' en habla informal.",
+    "pt": "O espanhol usa 'hay' para existência: 'Hay un café.' O português usa 'há': 'Há um café.' A forma não muda no plural: 'Há duas salas.' No português europeu padrão não se usa 'hão' para existência. No Brasil é comum 'tem' na fala informal."
+   },
+   "contrast": {
+    "es": "Español: 'hay' invariable. Portugués: 'há' invariable para existencia; 'tem' es coloquial en Brasil, pero no estándar en Portugal.",
+    "pt": "Espanhol: 'hay' invariável. Português: 'há' invariável para existência; 'tem' é coloquial no Brasil, mas não padrão em Portugal."
+   },
+   "examples": [
+    {
+     "l1": "¿Hay un supermercado cerca?",
+     "l2": "Há um supermercado perto?",
+     "hint": {
+      "es": "singular",
+      "pt": "singular"
+     }
+    },
+    {
+     "l1": "No hay tiempo.",
+     "l2": "Não há tempo.",
+     "hint": {
+      "es": "negación",
+      "pt": "negação"
+     }
+    },
+    {
+     "l1": "Hay muchas personas.",
+     "l2": "Há muitas pessoas.",
+     "hint": {
+      "es": "plural con 'há'",
+      "pt": "plural com 'há'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Hão muitas pessoas.",
+    "correct": "Há muitas pessoas.",
+    "why": {
+     "es": "El verbo existencial 'haver' se usa en singular.",
+     "pt": "O verbo existencial 'haver' usa-se no singular."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: '¿Hay una farmacia aquí?'",
+     "pt": "Traduz: '¿Hay una farmacia aquí?'"
+    },
+    "solution": "Há uma farmácia aqui?",
+    "accepted": [
+     "Existe uma farmácia aqui?"
+    ]
+   },
+   "tags": [
+    "there_is",
+    "haver",
+    "existence"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_vrb_001",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 10,
+   "title": {
+    "es": "Presente de indicativo: terminaciones regulares",
+    "pt": "Presente do indicativo: terminações regulares"
+   },
+   "summary": {
+    "es": "Las terminaciones se parecen, pero el plural de 3ª persona suele ser -am/-em.",
+    "pt": "As terminações são parecidas, mas a 3.ª pessoa do plural costuma ser -am/-em."
+   },
+   "explanation": {
+    "es": "Los verbos regulares se agrupan en -ar, -er, -ir: falar, comer, partir. En la 3ª persona del plural, el portugués escribe -am/-em: 'falam', 'comem', 'partem'. En español es -an/-en. La forma 'nós' suele terminar en -amos/-emos/-imos: 'falamos', 'comemos', 'partimos'.",
+    "pt": "Os verbos regulares agrupam-se em -ar, -er, -ir: falar, comer, partir. Na 3.ª pessoa do plural, o português escreve -am/-em: 'falam', 'comem', 'partem'. Em espanhol é -an/-en. A forma 'nós' costuma terminar em -amos/-emos/-imos: 'falamos', 'comemos', 'partimos'."
+   },
+   "contrast": {
+    "es": "Español: -an/-en en 3ª plural. Portugués: -am/-em en 3ª plural.",
+    "pt": "Espanhol: -an/-en na 3.ª plural. Português: -am/-em na 3.ª plural."
+   },
+   "examples": [
+    {
+     "l1": "Yo trabajo todos los días.",
+     "l2": "Eu trabalho todos os dias."
+    },
+    {
+     "l1": "Nosotros comemos pan.",
+     "l2": "Nós comemos pão."
+    },
+    {
+     "l1": "Ellos hablan español.",
+     "l2": "Eles falam espanhol.",
+     "hint": {
+      "es": "-am en 3ª plural",
+      "pt": "-am na 3.ª plural"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Eles falan português.",
+    "correct": "Eles falam português.",
+    "why": {
+     "es": "La 3ª persona del plural lleva -am, no -an.",
+     "pt": "A 3.ª pessoa do plural leva -am, não -an."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Completa: 'Elas ___ (falar) português.'",
+     "pt": "Completa: 'Elas ___ (falar) português.'"
+    },
+    "solution": "falam",
+    "accepted": []
+   },
+   "exam_focus": {
+    "es": "Las terminaciones de presente son básicas en tareas A1 de conjugación.",
+    "pt": "As terminações do presente são básicas em tarefas A1 de conjugação."
+   },
+   "tags": [
+    "present",
+    "verb_endings",
+    "regular_verbs"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_vrb_002",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 20,
+   "title": {
+    "es": "Presente progresivo en portugués europeo: estar a + infinitivo",
+    "pt": "Presente progressivo no português europeu: estar a + infinitivo"
+   },
+   "summary": {
+    "es": "Para acciones en curso, Portugal usa 'estar a + infinitivo'.",
+    "pt": "Para ações em curso, Portugal usa 'estar a + infinitivo'."
+   },
+   "explanation": {
+    "es": "El español usa estar + gerundio: 'Estoy hablando.' En portugués europeo, la forma habitual es estar a + infinitivo: 'Estou a falar.' En Brasil también se usa estar + gerundio: 'Estou falando.' En este archivo seguimos pt-PT.",
+    "pt": "O espanhol usa estar + gerúndio: 'Estoy hablando.' No português europeu, a forma habitual é estar a + infinitivo: 'Estou a falar.' No Brasil também se usa estar + gerúndio: 'Estou falando.' Neste arquivo seguimos pt-PT."
+   },
+   "contrast": {
+    "es": "Español: estoy hablando. Portugués europeo: estou a falar. Portugués brasileño: estou falando.",
+    "pt": "Espanhol: estoy hablando. Português europeu: estou a falar. Português brasileiro: estou falando."
+   },
+   "examples": [
+    {
+     "l1": "Estoy trabajando.",
+     "l2": "Estou a trabalhar.",
+     "hint": {
+      "es": "estar a + infinitivo",
+      "pt": "estar a + infinitivo"
+     }
+    },
+    {
+     "l1": "¿Qué estás haciendo?",
+     "l2": "O que estás a fazer?"
+    },
+    {
+     "l1": "Está lloviendo.",
+     "l2": "Está a chover.",
+     "hint": {
+      "es": "clima en curso",
+      "pt": "clima em curso"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Estou trabalhando.",
+    "correct": "Estou a trabalhar.",
+    "why": {
+     "es": "En pt-PT estándar se prefiere 'estar a + infinitivo'.",
+     "pt": "No pt-PT padrão prefere-se 'estar a + infinitivo'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Estoy aprendiendo portugués.'",
+     "pt": "Traduz: 'Estoy aprendiendo portugués.'"
+    },
+    "solution": "Estou a aprender português.",
+    "accepted": [
+     "Estou aprendendo português."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_pt_vrb_001"
+   ],
+   "tags": [
+    "present_progressive",
+    "estar_a",
+    "pt_pt"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_vrb_003",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 30,
+   "title": {
+    "es": "Futuro próximo: ir + infinitivo",
+    "pt": "Futuro próximo: ir + infinitivo"
+   },
+   "summary": {
+    "es": "Voy a hacer = vou fazer, sin 'a' entre ir y el infinitivo.",
+    "pt": "Voy a hacer = vou fazer, sem 'a' entre ir e o infinitivo."
+   },
+   "explanation": {
+    "es": "Para planes inmediatos, usa ir + infinitivo: 'Vou estudar.' En español se dice 'voy a estudiar'; en portugués no se añade la preposición 'a' entre 'ir' y el infinitivo. Formas de ir: vou, vais, vai, vamos, ides, vão.",
+    "pt": "Para planos imediatos, usa ir + infinitivo: 'Vou estudar.' Em espanhol diz-se 'voy a estudiar'; em português não se acrescenta a preposição 'a' entre 'ir' e o infinitivo. Formas de ir: vou, vais, vai, vamos, ides, vão."
+   },
+   "contrast": {
+    "es": "Español: ir a + infinitivo. Portugués: ir + infinitivo.",
+    "pt": "Espanhol: ir a + infinitivo. Português: ir + infinitivo."
+   },
+   "examples": [
+    {
+     "l1": "Voy a estudiar.",
+     "l2": "Vou estudar."
+    },
+    {
+     "l1": "Ella va a comer.",
+     "l2": "Ela vai comer."
+    },
+    {
+     "l1": "Nosotros vamos a salir.",
+     "l2": "Nós vamos sair."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Vou a estudar.",
+    "correct": "Vou estudar.",
+    "why": {
+     "es": "En portugués, el futuro próximo no lleva 'a' antes del infinitivo.",
+     "pt": "Em português, o futuro próximo não leva 'a' antes do infinitivo."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Vamos a comer.'",
+     "pt": "Traduz: 'Vamos a comer.'"
+    },
+    "solution": "Vamos comer.",
+    "accepted": []
+   },
+   "tags": [
+    "future",
+    "ir_infinitive",
+    "plans"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_vrb_004",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 40,
+   "title": {
+    "es": "Gostaria de / queria: cortesía",
+    "pt": "Gostaria de / queria: cortesia"
+   },
+   "summary": {
+    "es": "Me gustaría = gostaria de; queria es una alternativa muy común.",
+    "pt": "Me gustaría = gostaria de; queria é uma alternativa muito comum."
+   },
+   "explanation": {
+    "es": "Para pedir con cortesía, usa 'gostaria de' + sustantivo/infinitivo: 'Gostaria de um café.' También 'queria' suena natural en pedidos cotidianos: 'Queria um chá.' El verbo 'gostar' exige la preposición 'de'.",
+    "pt": "Para pedir com cortesia, usa 'gostaria de' + substantivo/infinitivo: 'Gostaria de um café.' Também 'queria' soa natural em pedidos quotidianos: 'Queria um chá.' O verbo 'gostar' exige a preposição 'de'."
+   },
+   "contrast": {
+    "es": "Español: me gustaría/quisiera. Portugués: gostaria de / queria, con 'de' después de gostar.",
+    "pt": "Espanhol: me gustaría/quisiera. Português: gostaria de / queria, com 'de' depois de gostar."
+   },
+   "examples": [
+    {
+     "l1": "Me gustaría un café.",
+     "l2": "Gostaria de um café.",
+     "hint": {
+      "es": "gostar de",
+      "pt": "gostar de"
+     }
+    },
+    {
+     "l1": "Quisiera irme a casa.",
+     "l2": "Gostaria de ir para casa."
+    },
+    {
+     "l1": "Querría un té.",
+     "l2": "Queria um chá.",
+     "hint": {
+      "es": "alternativa cotidiana",
+      "pt": "alternativa quotidiana"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Gostaria um café.",
+    "correct": "Gostaria de um café.",
+    "why": {
+     "es": "'Gostar' necesita la preposición 'de'.",
+     "pt": "'Gostar' precisa da preposição 'de'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce con cortesía: 'Me gustaría una agua.'",
+     "pt": "Traduz com cortesia: 'Me gustaría una agua.'"
+    },
+    "solution": "Gostaria de uma água.",
+    "accepted": [
+     "Queria uma água."
+    ]
+   },
+   "tags": [
+    "would_like",
+    "politeness",
+    "requests"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_bhv_001",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 10,
+   "title": {
+    "es": "ser/estar y ficar para ubicación",
+    "pt": "ser/estar e ficar para localização"
+   },
+   "summary": {
+    "es": "Para preguntar dónde está un lugar, usa 'Onde fica?' en portugués.",
+    "pt": "Para perguntar onde fica um lugar, usa 'Onde fica?' em português."
+   },
+   "explanation": {
+    "es": "Portugués también distingue ser y estar: 'Sou professor.', 'Estou cansado.' Para ubicación fija de lugares, es muy frecuente usar 'ficar': 'Onde fica o banco?' En español se usa 'estar': '¿Dónde está el banco?' Para origen o profesión usa ser: 'Sou de Madrid.'",
+    "pt": "O português também distingue ser e estar: 'Sou professor.', 'Estou cansado.' Para localização fixa de lugares, é muito frequente usar 'ficar': 'Onde fica o banco?' Em espanhol usa-se 'estar': '¿Dónde está el banco?' Para origem ou profissão usa ser: 'Sou de Madrid.'"
+   },
+   "contrast": {
+    "es": "Español: ¿Dónde está...? Portugués: Onde fica...? para lugares fijos.",
+    "pt": "Espanhol: ¿Dónde está...? Português: Onde fica...? para lugares fixos."
+   },
+   "examples": [
+    {
+     "l1": "¿Dónde está el banco?",
+     "l2": "Onde fica o banco?",
+     "hint": {
+      "es": "ubicación de lugar",
+      "pt": "localização de lugar"
+     }
+    },
+    {
+     "l1": "Estoy cansado.",
+     "l2": "Estou cansado."
+    },
+    {
+     "l1": "Soy de Madrid.",
+     "l2": "Sou de Madrid."
+    }
+   ],
+   "pitfall": {
+    "wrong": "O banco é na rua.",
+    "correct": "O banco fica na rua.",
+    "why": {
+     "es": "Para ubicación física se usa 'ficar' o 'estar', no 'ser'.",
+     "pt": "Para localização física usa-se 'ficar' ou 'estar', não 'ser'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: '¿Dónde está la estación?'",
+     "pt": "Traduz: '¿Dónde está la estación?'"
+    },
+    "solution": "Onde fica a estação?",
+    "accepted": [
+     "Onde está a estação?"
+    ]
+   },
+   "exam_focus": {
+    "es": "'Onde fica...?' es una fórmula A1 muy frecuente para pedir información.",
+    "pt": "'Onde fica...?' é uma fórmula A1 muito frequente para pedir informação."
+   },
+   "tags": [
+    "ser",
+    "estar",
+    "ficar",
+    "location"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_bhv_002",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 20,
+   "title": {
+    "es": "ter vs. haver: posesión/estados frente a existencia",
+    "pt": "ter vs. haver: posse/estados face a existência"
+   },
+   "summary": {
+    "es": "Tengo = tenho; hay = há. No uses 'tem' como existencia en pt-PT estándar.",
+    "pt": "Tengo = tenho; hay = há. Não uses 'tem' como existência no pt-PT padrão."
+   },
+   "explanation": {
+    "es": "Para posesión y estados personales, portugués usa 'ter': 'Tenho um carro.', 'Tenho fome.' Para existencia, usa 'haver': 'Há um problema.' En Brasil, 'tem' puede reemplazar a 'há' en conversación, pero en portugués europeo estándar conviene usar 'há'.",
+    "pt": "Para posse e estados pessoais, o português usa 'ter': 'Tenho um carro.', 'Tenho fome.' Para existência, usa 'haver': 'Há um problema.' No Brasil, 'tem' pode substituir 'há' em conversa, mas no português europeu padrão convém usar 'há'."
+   },
+   "contrast": {
+    "es": "Español: tengo/hay. Portugués: tenho/há.",
+    "pt": "Espanhol: tengo/hay. Português: tenho/há."
+   },
+   "examples": [
+    {
+     "l1": "Tengo un coche.",
+     "l2": "Tenho um carro."
+    },
+    {
+     "l1": "Tengo hambre.",
+     "l2": "Tenho fome."
+    },
+    {
+     "l1": "Hay un problema.",
+     "l2": "Há um problema.",
+     "hint": {
+      "es": "existencia: há",
+      "pt": "existência: há"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Tem um problema.",
+    "correct": "Há um problema.",
+    "why": {
+     "es": "En pt-PT estándar, la existencia se expresa con 'há'.",
+     "pt": "No pt-PT padrão, a existência exprime-se com 'há'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Hay dos casas de baño.'",
+     "pt": "Traduz: 'Hay dos casas de baño.'"
+    },
+    "solution": "Há duas casas de banho.",
+    "accepted": [
+     "Existem duas casas de banho."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_pt_syn_002"
+   ],
+   "tags": [
+    "ter",
+    "haver",
+    "existence",
+    "states"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_mdl_001",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 10,
+   "title": {
+    "es": "poder + infinitivo sin preposición",
+    "pt": "poder + infinitivo sem preposição"
+   },
+   "summary": {
+    "es": "Puedo nadar = posso nadar, sin 'de' ni 'a'.",
+    "pt": "Puedo nadar = posso nadar, sem 'de' nem 'a'."
+   },
+   "explanation": {
+    "es": "El modal 'poder' va seguido de infinitivo sin preposición: 'Posso nadar.' Formas: posso, podes, pode, podemos, podem. En preguntas informales: 'Podes ajudar?' En tratamiento formal: 'Pode ajudar?'",
+    "pt": "O modal 'poder' é seguido de infinitivo sem preposição: 'Posso nadar.' Formas: posso, podes, pode, podemos, podem. Em perguntas informais: 'Podes ajudar?' Em tratamento formal: 'Pode ajudar?'"
+   },
+   "contrast": {
+    "es": "Español: puedo + infinitivo. Portugués: posso + infinitivo, sin preposición.",
+    "pt": "Espanhol: puedo + infinitivo. Português: posso + infinitivo, sem preposição."
+   },
+   "examples": [
+    {
+     "l1": "Puedo nadar.",
+     "l2": "Posso nadar."
+    },
+    {
+     "l1": "¿Puedes ayudar?",
+     "l2": "Podes ajudar?",
+     "hint": {
+      "es": "informal",
+      "pt": "informal"
+     }
+    },
+    {
+     "l1": "Ella puede venir.",
+     "l2": "Ela pode vir."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Posso de nadar.",
+    "correct": "Posso nadar.",
+    "why": {
+     "es": "'Poder' no lleva preposición antes del infinitivo.",
+     "pt": "'Poder' não leva preposição antes do infinitivo."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Él puede correr muy rápido.'",
+     "pt": "Traduz: 'Él puede correr muy rápido.'"
+    },
+    "solution": "Ele pode correr muito rápido.",
+    "accepted": []
+   },
+   "tags": [
+    "modal_verbs",
+    "poder",
+    "bare_infinitive"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_mdl_002",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 20,
+   "title": {
+    "es": "Obligación: 'ter de' en portugués europeo",
+    "pt": "Obrigação: 'ter de' no português europeu"
+   },
+   "summary": {
+    "es": "Tengo que trabajar = tenho de trabalhar; 'não ter de' = no hace falta.",
+    "pt": "Tengo que trabajar = tenho de trabalhar; 'não ter de' = não é preciso."
+   },
+   "explanation": {
+    "es": "En portugués europeo estándar, la obligación se expresa con 'ter de' + infinitivo: 'Tenho de trabalhar.' 'Ter que' también aparece, pero 'ter de' es la forma recomendada. Para ausencia de obligación: 'Não tens de pagar.' Para prohibición o consejo fuerte: 'não deves'.",
+    "pt": "No português europeu padrão, a obrigação exprime-se com 'ter de' + infinitivo: 'Tenho de trabalhar.' 'Ter que' também aparece, mas 'ter de' é a forma recomendada. Para ausência de obrigação: 'Não tens de pagar.' Para proibição ou conselho forte: 'não deves'."
+   },
+   "contrast": {
+    "es": "Español: tener que. Portugués europeo: ter de.",
+    "pt": "Espanhol: tener que. Português europeu: ter de."
+   },
+   "examples": [
+    {
+     "l1": "Tengo que trabajar.",
+     "l2": "Tenho de trabalhar."
+    },
+    {
+     "l1": "Tienes que estudiar.",
+     "l2": "Tens de estudar."
+    },
+    {
+     "l1": "No tienes que pagar.",
+     "l2": "Não tens de pagar.",
+     "hint": {
+      "es": "sin obligación",
+      "pt": "sem obrigação"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Não deves vir se estás cansado.",
+    "correct": "Não tens de vir se estás cansado.",
+    "why": {
+     "es": "'Não dever' suena a prohibición o consejo; para 'no hace falta' usa 'não ter de'.",
+     "pt": "'Não dever' soa a proibição ou conselho; para 'não é preciso' usa 'não ter de'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Tengo que salir ahora.'",
+     "pt": "Traduz: 'Tengo que salir ahora.'"
+    },
+    "solution": "Tenho de sair agora.",
+    "accepted": [
+     "Tenho que sair agora."
+    ]
+   },
+   "tags": [
+    "obligation",
+    "ter_de",
+    "modals"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_qst_001",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 10,
+   "title": {
+    "es": "Preguntas: sin ¿ y sin inversión obligatoria",
+    "pt": "Perguntas: sem ¿ e sem inversão obrigatória"
+   },
+   "summary": {
+    "es": "Basta la entonación y el signo '?': 'Falas português?'",
+    "pt": "Basta a entonação e o sinal '?': 'Falas português?'"
+   },
+   "explanation": {
+    "es": "En portugués no se usa el signo de apertura '¿'. Para preguntas de sí/no, la entonación basta: 'Falas português?' También puedes mantener el orden normal: 'A Maria vem?' No se necesita verbo auxiliar como en inglés.",
+    "pt": "Em português não se usa o sinal de abertura '¿'. Para perguntas de sim/não, a entonação basta: 'Falas português?' Também podes manter a ordem normal: 'A Maria vem?' Não é preciso verbo auxiliar como em inglês."
+   },
+   "contrast": {
+    "es": "Español: ¿...? Portugués: ...?",
+    "pt": "Espanhol: ¿...? Português: ...?"
+   },
+   "examples": [
+    {
+     "l1": "¿Hablas portugués?",
+     "l2": "Falas português?"
+    },
+    {
+     "l1": "¿María viene?",
+     "l2": "A Maria vem?"
+    },
+    {
+     "l1": "¿Dónde vives?",
+     "l2": "Onde vives?"
+    }
+   ],
+   "pitfall": {
+    "wrong": "¿Falas português?",
+    "correct": "Falas português?",
+    "why": {
+     "es": "El portugués solo usa '?' al final.",
+     "pt": "O português só usa '?' no fim."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: '¿Vienes mañana?'",
+     "pt": "Traduz: '¿Vienes mañana?'"
+    },
+    "solution": "Vens amanhã?",
+    "accepted": [
+     "Tu vens amanhã?"
+    ]
+   },
+   "tags": [
+    "questions",
+    "punctuation",
+    "intonation"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_qst_002",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 20,
+   "title": {
+    "es": "Preguntas con palabras interrogativas",
+    "pt": "Perguntas com palavras interrogativas"
+   },
+   "summary": {
+    "es": "onde, quando, como, porquê; no hace falta cambiar el orden.",
+    "pt": "onde, quando, como, porquê; não é preciso mudar a ordem."
+   },
+   "explanation": {
+    "es": "Usa la palabra interrogativa al inicio: 'Onde vives?', 'Quando é?', 'Como estás?' Para 'why' aislado, usa 'Porquê?'. En frases completas puede usarse 'por que' o, en conversación, otras variantes; en A1, reconoce 'porquê' como forma aislada o final.",
+    "pt": "Usa a palavra interrogativa no início: 'Onde vives?', 'Quando é?', 'Como estás?' Para 'why' isolado, usa 'Porquê?'. Em frases completas pode usar-se 'por que' ou, em conversa, outras variantes; em A1, reconhece 'porquê' como forma isolada ou final."
+   },
+   "contrast": {
+    "es": "Español: por qué separado y con tilde. Portugués: porquê aislado o final; por que en frases.",
+    "pt": "Espanhol: por qué separado e com til. Português: porquê isolado ou final; por que em frases."
+   },
+   "examples": [
+    {
+     "l1": "¿Dónde vives?",
+     "l2": "Onde vives?"
+    },
+    {
+     "l1": "¿Cómo estás?",
+     "l2": "Como estás?"
+    },
+    {
+     "l1": "¿Por qué?",
+     "l2": "Porquê?",
+     "hint": {
+      "es": "forma aislada",
+      "pt": "forma isolada"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Por qué?",
+    "correct": "Porquê?",
+    "why": {
+     "es": "En portugués, la forma aislada es 'porquê'.",
+     "pt": "Em português, a forma isolada é 'porquê'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: '¿Dónde está el baño?'",
+     "pt": "Traduz: '¿Dónde está el baño?'"
+    },
+    "solution": "Onde fica a casa de banho?",
+    "accepted": [
+     "Onde está a casa de banho?"
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_pt_qst_001"
+   ],
+   "tags": [
+    "wh_questions",
+    "porquê",
+    "questions"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_qst_003",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 30,
+   "title": {
+    "es": "Negación: 'não' antes del verbo",
+    "pt": "Negação: 'não' antes do verbo"
+   },
+   "summary": {
+    "es": "No hablo = não falo; la doble negación es normal.",
+    "pt": "No hablo = não falo; a dupla negação é normal."
+   },
+   "explanation": {
+    "es": "La negación se coloca antes del verbo: 'Não falo português.' La doble negación es correcta: 'Não tenho nada.', 'Não vejo ninguém.' En respuestas cortas, 'Não' basta.",
+    "pt": "A negação coloca-se antes do verbo: 'Não falo português.' A dupla negação é correta: 'Não tenho nada.', 'Não vejo ninguém.' Em respostas curtas, 'Não' basta."
+   },
+   "contrast": {
+    "es": "Español: no. Portugués: não, con tilde.",
+    "pt": "Espanhol: no. Português: não, com til."
+   },
+   "examples": [
+    {
+     "l1": "No hablo portugués.",
+     "l2": "Não falo português."
+    },
+    {
+     "l1": "No tengo nada.",
+     "l2": "Não tenho nada."
+    },
+    {
+     "l1": "¿Vienes? No.",
+     "l2": "Vens? Não."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Falo não português.",
+    "correct": "Não falo português.",
+    "why": {
+     "es": "'não' se coloca delante del verbo.",
+     "pt": "'não' coloca-se antes do verbo."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Niega: 'Ele gosta de café.'",
+     "pt": "Nega: 'Ele gosta de café.'"
+    },
+    "solution": "Ele não gosta de café.",
+    "accepted": []
+   },
+   "tags": [
+    "negation",
+    "não",
+    "double_negation"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_nou_001",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 10,
+   "title": {
+    "es": "Artículos y género: o/a frente a el/la",
+    "pt": "Artigos e género: o/a face a el/la"
+   },
+   "summary": {
+    "es": "El/la = o/a; algunos sustantivos cambian de género.",
+    "pt": "El/la = o/a; alguns substantivos mudam de género."
+   },
+   "explanation": {
+    "es": "El artículo definido masculino es 'o' y el femenino 'a': o livro, a casa. Indefinidos: um, uma. Algunos sustantivos cambian de género respecto al español: 'el color' -> 'a cor', 'el árbol' -> 'a árvore', 'la nariz' -> 'o nariz', 'la leche' -> 'o leite'.",
+    "pt": "O artigo definido masculino é 'o' e o feminino 'a': o livro, a casa. Indefinidos: um, uma. Alguns substantivos mudam de género em relação ao espanhol: 'el color' -> 'a cor', 'el árbol' -> 'a árvore', 'la nariz' -> 'o nariz', 'la leche' -> 'o leite'."
+   },
+   "contrast": {
+    "es": "Español: el/la. Portugués: o/a; hay diferencias de género en sustantivos comunes.",
+    "pt": "Espanhol: el/la. Português: o/a; há diferenças de género em substantivos comuns."
+   },
+   "examples": [
+    {
+     "l1": "el color",
+     "l2": "a cor"
+    },
+    {
+     "l1": "la nariz",
+     "l2": "o nariz"
+    },
+    {
+     "l1": "la leche",
+     "l2": "o leite"
+    }
+   ],
+   "pitfall": {
+    "wrong": "a leite",
+    "correct": "o leite",
+    "why": {
+     "es": "'leche' es masculino en portugués: 'o leite'.",
+     "pt": "'leite' é masculino em português: 'o leite'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'el árbol'",
+     "pt": "Traduz: 'el árbol'"
+    },
+    "solution": "a árvore",
+    "accepted": []
+   },
+   "tags": [
+    "articles",
+    "gender",
+    "false_friends"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_nou_002",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 20,
+   "title": {
+    "es": "Posesivos con artículo en portugués europeo",
+    "pt": "Possessivos com artigo no português europeu"
+   },
+   "summary": {
+    "es": "mi libro = o meu livro; a minha casa.",
+    "pt": "mi libro = o meu livro; a minha casa."
+   },
+   "explanation": {
+    "es": "En portugués europeo, el posesivo suele ir precedido de artículo: 'o meu livro', 'a minha casa', 'os meus pais'. En español: 'mi libro', 'mi casa'. El posesivo concuerda con la cosa poseída: o meu carro, a minha bicicleta.",
+    "pt": "No português europeu, o possessivo costuma ser precedido de artigo: 'o meu livro', 'a minha casa', 'os meus pais'. Em espanhol: 'mi libro', 'mi casa'. O possessivo concorda com a coisa possuída: o meu carro, a minha bicicleta."
+   },
+   "contrast": {
+    "es": "Español: mi + sustantivo. Portugués: artigo + possessivo + sustantivo.",
+    "pt": "Espanhol: mi + substantivo. Português: artigo + possessivo + substantivo."
+   },
+   "examples": [
+    {
+     "l1": "mi libro",
+     "l2": "o meu livro"
+    },
+    {
+     "l1": "tu casa",
+     "l2": "a tua casa",
+     "hint": {
+      "es": "informal",
+      "pt": "informal"
+     }
+    },
+    {
+     "l1": "mis padres",
+     "l2": "os meus pais"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Eu vejo meu livro.",
+    "correct": "Eu vejo o meu livro.",
+    "why": {
+     "es": "Delante de posesivo + sustantivo, en pt-PT se usa normalmente el artículo.",
+     "pt": "Antes de possessivo + substantivo, no pt-PT usa-se normalmente o artigo."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'mi madre'",
+     "pt": "Traduz: 'mi madre'"
+    },
+    "solution": "a minha mãe",
+    "accepted": []
+   },
+   "tags": [
+    "possessives",
+    "articles",
+    "pt_pt"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_nou_003",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 30,
+   "title": {
+    "es": "Contracciones obligatorias: do, da, no, na, ao, à",
+    "pt": "Contrações obrigatórias: do, da, no, na, ao, à"
+   },
+   "summary": {
+    "es": "de + o = do, en + a = na, a + as = às.",
+    "pt": "de + o = do, em + a = na, a + as = às."
+   },
+   "explanation": {
+    "es": "El portugués contrae preposiciones con artículos: de + o = do, de + a = da, em + o = no, em + a = na, a + o = ao, a + a = à, por + o = pelo. El español solo tiene al/del de forma regular; en portugués las contracciones son obligatorias.",
+    "pt": "O português contrai preposições com artigos: de + o = do, de + a = da, em + o = no, em + a = na, a + o = ao, a + a = à, por + o = pelo. O espanhol só tem al/del de forma regular; em português as contrações são obrigatórias."
+   },
+   "contrast": {
+    "es": "Español: al, del. Portugués: do, da, no, na, ao, à, pelo, pela.",
+    "pt": "Espanhol: al, del. Português: do, da, no, na, ao, à, pelo, pela."
+   },
+   "examples": [
+    {
+     "l1": "del libro",
+     "l2": "do livro"
+    },
+    {
+     "l1": "en la escuela",
+     "l2": "na escola"
+    },
+    {
+     "l1": "a las ocho",
+     "l2": "às oito"
+    }
+   ],
+   "pitfall": {
+    "wrong": "em a escola",
+    "correct": "na escola",
+    "why": {
+     "es": "em + a se contrae como 'na'.",
+     "pt": "em + a contrai-se como 'na'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'en el coche'",
+     "pt": "Traduz: 'en el coche'"
+    },
+    "solution": "no carro",
+    "accepted": []
+   },
+   "tags": [
+    "contractions",
+    "prepositions",
+    "articles"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_det_001",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 10,
+   "title": {
+    "es": "alguno/ninguno: algum/alguma, nenhum/nenhuma",
+    "pt": "algum/alguma, nenhum/nenhuma"
+   },
+   "summary": {
+    "es": "algum en preguntas, nenhum en negaciones.",
+    "pt": "algum em perguntas, nenhum em negações."
+   },
+   "explanation": {
+    "es": "Para 'alguno', usa 'algum/alguma' y sus plurales: 'Tens algum irmão?', 'Há algumas cadeiras.' Para 'ninguno', usa 'nenhum/nenhuma': 'Não tenho nenhum tempo.' La concordancia es de género y número.",
+    "pt": "Para 'alguno', usa 'algum/alguma' e os seus plurais: 'Tens algum irmão?', 'Há algumas cadeiras.' Para 'ninguno', usa 'nenhum/nenhuma': 'Não tenho nenhum tempo.' A concordância é de género e número."
+   },
+   "contrast": {
+    "es": "Español: algún/ninguno. Portugués: algum/nenhum.",
+    "pt": "Espanhol: algún/ninguno. Português: algum/nenhum."
+   },
+   "examples": [
+    {
+     "l1": "¿Tienes algún hermano?",
+     "l2": "Tens algum irmão?"
+    },
+    {
+     "l1": "No tengo ninguna idea.",
+     "l2": "Não tenho nenhuma ideia."
+    },
+    {
+     "l1": "Hay algunas sillas.",
+     "l2": "Há algumas cadeiras."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Tens nenhum livro?",
+    "correct": "Tens algum livro?",
+    "why": {
+     "es": "En preguntas neutras se usa 'algum'; 'nenhum' aparece en negaciones.",
+     "pt": "Em perguntas neutras usa-se 'algum'; 'nenhum' aparece em negações."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Completa: 'Não tenho ___ tempo.'",
+     "pt": "Completa: 'Não tenho ___ tempo.'"
+    },
+    "solution": "nenhum",
+    "accepted": []
+   },
+   "tags": [
+    "some_any",
+    "quantifiers",
+    "negation"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_det_002",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 20,
+   "title": {
+    "es": "mucho/poco: muito/pouco",
+    "pt": "mucho/poco: muito/pouco"
+   },
+   "summary": {
+    "es": "mucho tiempo = muito tempo; muy cansado = muito cansado.",
+    "pt": "mucho tiempo = muito tempo; muy cansado = muito cansado."
+   },
+   "explanation": {
+    "es": "Como determinante, 'muito/pouco' concuerda: muito tempo, muita água, muitos livros, poucas personas. Como adverbio, 'muito' no cambia: 'Estou muito cansado.' Recuerda que español 'muy' corresponde a 'muito' antes de adjetivo/adverbio.",
+    "pt": "Como determinante, 'muito/pouco' concorda: muito tempo, muita água, muitos livros, poucas pessoas. Como advérbio, 'muito' não muda: 'Estou muito cansado.' Lembra que o espanhol 'muy' corresponde a 'muito' antes de adjetivo/advérbio."
+   },
+   "contrast": {
+    "es": "Español: mucho/mucha; muy. Portugués: muito/muita; muito adverbial.",
+    "pt": "Espanhol: mucho/mucha; muy. Português: muito/muita; muito adverbial."
+   },
+   "examples": [
+    {
+     "l1": "mucho tiempo",
+     "l2": "muito tempo"
+    },
+    {
+     "l1": "muchas personas",
+     "l2": "muitas pessoas"
+    },
+    {
+     "l1": "Estoy muy cansado.",
+     "l2": "Estou muito cansado.",
+     "hint": {
+      "es": "muy = muito",
+      "pt": "muy = muito"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Estou muita cansada.",
+    "correct": "Estou muito cansada.",
+    "why": {
+     "es": "Cuando modifica a un adjetivo, 'muito' es adverbio y no cambia.",
+     "pt": "Quando modifica um adjetivo, 'muito' é advérbio e não muda."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'muy bien'",
+     "pt": "Traduz: 'muy bien'"
+    },
+    "solution": "muito bem",
+    "accepted": []
+   },
+   "tags": [
+    "quantifiers",
+    "muito",
+    "adverbs"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_pro_001",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 10,
+   "title": {
+    "es": "Tratamiento: tu, você, o senhor/a senhora",
+    "pt": "Tratamento: tu, você, o senhor/a senhora"
+   },
+   "summary": {
+    "es": "tu informal; você/o senhor formal; verbo en 3ª persona con você.",
+    "pt": "tu informal; você/o senhor formal; verbo na 3.ª pessoa com você."
+   },
+   "explanation": {
+    "es": "En portugués europeo, 'tu' es informal y usa la 2ª persona: 'tu falas'. 'Você' usa la 3ª persona: 'você fala'. Para formalidad, usa 'o senhor'/'a senhora': 'Como está o senhor?' El pronombre suele omitirse.",
+    "pt": "No português europeu, 'tu' é informal e usa a 2.ª pessoa: 'tu falas'. 'Você' usa a 3.ª pessoa: 'você fala'. Para formalidade, usa 'o senhor'/'a senhora': 'Como está o senhor?' O pronome costuma omitir-se."
+   },
+   "contrast": {
+    "es": "Español: tú/usted. Portugués: tu/você/o senhor/a senhora; você lleva verbo en 3ª persona.",
+    "pt": "Espanhol: tú/usted. Português: tu/você/o senhor/a senhora; você leva verbo na 3.ª pessoa."
+   },
+   "examples": [
+    {
+     "l1": "¿Cómo estás?",
+     "l2": "Como estás?",
+     "hint": {
+      "es": "informal",
+      "pt": "informal"
+     }
+    },
+    {
+     "l1": "¿Cómo está usted?",
+     "l2": "Como está?",
+     "hint": {
+      "es": "formal",
+      "pt": "formal"
+     }
+    },
+    {
+     "l1": "Usted puede sentarse.",
+     "l2": "O senhor pode sentar-se."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Você falas português.",
+    "correct": "Você fala português.",
+    "why": {
+     "es": "'Você' requiere verbo en 3ª persona.",
+     "pt": "'Você' requer verbo na 3.ª pessoa."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce formal: '¿Cómo está usted?'",
+     "pt": "Traduz formal: '¿Cómo está usted?'"
+    },
+    "solution": "Como está?",
+    "accepted": [
+     "Como está o senhor?",
+     "Como está a senhora?"
+    ]
+   },
+   "tags": [
+    "personal_pronouns",
+    "tu",
+    "você",
+    "politeness"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_pro_002",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 20,
+   "title": {
+    "es": "Pronombres de objeto directo: o/a y colocación",
+    "pt": "Pronomes de objeto direto: o/a e colocação"
+   },
+   "summary": {
+    "es": "lo veo = vejo-o en portugués europeo.",
+    "pt": "lo veo = vejo-o no português europeu."
+   },
+   "explanation": {
+    "es": "El objeto directo masculino/femenino es 'o/a'. En portugués europeo, en frases afirmativas simples suele ir después del verbo: 'Vejo-o.', 'Vejo-a.' En negación va antes: 'Não o vejo.' Después de palabra interrogativa puede ir antes: 'Onde o vês?'",
+    "pt": "O objeto direto masculino/feminino é 'o/a'. No português europeu, em frases afirmativas simples costuma ir depois do verbo: 'Vejo-o.', 'Vejo-a.' Em negação vai antes: 'Não o vejo.' Depois de palavra interrogativa pode ir antes: 'Onde o vês?'"
+   },
+   "contrast": {
+    "es": "Español: lo veo (antes del verbo). Portugués europeo: vejo-o (después del verbo en afirmativa).",
+    "pt": "Espanhol: lo veo (antes do verbo). Português europeu: vejo-o (depois do verbo em afirmativa)."
+   },
+   "examples": [
+    {
+     "l1": "Lo veo.",
+     "l2": "Vejo-o."
+    },
+    {
+     "l1": "No la conozco.",
+     "l2": "Não a conheço."
+    },
+    {
+     "l1": "¿Dónde lo ves?",
+     "l2": "Onde o vês?",
+     "hint": {
+      "es": "palabra interrogativa",
+      "pt": "palavra interrogativa"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Eu o vejo.",
+    "correct": "Vejo-o.",
+    "why": {
+     "es": "En pt-PT estándar, la colocación en afirmativa suele ser enclítica.",
+     "pt": "No pt-PT padrão, a colocação em afirmativa costuma ser enclítica."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'La veo.'",
+     "pt": "Traduz: 'La veo.'"
+    },
+    "solution": "Vejo-a.",
+    "accepted": [
+     "Eu a vejo."
+    ]
+   },
+   "tags": [
+    "object_pronouns",
+    "clitics",
+    "pt_pt"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_pro_003",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 30,
+   "title": {
+    "es": "Posesivos y claridad: dele/dela",
+    "pt": "Possessivos e clareza: dele/dela"
+   },
+   "summary": {
+    "es": "su (de él/ella) = dele/dela para evitar ambigüedad.",
+    "pt": "su (dele/dela) = dele/dela para evitar ambiguidade."
+   },
+   "explanation": {
+    "es": "Los posesivos concuerdan con el objeto poseído: o meu livro, a minha casa. 'seu/sua' puede significar 'de usted' o 'de él/ella'. Para claridad, usa 'dele/dela': 'o carro dele', 'a casa dela'.",
+    "pt": "Os possessivos concordam com o objeto possuído: o meu livro, a minha casa. 'seu/sua' pode significar 'de você' ou 'dele/dela'. Para clareza, usa 'dele/dela': 'o carro dele', 'a casa dela'."
+   },
+   "contrast": {
+    "es": "Español: su/sus puede ser ambiguo; portugués usa dele/dela con frecuencia.",
+    "pt": "Espanhol: su/sus pode ser ambíguo; português usa dele/dela com frequência."
+   },
+   "examples": [
+    {
+     "l1": "mi libro",
+     "l2": "o meu livro"
+    },
+    {
+     "l1": "su coche (de él)",
+     "l2": "o carro dele"
+    },
+    {
+     "l1": "su casa (de ella)",
+     "l2": "a casa dela"
+    }
+   ],
+   "pitfall": {
+    "wrong": "o seu carro (sin contexto)",
+    "correct": "o carro dele",
+    "why": {
+     "es": "Si necesitas decir claramente 'de él', usa 'dele'.",
+     "pt": "Se precisas de dizer claramente 'dele', usa 'dele'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'su libro (de ella)'",
+     "pt": "Traduz: 'su libro (de ella)'"
+    },
+    "solution": "o livro dela",
+    "accepted": []
+   },
+   "tags": [
+    "possessives",
+    "dele_dela",
+    "clarity"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_adj_001",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 10,
+   "title": {
+    "es": "Adjetivos: concordancia y posición",
+    "pt": "Adjetivos: concordância e posição"
+   },
+   "summary": {
+    "es": "Concuerdan en género y número; normalmente van después del sustantivo.",
+    "pt": "Concordam em género e número; normalmente vão depois do substantivo."
+   },
+   "explanation": {
+    "es": "Los adjetivos concuerdan: 'um livro interessante', 'uma casa branca', 'uns sapatos confortáveis'. En portugués, la posición más neutral es después del sustantivo. Algunos adjetivos tienen forma masculina/femenina: alto/alta, português/portuguesa.",
+    "pt": "Os adjetivos concordam: 'um livro interessante', 'uma casa branca', 'uns sapatos confortáveis'. Em português, a posição mais neutral é depois do substantivo. Alguns adjetivos têm forma masculina/feminina: alto/alta, português/portuguesa."
+   },
+   "contrast": {
+    "es": "Español y portugués concuerdan, pero el portugués prefiere más claramente el adjetivo detrás del nombre en frases neutrales.",
+    "pt": "Espanhol e português concordam, mas o português prefere mais claramente o adjetivo depois do nome em frases neutras."
+   },
+   "examples": [
+    {
+     "l1": "un libro interesante",
+     "l2": "um livro interessante"
+    },
+    {
+     "l1": "una casa blanca",
+     "l2": "uma casa branca"
+    },
+    {
+     "l1": "unos zapatos cómodos",
+     "l2": "uns sapatos confortáveis"
+    }
+   ],
+   "pitfall": {
+    "wrong": "um interessante livro",
+    "correct": "um livro interessante",
+    "why": {
+     "es": "En frases A1, coloca normalmente el adjetivo después del sustantivo.",
+     "pt": "Em frases A1, coloca normalmente o adjetivo depois do substantivo."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'una casa blanca'",
+     "pt": "Traduz: 'una casa blanca'"
+    },
+    "solution": "uma casa branca",
+    "accepted": []
+   },
+   "tags": [
+    "adjectives",
+    "agreement",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_adj_002",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 20,
+   "title": {
+    "es": "Comparativo: mais ... do que",
+    "pt": "Comparativo: mais ... do que"
+   },
+   "summary": {
+    "es": "más grande que = maior do que; más caro que = mais caro do que.",
+    "pt": "más grande que = maior do que; mais caro que = mais caro do que."
+   },
+   "explanation": {
+    "es": "El comparativo regular es 'mais + adjetivo + do que': 'mais caro do que'. Para tamaño/edad, 'grande' y 'velho' tienen formas: maior, mais velho. Superlativo: 'o mais + adjetivo': 'o mais alto'.",
+    "pt": "O comparativo regular é 'mais + adjetivo + do que': 'mais caro do que'. Para tamanho/idade, 'grande' e 'velho' têm formas: maior, mais velho. Superlativo: 'o mais + adjetivo': 'o mais alto'."
+   },
+   "contrast": {
+    "es": "Español: más ... que. Portugués: mais ... do que.",
+    "pt": "Espanhol: más ... que. Português: mais ... do que."
+   },
+   "examples": [
+    {
+     "l1": "Lisboa es más grande que Madrid.",
+     "l2": "Lisboa é maior do que Madrid.",
+     "hint": {
+      "es": "grande -> maior",
+      "pt": "grande -> maior"
+     }
+    },
+    {
+     "l1": "Este libro es más caro que aquel.",
+     "l2": "Este livro é mais caro do que aquele."
+    },
+    {
+     "l1": "Ella es la más alta.",
+     "l2": "Ela é a mais alta."
+    }
+   ],
+   "pitfall": {
+    "wrong": "mais grande",
+    "correct": "maior",
+    "why": {
+     "es": "El comparativo de 'grande' es 'maior', no 'mais grande'.",
+     "pt": "O comparativo de 'grande' é 'maior', não 'mais grande'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Él es mayor que yo.'",
+     "pt": "Traduz: 'Él es mayor que yo.'"
+    },
+    "solution": "Ele é mais velho do que eu.",
+    "accepted": [
+     "Ele é mais velho que eu."
+    ]
+   },
+   "tags": [
+    "comparatives",
+    "superlatives",
+    "do_que"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_adj_003",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 30,
+   "title": {
+    "es": "Diminutivo: -inho/-zinho frente a -ito/-ita",
+    "pt": "Diminutivo: -inho/-zinho face a -ito/-ita"
+   },
+   "summary": {
+    "es": "cafecito = cafezinho; poquito = pouquinho.",
+    "pt": "cafecito = cafezinho; poquito = pouquinho."
+   },
+   "explanation": {
+    "es": "El español usa diminutivos con -ito/-ita. El portugués usa -inho/-inha y, muy frecuentemente, -zinho/-zinha: 'cafezinho', 'casinha', 'pouquinho'. Sirven para cercanía o pequeñas cantidades.",
+    "pt": "O espanhol usa diminutivos com -ito/-ita. O português usa -inho/-inha e, muito frequentemente, -zinho/-zinha: 'cafezinho', 'casinha', 'pouquinho'. Servem para proximidade ou pequenas quantidades."
+   },
+   "contrast": {
+    "es": "Español: -ito/-ita. Portugués: -inho/-inha/-zinho/-zinha.",
+    "pt": "Espanhol: -ito/-ita. Português: -inho/-inha/-zinho/-zinha."
+   },
+   "examples": [
+    {
+     "l1": "un cafecito",
+     "l2": "um cafezinho"
+    },
+    {
+     "l1": "una casita",
+     "l2": "uma casinha"
+    },
+    {
+     "l1": "un poquito",
+     "l2": "um pouquinho"
+    }
+   ],
+   "pitfall": {
+    "wrong": "cafesito",
+    "correct": "cafezinho",
+    "why": {
+     "es": "El diminutivo portugués no usa -ito.",
+     "pt": "O diminutivo português não usa -ito."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'un poquito'",
+     "pt": "Traduz: 'un poquito'"
+    },
+    "solution": "um pouquinho",
+    "accepted": []
+   },
+   "tags": [
+    "diminutives",
+    "morphology",
+    "everyday_language"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_prp_001",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 10,
+   "title": {
+    "es": "Preposiciones y contracciones de tiempo",
+    "pt": "Preposições e contrações de tempo"
+   },
+   "summary": {
+    "es": "a las ocho = às oito; en verano = no verão.",
+    "pt": "a las ocho = às oito; en verano = no verão."
+   },
+   "explanation": {
+    "es": "Para horas, usa 'às': 'às oito' (a + as). Para meses/estaciones/años, usa 'em' contraído: 'em maio', 'no verão' (em + o), 'em 2026'. Para días, en Portugal puede decirse 'à segunda-feira' para hábito o 'na segunda-feira' para un día concreto.",
+    "pt": "Para horas, usa 'às': 'às oito' (a + as). Para meses/estações/anos, usa 'em' contraído: 'em maio', 'no verão' (em + o), 'em 2026'. Para dias, em Portugal pode dizer-se 'à segunda-feira' para hábito ou 'na segunda-feira' para um dia concreto."
+   },
+   "contrast": {
+    "es": "Español: a las, en. Portugués: às, em + artículo.",
+    "pt": "Espanhol: a las, en. Português: às, em + artigo."
+   },
+   "examples": [
+    {
+     "l1": "a las ocho",
+     "l2": "às oito"
+    },
+    {
+     "l1": "en verano",
+     "l2": "no verão"
+    },
+    {
+     "l1": "el lunes",
+     "l2": "na segunda-feira",
+     "hint": {
+      "es": "día concreto",
+      "pt": "dia concreto"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "a as oito",
+    "correct": "às oito",
+    "why": {
+     "es": "a + as se contrae como 'às'.",
+     "pt": "a + as contrai-se como 'às'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'a las tres'",
+     "pt": "Traduz: 'a las tres'"
+    },
+    "solution": "às três",
+    "accepted": []
+   },
+   "tags": [
+    "prepositions",
+    "time",
+    "contractions"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_prp_002",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 20,
+   "title": {
+    "es": "Dirección y objeto directo de persona",
+    "pt": "Direção e objeto direto de pessoa"
+   },
+   "summary": {
+    "es": "Voy a Lisboa = vou a Lisboa; veo a María = vejo a Maria (artículo).",
+    "pt": "Voy a Lisboa = vou a Lisboa; vejo a Maria = vejo a Maria (artigo)."
+   },
+   "explanation": {
+    "es": "Para destinos se usa 'a' o 'para': 'Vou a Lisboa.', 'Vou para casa.' En portugués, el objeto directo de persona no necesita la preposición personal española. En 'Vejo a Maria.', 'a' es el artículo femenino, no una preposición personal.",
+    "pt": "Para destinos usa-se 'a' ou 'para': 'Vou a Lisboa.', 'Vou para casa.' Em português, o objeto direto de pessoa não precisa da preposição pessoal espanhola. Em 'Vejo a Maria.', 'a' é o artigo feminino, não uma preposição pessoal."
+   },
+   "contrast": {
+    "es": "Español: veo a María (a personal). Portugués: vejo a Maria (artículo) o vejo Maria.",
+    "pt": "Espanhol: veo a María (a pessoal). Português: vejo a Maria (artigo) ou vejo Maria."
+   },
+   "examples": [
+    {
+     "l1": "Veo a María.",
+     "l2": "Vejo a Maria.",
+     "hint": {
+      "es": "artículo, no preposición personal",
+      "pt": "artigo, não preposição pessoal"
+     }
+    },
+    {
+     "l1": "Voy a Lisboa.",
+     "l2": "Vou a Lisboa."
+    },
+    {
+     "l1": "Salgo para casa.",
+     "l2": "Saio para casa."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Vejo à Maria.",
+    "correct": "Vejo a Maria.",
+    "why": {
+     "es": "Aquí 'a' es artículo femenino, no contracción de preposición más artículo.",
+     "pt": "Aqui 'a' é artigo feminino, não contração de preposição mais artigo."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Veo a Juan.'",
+     "pt": "Traduz: 'Veo a Juan.'"
+    },
+    "solution": "Vejo o João.",
+    "accepted": [
+     "Vejo João."
+    ]
+   },
+   "tags": [
+    "prepositions",
+    "direction",
+    "personal_a"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_con_001",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 10,
+   "title": {
+    "es": "Conjunciones básicas: e, mas, porque/porquê",
+    "pt": "Conjunções básicas: e, mas, porque/porquê"
+   },
+   "summary": {
+    "es": "y = e; pero = mas; por qué = porquê.",
+    "pt": "y = e; pero = mas; por qué = porquê."
+   },
+   "explanation": {
+    "es": "Las conjunciones básicas cambian de forma: 'y' -> 'e', 'pero' -> 'mas', 'porque' (causa) y 'porquê' (pregunta aislada). No uses 'y' en portugués.",
+    "pt": "As conjunções básicas mudam de forma: 'y' -> 'e', 'pero' -> 'mas', 'porque' (causa) e 'porquê' (pergunta isolada). Não uses 'y' em português."
+   },
+   "contrast": {
+    "es": "Español: y, pero, por qué. Portugués: e, mas, porquê.",
+    "pt": "Espanhol: y, pero, por qué. Português: e, mas, porquê."
+   },
+   "examples": [
+    {
+     "l1": "pan y vino",
+     "l2": "pão e vinho"
+    },
+    {
+     "l1": "Estoy cansado, pero feliz.",
+     "l2": "Estou cansado, mas feliz."
+    },
+    {
+     "l1": "¿Por qué?",
+     "l2": "Porquê?"
+    }
+   ],
+   "pitfall": {
+    "wrong": "pão y vinho",
+    "correct": "pão e vinho",
+    "why": {
+     "es": "La conjunción copulativa portuguesa es 'e'.",
+     "pt": "A conjunção copulativa portuguesa é 'e'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'té y café'",
+     "pt": "Traduz: 'té y café'"
+    },
+    "solution": "chá e café",
+    "accepted": []
+   },
+   "tags": [
+    "conjunctions",
+    "e",
+    "mas"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_con_002",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 20,
+   "title": {
+    "es": "ou: 'o' disyuntivo",
+    "pt": "ou: 'o' disjuntivo"
+   },
+   "summary": {
+    "es": "o = ou: 'chá ou café'.",
+    "pt": "o = ou: 'chá ou café'."
+   },
+   "explanation": {
+    "es": "La disyunción española 'o' es 'ou' en portugués: 'um ou dois', 'chá ou café'. No cambia a 'i' delante de palabras con i, como puede pasar en español.",
+    "pt": "A disjunção espanhola 'o' é 'ou' em português: 'um ou dois', 'chá ou café'. Não muda para 'i' antes de palavras com i, como pode acontecer em espanhol."
+   },
+   "contrast": {
+    "es": "Español: o. Portugués: ou.",
+    "pt": "Espanhol: o. Português: ou."
+   },
+   "examples": [
+    {
+     "l1": "¿Quieres té o café?",
+     "l2": "Queres chá ou café?"
+    },
+    {
+     "l1": "uno o dos",
+     "l2": "um ou dois"
+    },
+    {
+     "l1": "sí o no",
+     "l2": "sim ou não"
+    }
+   ],
+   "pitfall": {
+    "wrong": "chá o café",
+    "correct": "chá ou café",
+    "why": {
+     "es": "La conjunción disyuntiva es 'ou'.",
+     "pt": "A conjunção disjuntiva é 'ou'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'sí o no'",
+     "pt": "Traduz: 'sí o no'"
+    },
+    "solution": "sim ou não",
+    "accepted": []
+   },
+   "tags": [
+    "conjunctions",
+    "ou",
+    "disjunction"
+   ]
+  }
+ ]
+}

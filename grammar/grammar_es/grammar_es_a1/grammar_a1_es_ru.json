@@ -1,0 +1,1809 @@
+{
+ "schema_version": "2.0.0",
+ "content_version": "0.1.0",
+ "generated": "2026-12-19",
+ "framework": "CEFR",
+ "direction": {
+  "l1": "es",
+  "l2": "ru"
+ },
+ "ui_languages": [
+  "es"
+ ],
+ "l1_variant": "es-ES",
+ "l2_variant": "ru-RU",
+ "content_status": "draft",
+ "review": {
+  "status": "draft",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "sources": [
+   "CEFR A1 descriptors",
+   "ТРКИ-Элементарный уровень (A1)"
+  ]
+ },
+ "field_docs": {
+  "id": "stabil, eindeutig, nie wiederverwenden. Empfehlung: L2-Präfix, z. B. gr_a1_ru_syn_001",
+  "level": "CEFR-Stufe, z. B. A1",
+  "category": "ID einer Kategorie aus categories",
+  "order": "Sortierung innerhalb der Kategorie, in 10er-Schritten",
+  "title": "UI-Titel, keyed by ui_languages",
+  "summary": "Ein Satz für die Listenansicht, keyed by ui_languages",
+  "explanation": "Ausführliche Erklärung, keyed by ui_languages",
+  "contrast": "Kernunterschied L1 - L2, keyed by ui_languages",
+  "examples": "Liste aus {l1, l2, hint?}; hint keyed by ui_languages",
+  "pitfall": "{wrong, correct, why}; wrong/correct in L2, why keyed by ui_languages",
+  "quick_check": "{task (ui_languages), solution (L2), accepted (L2, optional)}",
+  "prerequisites": "optional, IDs von Blöcken, die vorher gelesen sein sollten",
+  "exam_focus": "optional, Prüfungshinweis, keyed by ui_languages",
+  "tags": "freie Schlagworte für Filter/Suche"
+ },
+ "levels": [
+  "A1"
+ ],
+ "levels_info": [
+  {
+   "level": "A1",
+   "title": {
+    "es": "Primeros pasos",
+    "ru": "Первые шаги"
+   },
+   "can_do": {
+    "es": "Formar y comprender oraciones sencillas sobre uno mismo y la vida cotidiana.",
+    "ru": "Составлять и понимать простые предложения о себе и повседневной жизни."
+   },
+   "exams": [
+    "ТРКИ-Элементарный уровень (A1)",
+    "Telc Russian A1"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": "sentence_structure",
+   "order": 1,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Estructura de la oración",
+    "ru": "Структура предложения"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "conjunctions",
+   "order": 2,
+   "scope": "shared",
+   "parent": "sentence_structure",
+   "title": {
+    "es": "Conjunciones",
+    "ru": "Союзы"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "verbs_tenses",
+   "order": 3,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Verbos y tiempos",
+    "ru": "Глаголы и времена"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "be_and_have",
+   "order": 4,
+   "scope": "shared",
+   "parent": "verbs_tenses",
+   "title": {
+    "es": "Ser/Estar y Tener",
+    "ru": "Быть и иметь"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "modal_verbs",
+   "order": 5,
+   "scope": "shared",
+   "parent": "verbs_tenses",
+   "title": {
+    "es": "Verbos modales y de necesidad",
+    "ru": "Модальные слова"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "questions_negation",
+   "order": 6,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Preguntas y negación",
+    "ru": "Вопросы и отрицание"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "nouns_articles",
+   "order": 7,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Sustantivos y artículos",
+    "ru": "Существительные и артикли"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "cases",
+   "order": 8,
+   "scope": "ru",
+   "parent": null,
+   "title": {
+    "es": "Los casos rusos",
+    "ru": "Падежи"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "determiners_quantifiers",
+   "order": 9,
+   "scope": "shared",
+   "parent": "nouns_articles",
+   "title": {
+    "es": "Determinantes y cuantificadores",
+    "ru": "Определители и квантификаторы"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "pronouns",
+   "order": 10,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Pronombres",
+    "ru": "Местоимения"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "adjectives_adverbs",
+   "order": 11,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Adjetivos y adverbios",
+    "ru": "Прилагательные и наречия"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "prepositions",
+   "order": 12,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Preposiciones",
+    "ru": "Предлоги"
+   },
+   "levels": [
+    "A1"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "gr_a1_ru_syn_001",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 10,
+   "title": {
+    "es": "Orden de las palabras: SVO y flexibilidad",
+    "ru": "Порядок слов: SVO и гибкость"
+   },
+   "summary": {
+    "es": "El español es SVO, pero el ruso usa el orden para el énfasis gracias a los casos.",
+    "ru": "В русском языке порядок слов свободный благодаря падежам, он служит для выделения смысла."
+   },
+   "explanation": {
+    "es": "En español, el orden básico es Sujeto - Verbo - Objeto (SVO). Cambiar el orden puede cambiar el significado. En ruso, los casos indican la función de cada palabra, por lo que el orden SVO es neutro, pero puedes mover el sujeto o el objeto para dar énfasis. 'Я читаю книгу' (Leo el libro) es neutro. 'Книгу я читаю' pone el énfasis en el libro.",
+    "ru": "В испанском базовый порядок - SVO. В русском языке падежи показывают функцию каждого слова, поэтому порядок SVO нейтрален, но вы можете перемещать слова для акцента. 'Я читаю книгу' нейтрально. 'Книгу я читаю' делает акцент на книге."
+   },
+   "contrast": {
+    "es": "Español: El orden de las palabras es bastante fijo. Ruso: Las terminaciones muestran quién hace qué; el orden cambia el énfasis.",
+    "ru": "Испанский: Порядок слов фиксирован. Русский: Окончания показывают, кто что делает; порядок меняет акцент."
+   },
+   "examples": [
+    {
+     "l1": "Yo leo un libro.",
+     "l2": "Я читаю книгу.",
+     "hint": {
+      "es": "Orden neutro SVO",
+      "ru": "Нейтральный порядок SVO"
+     }
+    },
+    {
+     "l1": "El libro lo leo yo.",
+     "l2": "Книгу читаю я.",
+     "hint": {
+      "es": "Énfasis en el objeto",
+      "ru": "Акцент на объект"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Книга я читаю.",
+    "correct": "Книгу я читаю.",
+    "why": {
+     "es": "El objeto directo requiere el caso acusativo (Книгу), no nominativo (Книга).",
+     "ru": "Прямое дополнение требует винительного падежа (Книгу), а не именительного (Книга)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Yo escribo una carta.'",
+     "ru": "Переведите: 'Yo escribo una carta.'"
+    },
+    "solution": "Я пишу письмо.",
+    "accepted": []
+   },
+   "tags": [
+    "word_order",
+    "svo",
+    "emphasis"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_syn_002",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 20,
+   "title": {
+    "es": "El verbo 'ser/estar' se omite en presente",
+    "ru": "Глагол-связка опускается в настоящем"
+   },
+   "summary": {
+    "es": "En ruso, en el presente, simplemente se elimina el verbo 'ser/estar'.",
+    "ru": "В настоящем времени русский не использует глагол-связку."
+   },
+   "explanation": {
+    "es": "En español dices 'Yo soy estudiante' o 'Ella está en casa'. El verbo es obligatorio. En presente, el ruso no usa el verbo 'ser/estar' (быть). Simplemente juntas el sujeto y la descripción o lugar: 'Я студент', 'Она дома'.",
+    "ru": "В испанском глагол обязателен. В настоящем времени русский не использует глагол 'быть'. Просто соедините подлежащее и описание или место: 'Я студент', 'Она дома'."
+   },
+   "contrast": {
+    "es": "Español: Sujeto + Verbo + Atributo/Lugar. Ruso: Sujeto + Atributo/Lugar (sin verbo en presente).",
+    "ru": "Испанский: Подлежащее + Глагол + Атрибут. Русский: Подлежащее + Атрибут (без глагола)."
+   },
+   "examples": [
+    {
+     "l1": "Yo soy médico.",
+     "l2": "Я врач."
+    },
+    {
+     "l1": "Él está en el trabajo.",
+     "l2": "Он на работе."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Я есть врач.",
+    "correct": "Я врач.",
+    "why": {
+     "es": "Usar 'есть' en presente para profesiones suena antinatural o filosófico.",
+     "ru": "Использование 'есть' в настоящем времени для профессий звучит неестественно."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Ella es profesora.'",
+     "ru": "Переведите: 'Ella es profesora.'"
+    },
+    "solution": "Она учительница.",
+    "accepted": []
+   },
+   "tags": [
+    "copula",
+    "omission",
+    "present"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_syn_003",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 30,
+   "title": {
+    "es": "Imperativo: verbo al principio, sin sujeto",
+    "ru": "Повелительное наклонение: без подлежащего"
+   },
+   "summary": {
+    "es": "El ruso usa la forma imperativa directamente, sin pronombre.",
+    "ru": "В русском императив используется без местоимения."
+   },
+   "explanation": {
+    "es": "Para dar órdenes, el ruso usa el imperativo sin el pronombre 'tú' o 'usted'. '¡Abre la puerta!' es 'Открой дверь!'. La cortesía se añade con 'пожалуйста'.",
+    "ru": "Для приказов используется форма глагола без местоимения. 'Открой дверь!'. Вежливость добавляется словом 'пожалуйста'."
+   },
+   "contrast": {
+    "es": "Español: Abre la puerta. Ruso: Открой дверь (sin 'tú').",
+    "ru": "Испанский: Abre la puerta. Русский: Открой дверь (без 'ты')."
+   },
+   "examples": [
+    {
+     "l1": "¡Abre la puerta!",
+     "l2": "Открой дверь!"
+    },
+    {
+     "l1": "Siéntese, por favor.",
+     "l2": "Садитесь, пожалуйста."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ты открой дверь!",
+    "correct": "Открой дверь!",
+    "why": {
+     "es": "El pronombre 'tú' es redundante y suena agresivo en el imperativo.",
+     "ru": "Местоимение 'ты' избыточно и звучит грубо в повелительном наклонении."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: '¡Lee el libro!'",
+     "ru": "Переведите: '¡Lee el libro!'"
+    },
+    "solution": "Читай книгу!",
+    "accepted": []
+   },
+   "tags": [
+    "imperative",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_syn_004",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 40,
+   "title": {
+    "es": "'Hay' y 'No hay': есть und нет",
+    "ru": "Есть und нет: наличие и отсутствие"
+   },
+   "summary": {
+    "es": "Para 'hay' usas 'есть'. Para 'no hay' usas 'нет' y el sustantivo cambia al Genitivo.",
+    "ru": "Для 'hay' используется 'есть'. Для 'no hay' используется 'нет', а существительное меняется на Родительный падеж."
+   },
+   "explanation": {
+    "es": "En español dices 'Hay un parque' o 'No hay tiempo'. En ruso, 'hay' se traduce como 'есть' (aunque a menudo se omite). Pero para 'no hay', usas obligatoriamente 'нет'. La regla de oro de 'нет' es que la cosa que NO existe debe ponerse en Caso Genitivo (plural o singular). 'No hay tiempo' = 'нет времени' (время -> времени).",
+    "ru": "В испанском 'Hay un parque' или 'No hay tiempo'. В русском 'hay' - это 'есть'. Но для 'no hay' обязательно используется 'нет'. После 'нет' существительное всегда стоит в Родительном падеже. 'нет времени'."
+   },
+   "contrast": {
+    "es": "Español: 'hay' / 'no hay' + sustantivo normal. Ruso: 'есть' + Nominativo / 'нет' + Genitivo.",
+    "ru": "Испанский: 'hay' / 'no hay' + существительное. Русский: 'есть' + Им. падеж / 'нет' + Род. падеж."
+   },
+   "examples": [
+    {
+     "l1": "Hay un problema.",
+     "l2": "Есть проблема.",
+     "hint": {
+      "es": "Nominativo",
+      "ru": "Именительный падеж"
+     }
+    },
+    {
+     "l1": "No hay problema.",
+     "l2": "Нет проблемы.",
+     "hint": {
+      "es": "Genitivo",
+      "ru": "Родительный падеж"
+     }
+    },
+    {
+     "l1": "No tengo dinero.",
+     "l2": "У меня нет денег.",
+     "hint": {
+      "es": "Genitivo plural",
+      "ru": "Родительный падеж мн.ч."
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Нет время.",
+    "correct": "Нет времени.",
+    "why": {
+     "es": "'нет' siempre exige la terminación del Caso Genitivo, nunca el Nominativo.",
+     "ru": "'нет' всегда требует Родительного падежа, никогда Именительного."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'No hay leche.' (leche = молоко)",
+     "ru": "Переведите: 'No hay leche.'"
+    },
+    "solution": "Нет молока.",
+    "accepted": []
+   },
+   "tags": [
+    "existence",
+    "yest",
+    "net",
+    "genitive"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_con_001",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 10,
+   "title": {
+    "es": "y, pero, o, porque: 'y' tiene dos formas",
+    "ru": "и, а, но, потому что: два слова для 'и'"
+   },
+   "summary": {
+    "es": "El ruso tiene dos palabras para 'y': 'и' (adición) y 'а' (contraste).",
+    "ru": "В русском два слова для 'и': 'и' (соединение) и 'а' (сопоставление)."
+   },
+   "explanation": {
+    "es": "En español usas 'y' para todo. En ruso, 'и' une cosas similares. Pero si hay un contraste o comparación, usas 'а'. 'Yo trabajo, y mi hermano descansa' (contraste) es 'Я работаю, а брат отдыхает'. 'потому что' no envía el verbo al final, mantiene el orden normal.",
+    "ru": "В испанском 'y' для всего. В русском 'и' соединяет однородные члены. Если есть противопоставление, используется 'а'. 'потому что' не меняет порядок слов."
+   },
+   "contrast": {
+    "es": "Español: 'y' universal. Ruso: 'и' para suma, 'а' para contraste.",
+    "ru": "Испанский: универсальное 'y'. Русский: 'и' для сложения, 'а' для контраста."
+   },
+   "examples": [
+    {
+     "l1": "Tú y yo.",
+     "l2": "Ты и я.",
+     "hint": {
+      "es": "adición: и",
+      "ru": "соединение: и"
+     }
+    },
+    {
+     "l1": "Yo trabajo, pero mi hermano descansa.",
+     "l2": "Я работаю, а брат отдыхает.",
+     "hint": {
+      "es": "contraste: а",
+      "ru": "сопоставление: а"
+     }
+    },
+    {
+     "l1": "Estudio porque lo necesito.",
+     "l2": "Я учусь, потому что мне это нужно."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Я работаю и брат отдыхает.",
+    "correct": "Я работаю, а брат отдыхает.",
+    "why": {
+     "es": "Cuando comparas dos sujetos diferentes haciendo cosas distintas, debes usar 'а'.",
+     "ru": "При сопоставлении двух разных субъектов нужно использовать 'а'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Esto es un libro, y esto es una mesa.' (contraste)",
+     "ru": "Переведите: 'Esto es un libro, y esto es una mesa.'"
+    },
+    "solution": "Это книга, а это стол.",
+    "accepted": []
+   },
+   "tags": [
+    "conjunctions",
+    "i_vs_a",
+    "contrast"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_vrb_001",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 10,
+   "title": {
+    "es": "Solo tres tiempos y el pasado cambia por género",
+    "ru": "Только три времени, прошедшее меняется по родам"
+   },
+   "summary": {
+    "es": "El ruso tiene Pasado, Presente y Futuro. El pasado cambia según el género de quien habla.",
+    "ru": "В русском 3 времени. В прошедшем времени глагол меняется по родам."
+   },
+   "explanation": {
+    "es": "El español tiene muchos tiempos. El ruso simplifica en 3. En el pasado, el verbo no se conjuga por persona, sino por género. 'Yo trabajé' es 'Я работал' (hombre) o 'Я работала' (mujer).",
+    "ru": "В испанском много времен. В русском только три. В прошедшем времени глагол меняется по родам: 'Я работал' (мужчина) и 'Я работала' (женщина)."
+   },
+   "contrast": {
+    "es": "Español: Tiempos múltiples, conjugación por persona. Ruso: 3 tiempos, pasado por género.",
+    "ru": "Испанский: Много времен, спряжение по лицам. Русский: 3 времени, прошедшее по родам."
+   },
+   "examples": [
+    {
+     "l1": "Yo trabajé ayer. (Hombre)",
+     "l2": "Вчера я работал."
+    },
+    {
+     "l1": "Yo trabajé ayer. (Mujer)",
+     "l2": "Вчера я работала."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Я работаю ayer.",
+    "correct": "Вчера я работал / работала.",
+    "why": {
+     "es": "Para el pasado debes usar la terminación de género (-л, -ла), no el presente.",
+     "ru": "Для прошедшего времени используйте родовые окончания (-л, -ла)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce (si eres mujer): 'Yo leí un libro.' (leer = читать)",
+     "ru": "Переведите (женский род): 'Yo leí un libro.'"
+    },
+    "solution": "Я читала книгу.",
+    "accepted": []
+   },
+   "tags": [
+    "tenses",
+    "past_tense",
+    "gender"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_vrb_002",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 20,
+   "title": {
+    "es": "Conjugación: dos grupos principales",
+    "ru": "Спряжение: две основные группы"
+   },
+   "summary": {
+    "es": "Los verbos rusos pertenecen a dos conjugaciones que dictan sus vocales en presente.",
+    "ru": "Русские глаголы делятся на два спряжения, от которых зависят гласные в настоящем."
+   },
+   "explanation": {
+    "es": "La mayoría de los verbos terminan en -ать, -еть o -ить. En presente, las terminaciones dependen de la conjugación (Ej. -аю/-аешь para 1ra, -у/-ишь para 2da). El acento (stress) es crucial y a veces cambia la vocal.",
+    "ru": "Большинство глаголов оканчиваются на -ать, -еть или -ить. В настоящем времени окончания зависят от спряжения. Ударение очень важно."
+   },
+   "contrast": {
+    "es": "Español: -ar, -er, -ir. Ruso: 1ra y 2da conjugación con vocales temáticas específicas.",
+    "ru": "Испанский: -ar, -er, -ir. Русский: 1-е и 2-е спряжение."
+   },
+   "examples": [
+    {
+     "l1": "Yo hablo / Tú hablas",
+     "l2": "Я говорю / Ты говоришь",
+     "hint": {
+      "es": "2da conjugación (-ить)",
+      "ru": "2-е спряжение (-ить)"
+     }
+    },
+    {
+     "l1": "Yo leo / Tú lees",
+     "l2": "Я читаю / Ты читаешь",
+     "hint": {
+      "es": "1ra conjugación (-ать)",
+      "ru": "1-е спряжение (-ать)"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ты говорешь.",
+    "correct": "Ты говоришь.",
+    "why": {
+     "es": "Los verbos en -ить (2da conjugación) usan 'и' en la 2da y 3ra persona, no 'е'.",
+     "ru": "Глаголы на -ить (2-е спряжение) используют 'и' во 2-м и 3-м лице, а не 'е'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Conjuga 'знать' (saber/conocer) para 'tú': Ты ___",
+     "ru": "Проспрягайте 'знать' для 'ты': Ты ___"
+    },
+    "solution": "знаешь",
+    "accepted": []
+   },
+   "tags": [
+    "conjugation",
+    "present_tense",
+    "verbs"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_vrb_003",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 30,
+   "title": {
+    "es": "El Aspecto: Proceso (Imperfectivo) vs Resultado (Perfectivo)",
+    "ru": "Вид: процесс (НСВ) vs результат (СВ)"
+   },
+   "summary": {
+    "es": "Cada verbo ruso suele tener una pareja: una para el proceso y otra para el resultado.",
+    "ru": "У каждого глагола обычно есть пара: для процесса и для результата."
+   },
+   "explanation": {
+    "es": "En español dices 'leí' o 'leía'. En ruso, el aspecto es fundamental. Los verbos imperfectivos describen el proceso ('читать' - leer). Los perfectivos describen el resultado completado ('прочитать' - terminar de leer). En A1, aprende que las acciones únicas y completadas usan la forma perfectiva.",
+    "ru": "В испанском 'leí' или 'leía'. В русском важен вид. Несовершенный вид (НСВ) описывает процесс ('читать'). Совершенный вид (СВ) описывает результат ('прочитать')."
+   },
+   "contrast": {
+    "es": "Español: Tiempos verbales distinguen matices. Ruso: Parejas de verbos (Aspecto).",
+    "ru": "Испанский: Времена передают нюансы. Русский: Парные глаголы (Вид)."
+   },
+   "examples": [
+    {
+     "l1": "Yo leía un libro (proceso).",
+     "l2": "Я читал книгу."
+    },
+    {
+     "l1": "Yo leí el libro (resultado).",
+     "l2": "Я прочитал книгу."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Я читал книгу ayer y la terminé.",
+    "correct": "Я прочитал книгу ayer.",
+    "why": {
+     "es": "Si la acción se completó, debes usar el verbo perfectivo (прочитать).",
+     "ru": "Если действие завершено, используйте совершенный вид (прочитать)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Elige el verbo para 'Escribí una carta (y la terminé)': (писать / написать)",
+     "ru": "Выберите глагол для 'Escribí una carta (y la terminó)': (писать / написать)"
+    },
+    "solution": "написать",
+    "accepted": []
+   },
+   "tags": [
+    "aspect",
+    "perfective",
+    "imperfective"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_vrb_004",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 40,
+   "title": {
+    "es": "Bewegungsverben: Gehen vs. Fahren",
+    "ru": "Глаголы движения: идти vs. ехать"
+   },
+   "summary": {
+    "es": "El ruso distingue estrictamente entre moverse a pie (идти) y en vehículo (ехать).",
+    "ru": "Русский строго различает движение пешком (идти) и на транспорте (ехать)."
+   },
+   "explanation": {
+    "es": "En español usas 'ir' o 'andar' para casi todo. El ruso es muy preciso: si usas tus piernas, el verbo es 'идти' (o ir a pie). Si usas un coche, tren o bus, el verbo es 'ехать'. 'Voy al trabajo (caminando)' = 'Я иду на работу'. 'Voy al trabajo (en metro)' = 'Я еду на работу'.",
+    "ru": "В испанском 'ir' para всего. В русском точно: пешком - 'идти', на транспорте - 'ехать'. 'Я иду на работу' (пешком). 'Я еду на работу' (на метро)."
+   },
+   "contrast": {
+    "es": "Español: 'ir' general. Ruso: 'идти' (Füsse) vs 'ехать' (Ruedas).",
+    "ru": "Испанский: универсальное 'ir'. Русский: 'идти' (ноги) и 'ехать' (транспорт)."
+   },
+   "examples": [
+    {
+     "l1": "Voy al parque (caminando).",
+     "l2": "Я иду в парк."
+    },
+    {
+     "l1": "Voy a Moscú (en tren).",
+     "l2": "Я еду в Москву."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Я иду в Москву (desde España).",
+    "correct": "Я еду в Москву.",
+    "why": {
+     "es": "Para distancias largas donde necesitas vehículo, 'идти' es incorrecto.",
+     "ru": "Для дальних расстояний 'идти' неправильно, нужен транспорт ('ехать' / 'лететь')."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Voy al supermercado (en coche).'",
+     "ru": "Переведите: 'Voy al supermercado (en coche).'"
+    },
+    "solution": "Я еду в супермаркет.",
+    "accepted": []
+   },
+   "tags": [
+    "motion_verbs",
+    "idti",
+    "yekhat"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_vrb_005",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 50,
+   "title": {
+    "es": "Verbos reflexivos: la terminación -ся / -сь",
+    "ru": "Возвратные глаголы: окончание -ся / -сь"
+   },
+   "summary": {
+    "es": "Verbos como 'llamarse' o 'lavarse' añaden -ся al final de la conjugación.",
+    "ru": "Глаголы like 'llamarse' o 'lavarse' añaden -ся al final de la conjugación."
+   },
+   "explanation": {
+    "es": "En español usas 'me', 'te', 'se' antes del verbo ('Me llamo'). En ruso, el pronombre reflexivo se pega al FINAL del verbo conjugado como '-ся' (o '-сь' si el verbo termina en vocal). 'Llamarse' = 'называться'. 'Yo me llamo' = 'Я называюсь' (o mejor: 'Меня зовут'). 'Lavarse' = 'мыться'. 'Yo me lavo' = 'Я моюсь'.",
+    "ru": "В испанском 'me', 'te', 'se' перед глаголом. В русском '-ся' или '-сь' добавляется в конец глагола. 'мыться' -> 'Я моюсь'."
+   },
+   "contrast": {
+    "es": "Español: Pronombre antes (me lavo). Ruso: Sufijo al final (моюсь).",
+    "ru": "Испанский: Местоимение перед (me lavo). Русский: Суффикс в конце (моюсь)."
+   },
+   "examples": [
+    {
+     "l1": "Yo me lavo.",
+     "l2": "Я моюсь."
+    },
+    {
+     "l1": "Ella se viste.",
+     "l2": "Она одевается."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Я себя мою.",
+    "correct": "Я моюсь.",
+    "why": {
+     "es": "No uses el pronombre 'seba' como en español. Usa el sufijo verbal '-ся'.",
+     "ru": "Не используйте местоимение 'себя' как в испанском. Используйте суффикс '-ся'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Conjuga 'ducharse' (мыться/душиться) para 'tú': Ты ___",
+     "ru": "Проспрягайте 'ducharse' для 'ты': Ты ___"
+    },
+    "solution": "моешься",
+    "accepted": [
+     "душишься"
+    ]
+   },
+   "tags": [
+    "reflexive",
+    "sya",
+    "verbs"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_qst_001",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 10,
+   "title": {
+    "es": "Preguntas: Solo entonación y palabras interrogativas",
+    "ru": "Вопросы: интонация и вопросительные слова"
+   },
+   "summary": {
+    "es": "No necesitas palabras auxiliares, solo cambias la entonación.",
+    "ru": "Не нужны вспомогательные слова, только интонация."
+   },
+   "explanation": {
+    "es": "Una afirmación se convierte en pregunta subiendo la entonación. 'Ты говоришь по-русски.' -> 'Ты говоришь по-русски?'. Para W-Fragen usas palabras como Где (Dónde), Когда (Cuándo), Что (Qué).",
+    "ru": "Утверждение становится вопросом за счет повышения тона. Для специальных вопросов используются слова Где, Когда, Что."
+   },
+   "contrast": {
+    "es": "Español: Signos de interrogación. Ruso: Misma estructura, solo cambia la voz.",
+    "ru": "Испанский: Вопросительные знаки. Русский: Та же структура, меняется интонация."
+   },
+   "examples": [
+    {
+     "l1": "¿Tú entiendes?",
+     "l2": "Ты понимаешь?"
+    },
+    {
+     "l1": "¿Dónde vives?",
+     "l2": "Где ты живёшь?"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Где живёшь ты?",
+    "correct": "Где ты живёшь?",
+    "why": {
+     "es": "A diferencia del español, el ruso no suele invertir el sujeto y el verbo en las W-Fragen.",
+     "ru": "В отличие от испанского, в русском нет инверсии подлежащего и сказуемого."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: '¿Qué es esto?'",
+     "ru": "Переведите: '¿Qué es esto?'"
+    },
+    "solution": "Что это?",
+    "accepted": []
+   },
+   "tags": [
+    "questions",
+    "intonation",
+    "wh_words"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_qst_002",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 20,
+   "title": {
+    "es": "Negación: не para verbos, нет para existencia",
+    "ru": "Отрицание: не для глаголов, нет для отсутствия"
+   },
+   "summary": {
+    "es": "'не' niega la acción, 'нет' niega la presencia de algo.",
+    "ru": "'не' отрицает действие, 'нет' отрицает наличие."
+   },
+   "explanation": {
+    "es": "Para negar un verbo, pon 'не' delante: 'Я не понимаю' (No entiendo). Para decir que algo no existe o no lo tienes, usas 'нет' + Genitivo: 'У меня нет tiempo' (No tengo tiempo).",
+    "ru": "Для отрицания глагола ставьте 'не' перед ним. Для отрицания наличия используйте 'нет' + Родительный падеж."
+   },
+   "contrast": {
+    "es": "Español: 'no' para todo. Ruso: 'не' (verbos) vs 'нет' (ausencia).",
+    "ru": "Испанский: 'no' для всего. Русский: 'не' (глаголы) и 'нет' (отсутствие)."
+   },
+   "examples": [
+    {
+     "l1": "No entiendo.",
+     "l2": "Я не понимаю."
+    },
+    {
+     "l1": "No tengo dinero.",
+     "l2": "У меня нет денег."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Я нет понимаю.",
+    "correct": "Я не понимаю.",
+    "why": {
+     "es": "'нет' solo se usa para ausencia de objetos o personas, nunca para negar verbos.",
+     "ru": "'нет' используется только для отсутствия, никогда для отрицания глаголов."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Ella no trabaja.'",
+     "ru": "Переведите: 'Ella no trabaja.'"
+    },
+    "solution": "Она не работает.",
+    "accepted": []
+   },
+   "tags": [
+    "negation",
+    "ne",
+    "net"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_nou_001",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 10,
+   "title": {
+    "es": "Sin artículos en ruso",
+    "ru": "В русском нет артиклей"
+   },
+   "summary": {
+    "es": "El ruso no tiene artículos; el contexto o los casos lo dicen todo.",
+    "ru": "В русском нет артиклей, всё понятно из контекста или падежей."
+   },
+   "explanation": {
+    "es": "'Книга' puede ser 'el libro' o 'un libro'. El orden de las palabras o el contexto indica si es nuevo o conocido.",
+    "ru": "'Книга' может означать 'el libro' или 'un libro'. Контекст показывает, известно ли это."
+   },
+   "contrast": {
+    "es": "Español: Artículos obligatorios. Ruso: Cero artículos.",
+    "ru": "Испанский: Артикли обязательны. Русский: Нулевые артикли."
+   },
+   "examples": [
+    {
+     "l1": "Veo un gato. / Veo al gato.",
+     "l2": "Я вижу кота."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Я вижу один книга.",
+    "correct": "Я вижу книгу.",
+    "why": {
+     "es": "No traduzcas 'un/una' como 'один' (uno) a menos que cuentes.",
+     "ru": "Не переводите 'un/una' как 'один', если не считаете."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Tengo un coche.'",
+     "ru": "Переведите: 'Tengo un coche.'"
+    },
+    "solution": "У меня есть машина.",
+    "accepted": []
+   },
+   "tags": [
+    "articles",
+    "zero_article"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_nou_002",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 20,
+   "title": {
+    "es": "Tres géneros: Masculino, Femenino y Neutro",
+    "ru": "Три рода: мужской, женский и средний"
+   },
+   "summary": {
+    "es": "El ruso añade el neutro (-о/-е) a los géneros que ya conoces.",
+    "ru": "В русском три рода, включая средний (-о/-е)."
+   },
+   "explanation": {
+    "es": "Masculino (consonante), Femenino (-а/-я), Neutro (-о/-е). El adjetivo y el verbo en pasado deben coincidir con este género.",
+    "ru": "Мужской (согласная), Женский (-а/-я), Средний (-о/-е). Прилагательное и глагол в прошедшем времени согласуются с родом."
+   },
+   "contrast": {
+    "es": "Español: 2 géneros. Ruso: 3 géneros.",
+    "ru": "Испанский: 2 рода. Русский: 3 рода."
+   },
+   "examples": [
+    {
+     "l1": "El libro es interesante.",
+     "l2": "Книга интересная.",
+     "hint": {
+      "es": "Femenino en ruso (-а)",
+      "ru": "Женский род (-а)"
+     }
+    },
+    {
+     "l1": "La carta es larga.",
+     "l2": "Письмо длинное.",
+     "hint": {
+      "es": "Neutro en ruso (-о)",
+      "ru": "Средний род (-о)"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Письмо длинный.",
+    "correct": "Письмо длинное.",
+    "why": {
+     "es": "El adjetivo debe coincidir con el género neutro del sustantivo.",
+     "ru": "Прилагательное должно совпадать со средним родом."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'La palabra es nueva.' (palabra = слово, neutro)",
+     "ru": "Переведите: 'La palabra es nueva.'"
+    },
+    "solution": "Слово новое.",
+    "accepted": []
+   },
+   "tags": [
+    "gender",
+    "neuter",
+    "nouns"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_nou_003",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 30,
+   "title": {
+    "es": "Plurales: vocales y consonantes",
+    "ru": "Множественное число: гласные и согласные"
+   },
+   "summary": {
+    "es": "El plural se forma cambiando la vocal final o añadiendo -ы/-и.",
+    "ru": "Множественное число образуется изменением конечной гласной или добавлением -ы/-и."
+   },
+   "explanation": {
+    "es": "Sustantivos en -а/-я cambian a -ы/-и. Los masculinos añaden -ы/-и o -а/-я. Las consonantes sibilantes (ж, ш, ч, щ) exigen -и en lugar de -ы por regla ortográfica.",
+    "ru": "Существительные на -а/-я меняются на -ы/-и. Мужской род добавляет -ы/-и. После шипящих (ж, ш, ч, щ) пишется -и, а не -ы."
+   },
+   "contrast": {
+    "es": "Español: -s / -es. Ruso: Cambio de vocal final o sufijos.",
+    "ru": "Испанский: -s / -es. Русский: Изменение окончания."
+   },
+   "examples": [
+    {
+     "l1": "libro - libros",
+     "l2": "книга - книги"
+    },
+    {
+     "l1": "mesa - mesas",
+     "l2": "стол - столы"
+    }
+   ],
+   "pitfall": {
+    "wrong": "машины (coches) -> машыны",
+    "correct": "машины",
+    "why": {
+     "es": "Después de 'ш' (sibilante), la regla ortográfica exige 'и', nunca 'ы'.",
+     "ru": "После шипящих по правилу пишется 'и', а не 'ы'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Forma el plural de 'музей' (museo)",
+     "ru": "Образуйте множественное число от 'музей'"
+    },
+    "solution": "музеи",
+    "accepted": []
+   },
+   "tags": [
+    "plurals",
+    "spelling_rules"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_cas_001",
+   "level": "A1",
+   "category": "cases",
+   "order": 10,
+   "title": {
+    "es": "Introducción a los Casos: Nominativo, Acusativo, Preposicional",
+    "ru": "Введение в падежи: Именительный, Винительный, Предложный"
+   },
+   "summary": {
+    "es": "Las terminaciones de las palabras cambian según su función en la frase.",
+    "ru": "Окончания слов меняются в зависимости от их функции в предложении."
+   },
+   "explanation": {
+    "es": "El Nominativo es la forma de diccionario (Sujeto). El Acusativo marca el Objeto Directo (книга -> книгу) y la Dirección. El Preposicional marca el Lugar (в парке). En A1, domina estos tres para sobrevivir.",
+    "ru": "Именительный падеж - словарная форма (Подлежащее). Винительный - Прямое дополнение и Направление. Предложный - Место. В А1 достаточно этих трех."
+   },
+   "contrast": {
+    "es": "Español: El orden y las preposiciones marcan la función. Ruso: Las terminaciones (casos) marcan la función.",
+    "ru": "Испанский: Порядок слов и предлоги. Русский: Окончания (падежи)."
+   },
+   "examples": [
+    {
+     "l1": "El libro está aquí. (Nom)",
+     "l2": "Книга здесь."
+    },
+    {
+     "l1": "Leo el libro. (Acus)",
+     "l2": "Я читаю книгу."
+    },
+    {
+     "l1": "Estoy en el parque. (Prep)",
+     "l2": "Я в парке."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Я читаю книга.",
+    "correct": "Я читаю книгу.",
+    "why": {
+     "es": "El objeto directo femenino exige la terminación del Acusativo (-у).",
+     "ru": "Прямое дополнение женского рода требует окончания Винительного падежа (-у)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Veo la mesa.' (mesa = стол, masc inanimado)",
+     "ru": "Переведите: 'Veo la mesa.'"
+    },
+    "solution": "Я вижу стол.",
+    "accepted": []
+   },
+   "tags": [
+    "cases",
+    "accusative",
+    "prepositional"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_det_001",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 10,
+   "title": {
+    "es": "mucho / poco: много / мало",
+    "ru": "много / мало"
+   },
+   "summary": {
+    "es": "Se usan con el sustantivo en caso Genitivo plural.",
+    "ru": "Используются с существительным в Родительном падеже множественного числа."
+   },
+   "explanation": {
+    "es": "Para decir 'mucho' o 'poco', usas 'много' o 'мало'. En A1, trátalos como palabras fijas que van seguidas del sustantivo en su forma de Genitivo plural (que a menudo parece el Nominativo plural o termina en -ов/-ев).",
+    "ru": "Для 'mucho' o 'poco' используйте 'много' или 'мало'. Они требуют Родительного падежа множественного числа."
+   },
+   "contrast": {
+    "es": "Español: mucho/mucha/muchos/muchas. Ruso: много invariable + Genitivo.",
+    "ru": "Испанский: mucho/mucha... Русский: много + Родительный падеж."
+   },
+   "examples": [
+    {
+     "l1": "Tengo muchos libros.",
+     "l2": "У меня много книг."
+    },
+    {
+     "l1": "Hay poco tiempo.",
+     "l2": "Мало времени."
+    }
+   ],
+   "pitfall": {
+    "wrong": "много книги",
+    "correct": "много книг",
+    "why": {
+     "es": "'много' exige el Genitivo plural, no el Nominativo.",
+     "ru": "'много' требует Родительного падежа мн. числа."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Tengo muchos amigos.' (amigo = друг)",
+     "ru": "Переведите: 'Tengo muchos amigos.'"
+    },
+    "solution": "У меня много друзей.",
+    "accepted": []
+   },
+   "tags": [
+    "quantifiers",
+    "mnogo",
+    "genitive"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_pro_001",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 10,
+   "title": {
+    "es": "Pronombres personales: Tú y Usted",
+    "ru": "Личные местоимения: Ты и Вы"
+   },
+   "summary": {
+    "es": "El ruso distingue entre 'tú' (ты) y 'usted' (вы).",
+    "ru": "В русском есть 'ты' и вежливое 'вы'."
+   },
+   "explanation": {
+    "es": "Igual que en español. 'Вы' también es el plural 'ustedes'. Es vital usar 'вы' con desconocidos.",
+    "ru": "Как и в испанском. 'Вы' также используется для множественного числа и вежливости."
+   },
+   "contrast": {
+    "es": "Español: tú / usted. Ruso: ты / вы.",
+    "ru": "Испанский: tú / usted. Русский: ты / вы."
+   },
+   "examples": [
+    {
+     "l1": "¿Cómo te llamas?",
+     "l2": "Как тебя зовут?"
+    },
+    {
+     "l1": "¿Cómo se llama usted?",
+     "l2": "Как вас зовут?"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Как тебя зовут? (a un jefe)",
+    "correct": "Как вас зовут?",
+    "why": {
+     "es": "Usar 'ты' con desconocidos se considera una falta de respeto.",
+     "ru": "Использование 'ты' с незнакомцами считается грубостью."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce formalmente: '¿Qué quiere usted?'",
+     "ru": "Переведите вежливо: '¿Qué quiere usted?'"
+    },
+    "solution": "Что вы хотите?",
+    "accepted": []
+   },
+   "tags": [
+    "pronouns",
+    "politeness"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_pro_002",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 20,
+   "title": {
+    "es": "Posesivos: concuerdan con el objeto, no con el dueño",
+    "ru": "Притяжательные: согласуются с предметом"
+   },
+   "summary": {
+    "es": "'mi' cambia según el género del objeto poseído.",
+    "ru": "'mi' меняется в зависимости от рода предмета."
+   },
+   "explanation": {
+    "es": "En español 'mi' es igual para 'mi libro' y 'mi casa'. En ruso, el posesivo cambia: 'мой' (masc), 'моя' (fem), 'моё' (neutro). 'Mi libro' = 'моя книга' (porque книга es femenino).",
+    "ru": "В испанском 'mi' no cambia. В русском притяжательное местоимение меняет род: 'мой' (муж), 'моя' (жен), 'моё' (ср). 'Mi libro' = 'моя книга'."
+   },
+   "contrast": {
+    "es": "Español: 'mi' invariable en género. Ruso: мой/моя/моё según el objeto.",
+    "ru": "Испанский: 'mi' неизменно. Русский: мой/моя/моё по роду предмета."
+   },
+   "examples": [
+    {
+     "l1": "mi hermano / mi hermana",
+     "l2": "мой брат / моя сестра"
+    },
+    {
+     "l1": "mi coche / mi casa",
+     "l2": "моя машина / мой дом"
+    }
+   ],
+   "pitfall": {
+    "wrong": "мой книга",
+    "correct": "моя книга",
+    "why": {
+     "es": "'книга' es femenino, por lo tanto requiere 'моя'.",
+     "ru": "'книга' женского рода, поэтому требуется 'моя'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Mi ventana.' (ventana = окно, neutro)",
+     "ru": "Переведите: 'Mi ventana.'"
+    },
+    "solution": "моё окно",
+    "accepted": []
+   },
+   "tags": [
+    "possessives",
+    "agreement"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_pro_003",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 30,
+   "title": {
+    "es": "este/ese: этот / тот",
+    "ru": "этот / тот"
+   },
+   "summary": {
+    "es": "Indican cercanía o lejanía y concuerdan en género.",
+    "ru": "Указывают на близость или дальность и согласуются в роде."
+   },
+   "explanation": {
+    "es": "'этот' (este, cerca), 'тот' (ese/aquel, lejos). Cambian según el género del sustantivo: эта книга (este libro - fem), это письмо (esta carta - neutro).",
+    "ru": "'этот' (близко), 'тот' (далеко). Меняются по родам: эта книга (жен), это письмо (ср)."
+   },
+   "contrast": {
+    "es": "Español: este/esta/esto. Ruso: этот/эта/это.",
+    "ru": "Испанский: este/esta/esto. Русский: этот/эта/это."
+   },
+   "examples": [
+    {
+     "l1": "Este libro es bueno.",
+     "l2": "Эта книга хорошая."
+    },
+    {
+     "l1": "Esa casa es grande.",
+     "l2": "Тот дом большой."
+    }
+   ],
+   "pitfall": {
+    "wrong": "это книга (para 'este libro')",
+    "correct": "эта книга",
+    "why": {
+     "es": "'это' significa 'esto' o 'esto es'. Para 'este' (adjetivo) debes usar 'эта' con sustantivos femeninos.",
+     "ru": "'это' означает 'esto'. Для прилагательного 'este' с женским родом используйте 'эта'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Este coche.' (coche = машина, fem)",
+     "ru": "Переведите: 'Este coche.'"
+    },
+    "solution": "Эта машина.",
+    "accepted": []
+   },
+   "tags": [
+    "demonstratives",
+    "etot_tot"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_adj_001",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 10,
+   "title": {
+    "es": "Adjetivos: concuerdan en género y número",
+    "ru": "Прилагательные: согласование в роде и числе"
+   },
+   "summary": {
+    "es": "El adjetivo cambia su terminación para coincidir con el sustantivo.",
+    "ru": "Прилагательное меняет окончание в соответствии с существительным."
+   },
+   "explanation": {
+    "es": "Un adjetivo masculino termina en consonante o -ый/-ий. Femenino en -ая/-яя. Neutro en -ое/-ее. Plural en -ые/-ие.",
+    "ru": "Мужской род оканчивается на согласную или -ый/-ий. Женский на -ая/-яя. Средний на -ое/-ее. Множественное на -ые/-ие."
+   },
+   "contrast": {
+    "es": "Español: concordancia de género y número. Ruso: igual, pero con terminaciones específicas.",
+    "ru": "Испанский: согласование. Русский: то же, но со специфическими окончаниями."
+   },
+   "examples": [
+    {
+     "l1": "bueno / buena",
+     "l2": "хороший / хорошая"
+    },
+    {
+     "l1": "nuevo / nueva / nuevo (neutro)",
+     "l2": "новый / новая / новое"
+    }
+   ],
+   "pitfall": {
+    "wrong": "красивый дом (casa bonita - casa es femenino en ruso: дом es masc, pero casa = дача/квартира)",
+    "correct": "красивая квартира",
+    "why": {
+     "es": "Asegúrate de conocer el género ruso del sustantivo, no el español.",
+     "ru": "Учитывайте род существительного в русском, а не в испанском."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'El libro interesante.'",
+     "ru": "Переведите: 'El libro interesante.'"
+    },
+    "solution": "Интересная книга.",
+    "accepted": []
+   },
+   "tags": [
+    "adjectives",
+    "agreement"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_adj_002",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 20,
+   "title": {
+    "es": "Comparativos: más / menos",
+    "ru": "Сравнительная степень: больше / меньше"
+   },
+   "summary": {
+    "es": "Se usa 'больше' (más) o 'меньше' (menos) sin cambiar el adjetivo.",
+    "ru": "Используются 'больше' или 'меньше' без изменения прилагательного."
+   },
+   "explanation": {
+    "es": "En lugar de declinar el adjetivo, el ruso usa los adverbios 'больше' o 'меньше' delante del adjetivo en forma larga. 'Más interesante' = 'больше interesante'.",
+    "ru": "Вместо изменения окончания можно использовать 'больше' или 'меньше' перед длинным прилагательным."
+   },
+   "contrast": {
+    "es": "Español: más + adjetivo. Ruso: больше + adjetivo (analítico).",
+    "ru": "Испанский: más + adj. Русский: больше + adj."
+   },
+   "examples": [
+    {
+     "l1": "más grande",
+     "l2": "больше большой (o simplemente 'больше')"
+    },
+    {
+     "l1": "menos interesante",
+     "l2": "меньше интересный"
+    }
+   ],
+   "pitfall": {
+    "wrong": "более хороший",
+    "correct": "лучше",
+    "why": {
+     "es": "'bueno' tiene un comparativo irregular: 'лучше' (mejor).",
+     "ru": "У 'хороший' неправильная сравнительная степень: 'лучше'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Este libro es más interesante.' (usando forma sintética: интереснее)",
+     "ru": "Переведите: 'Este libro es más interesante.'"
+    },
+    "solution": "Эта книга интереснее.",
+    "accepted": [
+     "Эта книга больше интересная."
+    ]
+   },
+   "tags": [
+    "comparatives",
+    "bolshe"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_prp_001",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 10,
+   "title": {
+    "es": "Preposiciones de lugar: в y на (+ Preposicional)",
+    "ru": "Предлоги места: в и на (+ Предложный падеж)"
+   },
+   "summary": {
+    "es": "'En' se traduce como 'в' (dentro) o 'на' (sobre), y exigen el Caso Preposicional.",
+    "ru": "'En' переводится как 'в' или 'на' и требует Предложного падежа."
+   },
+   "explanation": {
+    "es": "Para decir dónde estás, usas в o на, y el sustantivo añade la terminación -е (Caso Preposicional). 'в парке' (en el parque), 'на столе' (en la mesa).",
+    "ru": "Для обозначения места используйте в или на + окончание -е (Предложный падеж). 'в парке', 'на столе'."
+   },
+   "contrast": {
+    "es": "Español: 'en' universal. Ruso: 'в' vs 'на' + terminación -е.",
+    "ru": "Испанский: 'en'. Русский: 'в' или 'на' + -е."
+   },
+   "examples": [
+    {
+     "l1": "Estoy en el parque.",
+     "l2": "Я в парке."
+    },
+    {
+     "l1": "El libro está en la mesa.",
+     "l2": "Книга на столе."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Я в парк.",
+    "correct": "Я в парке.",
+    "why": {
+     "es": "La preposición de lugar exige el Caso Preposicional (-е).",
+     "ru": "Предлог места требует Предложного падежа (-е)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Yo estoy en Moscú.'",
+     "ru": "Переведите: 'Yo estoy en Moscú.'"
+    },
+    "solution": "Я в Москве.",
+    "accepted": []
+   },
+   "tags": [
+    "prepositions",
+    "prepositional_case",
+    "location"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_prp_002",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 20,
+   "title": {
+    "es": "Dirección: a / hacia (+ Acusativo)",
+    "ru": "Направление: в / на (+ Винительный падеж)"
+   },
+   "summary": {
+    "es": "Las mismas preposiciones 'в' и 'на', pero el sustantivo cambia al Caso Acusativo.",
+    "ru": "Те же предлоги 'в' и 'на', но существительное в Винительном падеже."
+   },
+   "explanation": {
+    "es": "Si vas HACIA un lugar, usas в o на, pero el sustantivo va en Acusativo. 'Voy al parque' = 'Я иду в парк' (inanimado masc = igual). 'Voy a la escuela' = 'Я иду в школу' (-а cambia a -у).",
+    "ru": "Если вы идете КУДА-ТО, используйте в или на + Винительный падеж. 'Я иду в парк'. 'Я иду в школу' (-а -> -у)."
+   },
+   "contrast": {
+    "es": "Español: 'a' + lugar. Ruso: в/на + Acusativo.",
+    "ru": "Испанский: 'a' + место. Русский: в/на + Винительный."
+   },
+   "examples": [
+    {
+     "l1": "Voy al parque.",
+     "l2": "Я иду в парк."
+    },
+    {
+     "l1": "Voy a la escuela.",
+     "l2": "Я иду в школу."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Я иду в школе.",
+    "correct": "Я иду в школу.",
+    "why": {
+     "es": "Dirección (¿adónde?) exige Acusativo (-у), no Preposicional (-е).",
+     "ru": "Направление (Куда?) требует Винительного падежа (-у), а не Предложного (-е)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Voy a Moscú.'",
+     "ru": "Переведите: 'Voy a Moscú.'"
+    },
+    "solution": "Я еду в Москву.",
+    "accepted": []
+   },
+   "tags": [
+    "prepositions",
+    "accusative",
+    "direction"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_prp_003",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 30,
+   "title": {
+    "es": "Tages- und Jahreszeiten: Instrumental ohne Präposition",
+    "ru": "Время суток и года: Творительный падеж без предлога"
+   },
+   "summary": {
+    "es": "'am Morgen' o 'im Winter' se traduce sin preposición, usando la terminación -ом / -ой.",
+    "ru": "'am Morgen' или 'im Winter' переводится без предлога, с окончанием -ом / -ой."
+   },
+   "explanation": {
+    "es": "En español dices 'por la mañana' o 'en invierno'. En ruso no usas ninguna preposición para estas expresiones de tiempo cíclico. Simplemente pones la palabra en Caso Instrumental (terminación -ом para masculinos, -ой para femeninos). 'mañana' (утро) -> 'утром' (por la mañana). 'invierno' (зима) -> 'зимой' (en invierno).",
+    "ru": "В испанском 'por la mañana' или 'en invierno'. В русском для циклического времени предлог не нужен. Используйте Творительный падеж (-ом / -ой). 'утро' -> 'утром'. 'зима' -> 'зимой'."
+   },
+   "contrast": {
+    "es": "Español: Preposición + sustantivo. Ruso: Solo sustantivo en Instrumental.",
+    "ru": "Испанский: Предлог + сущ. Русский: Только сущ. в Творительном падеже."
+   },
+   "examples": [
+    {
+     "l1": "Yo trabajo por la mañana.",
+     "l2": "Я работаю утром."
+    },
+    {
+     "l1": "Hace frío en invierno.",
+     "l2": "Зимой холодно."
+    }
+   ],
+   "pitfall": {
+    "wrong": "в утро",
+    "correct": "утром",
+    "why": {
+     "es": "Las partes del día y estaciones no usan 'в' para el 'cuándo', usan el Instrumental.",
+     "ru": "Части суток и времена года не используют 'в' для 'cuándo', нужен Творительный падеж."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'por la tarde' (tarde = день)",
+     "ru": "Переведите: 'por la tarde'"
+    },
+    "solution": "днём",
+    "accepted": []
+   },
+   "tags": [
+    "time_expressions",
+    "instrumental",
+    "seasons"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_bhv_001",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 10,
+   "title": {
+    "es": "Tener: 'У меня есть...'",
+    "ru": "Иметь: 'У меня есть...'"
+   },
+   "summary": {
+    "es": "Para decir 'tengo', el ruso usa 'En mí hay...'.",
+    "ru": "Чтобы сказать 'tengo', русские используют 'У меня есть'."
+   },
+   "explanation": {
+    "es": "'У + [persona en Genitivo] + есть + [objeto en Nominativo]'. 'У меня есть машина'.",
+    "ru": "'У + [лицо в Род. падеже] + есть + [предмет в Им. падеже]'. 'У меня есть машина'."
+   },
+   "contrast": {
+    "es": "Español: Sujeto + tener. Ruso: У + poseedor + есть.",
+    "ru": "Испанский: Подлежащее + tener. Русский: У + владелец + есть."
+   },
+   "examples": [
+    {
+     "l1": "Tengo un hermano.",
+     "l2": "У меня есть брат."
+    },
+    {
+     "l1": "¿Tienes tiempo?",
+     "l2": "У тебя есть время?"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Я имею машину.",
+    "correct": "У меня есть машина.",
+    "why": {
+     "es": "'Иметь' es demasiado formal. En la vida diaria se usa 'У меня есть'.",
+     "ru": "'Иметь' слишком официально. В быту используется 'У меня есть'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Ella tiene un gato.'",
+     "ru": "Переведите: 'Ella tiene un gato.'"
+    },
+    "solution": "У неё есть кошка.",
+    "accepted": []
+   },
+   "tags": [
+    "possession",
+    "u_menya_yest"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_bhv_002",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 20,
+   "title": {
+    "es": "Estados físicos: 'Tengo frío' = 'Мне холодно'",
+    "ru": "Физические состояния: 'Мне холодно'"
+   },
+   "summary": {
+    "es": "Las sensaciones físicas usan el Dativo + Adverbio.",
+    "ru": "Физические ощущения используют Дательный падеж + Наречие."
+   },
+   "explanation": {
+    "es": "En español dices 'Tengo frío/calor/hambre'. En ruso no usas 'tener'. Usas el pronombre en Dativo (Мне, Тебе) + el adverbio neutro (холодно, жарко, грустно). 'Мне холодно' (A mí me es frío).",
+    "ru": "В испанском 'Tengo frío'. В русском не используется 'tener'. Используйте Дательный падеж (Мне, Тебе) + наречие (холодно, жарко). 'Мне холодно'."
+   },
+   "contrast": {
+    "es": "Español: tener + sustantivo. Ruso: Dativo + adverbio neutro.",
+    "ru": "Испанский: tener + сущ. Русский: Дательный + наречие."
+   },
+   "examples": [
+    {
+     "l1": "Tengo frío.",
+     "l2": "Мне холодно."
+    },
+    {
+     "l1": "Tengo calor.",
+     "l2": "Мне жарко."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Я имею frío.",
+    "correct": "Мне холодно.",
+    "why": {
+     "es": "Las sensaciones físicas son adverbios en ruso, no objetos que se poseen.",
+     "ru": "Физические ощущения в русском - это наречия, а не предметы."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Tengo hambre.' (hambre = голодно / хочется есть)",
+     "ru": "Переведите: 'Tengo hambre.'"
+    },
+    "solution": "Мне хочется есть.",
+    "accepted": [
+     "Я голоден."
+    ]
+   },
+   "tags": [
+    "states",
+    "dative",
+    "adverbs"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_bhv_003",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 30,
+   "title": {
+    "es": "'gustar': нравиться con Dativo",
+    "ru": "'gustar': нравиться с Дательным падежом"
+   },
+   "summary": {
+    "es": "Igual que en español, la cosa gusta a la persona (Dativo).",
+    "ru": "Как и в испанском, вещь нравится человеку (Дательный падеж)."
+   },
+   "explanation": {
+    "es": "¡Buenas noticias! El verbo 'нравиться' funciona casi igual que 'gustar'. La persona que siente el gusto va en Dativo (Мне, Тебе, Ему), y la cosa que gusta es el Sujeto (Nominativo) y concuerda con el verbo. 'Me gusta el libro' = 'Мне (Dat) нравится (3sg) книга (Nom)'. 'Me gustan los libros' = 'Мне нравятся (3pl) libros'.",
+    "ru": "Отличные новости! 'нравиться' работает как 'gustar'. Человек в Дательном падеже (Мне), а вещь - Подлежащее. 'Мне нравится книга'. 'Мне нравятся книги'."
+   },
+   "contrast": {
+    "es": "Español: Me gusta el libro. Ruso: Мне нравится книга (estructura idéntica).",
+    "ru": "Испанский: Me gusta el libro. Русский: Мне нравится книга (одинаковая структура)."
+   },
+   "examples": [
+    {
+     "l1": "Me gusta Moscú.",
+     "l2": "Мне нравится Москва."
+    },
+    {
+     "l1": "Me gustan las películas.",
+     "l2": "Мне нравятся фильмы."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Я нравлю книгу.",
+    "correct": "Мне нравится книга.",
+    "why": {
+     "es": "Si usas 'Я' como sujeto, significa 'Yo gusto al libro' (el libro me ama a mí).",
+     "ru": "Если 'Я' подлежащее, это значит 'Yo le gusto al libro' (меня любят)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Me gusta la música.' (música = музыка)",
+     "ru": "Переведите: 'Me gusta la música.'"
+    },
+    "solution": "Мне нравится музыка.",
+    "accepted": []
+   },
+   "tags": [
+    "nrvitsya",
+    "gustar",
+    "dative"
+   ]
+  },
+  {
+   "id": "gr_a1_ru_mdl_001",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 10,
+   "title": {
+    "es": "Necesidad y permiso: надо y можно",
+    "ru": "Необходимость и разрешение: надо и можно"
+   },
+   "summary": {
+    "es": "'Hay que' es 'надо', 'se puede' es 'можно'. Exigen Dativo.",
+    "ru": "'Hay que' - это 'надо', 'se puede' - 'можно'. Требуют Дательного падежа."
+   },
+   "explanation": {
+    "es": "En lugar de verbos modales complejos, el ruso usa palabras de estado. 'Мне надо trabajar' (Me es necesario trabajar = Tengo que trabajar). '¿Можно?' (¿Se puede? / ¿Me das permiso?).",
+    "ru": "Вместо модальных глаголов русские используют слова состояния. 'Мне надо trabajar'. '¿Можно?'."
+   },
+   "contrast": {
+    "es": "Español: tener que / poder. Ruso: надо / можно + Dativo + Infinitivo.",
+    "ru": "Испанский: tener que / poder. Русский: надо / можно + Дат + Инфинитив."
+   },
+   "examples": [
+    {
+     "l1": "Tengo que trabajar.",
+     "l2": "Мне надо работать."
+    },
+    {
+     "l1": "¿Se puede entrar?",
+     "l2": "Можно войти?"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Я надо trabajar.",
+    "correct": "Мне надо trabajar.",
+    "why": {
+     "es": "'надо' exige que la persona que tiene la necesidad esté en Dativo (Мне, Тебе).",
+     "ru": "'надо' требует Дательного падежа для лица (Мне, Тебе)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Tengo que dormir.' (dormir = спать)",
+     "ru": "Переведите: 'Tengo que dormir.'"
+    },
+    "solution": "Мне надо спать.",
+    "accepted": []
+   },
+   "tags": [
+    "modals",
+    "nado",
+    "mozhno",
+    "dative"
+   ]
+  }
+ ]
+}

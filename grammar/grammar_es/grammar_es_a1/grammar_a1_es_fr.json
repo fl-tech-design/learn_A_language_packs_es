@@ -1,0 +1,2141 @@
+{
+ "schema_version": "2.0.0",
+ "content_version": "0.1.0",
+ "generated": "2026-12-19",
+ "framework": "CEFR",
+ "direction": {
+  "l1": "es",
+  "l2": "fr"
+ },
+ "ui_languages": [
+  "es"
+ ],
+ "l1_variant": "es-ES",
+ "l2_variant": "fr-FR",
+ "content_status": "draft",
+ "review": {
+  "status": "draft",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "sources": [
+   "CEFR A1 descriptors",
+   "DELF A1",
+   "TCF",
+   "TEF"
+  ]
+ },
+ "field_docs": {
+  "id": "stable, unique, never reuse",
+  "level": "CEFR level, e.g. A1",
+  "category": "ID of a category from categories",
+  "order": "sorting within the category, in steps of 10",
+  "title": "UI title, keyed by ui_languages",
+  "summary": "one sentence for list view, keyed by ui_languages",
+  "explanation": "detailed explanation, keyed by ui_languages",
+  "contrast": "core L1-L2 difference, keyed by ui_languages",
+  "examples": "list of {l1, l2, hint?}; hint keyed by ui_languages",
+  "pitfall": "{wrong, correct, why}; wrong/correct in L2, why keyed by ui_languages",
+  "quick_check": "{task (ui_languages), solution (L2), accepted (L2, optional)}",
+  "prerequisites": "optional, IDs of blocks that should be read first",
+  "exam_focus": "optional, exam note, keyed by ui_languages",
+  "tags": "free tags for filtering/search"
+ },
+ "levels": [
+  "A1"
+ ],
+ "levels_info": [
+  {
+   "level": "A1",
+   "title": {
+    "es": "Primeros pasos",
+    "fr": "Premiers pas"
+   },
+   "can_do": {
+    "es": "Formar y comprender frases sencillas sobre uno mismo y la vida cotidiana.",
+    "fr": "Comprendre et construire des phrases simples sur soi et la vie quotidienne."
+   },
+   "exams": [
+    "DELF A1",
+    "TCF",
+    "TEF"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": "sentence_structure",
+   "order": 1,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Estructura de la oración y orden de las palabras",
+    "fr": "Structure de la phrase et ordre des mots"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "verbs_tenses",
+   "order": 2,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Verbos y tiempos",
+    "fr": "Verbes et temps"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "be_and_have",
+   "order": 3,
+   "scope": "fr",
+   "parent": "verbs_tenses",
+   "title": {
+    "es": "être y avoir",
+    "fr": "être et avoir"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "modal_verbs",
+   "order": 4,
+   "scope": "fr",
+   "parent": "verbs_tenses",
+   "title": {
+    "es": "Verbos modales",
+    "fr": "Verbes modaux"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "questions_negation",
+   "order": 5,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Preguntas y negación",
+    "fr": "Questions et négation"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "nouns_articles",
+   "order": 6,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Nombres y artículos",
+    "fr": "Noms et articles"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "determiners_quantifiers",
+   "order": 7,
+   "scope": "shared",
+   "parent": "nouns_articles",
+   "title": {
+    "es": "Determinantes y cuantificadores",
+    "fr": "Déterminants et quantificateurs"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "pronouns",
+   "order": 8,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Pronombres",
+    "fr": "Pronoms"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "adjectives_adverbs",
+   "order": 9,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Adjetivos, adverbios y comparación",
+    "fr": "Adjectifs, adverbes et comparaison"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "prepositions",
+   "order": 10,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Preposiciones",
+    "fr": "Prépositions"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "conjunctions",
+   "order": 11,
+   "scope": "shared",
+   "parent": "sentence_structure",
+   "title": {
+    "es": "Conjunciones",
+    "fr": "Conjonctions"
+   },
+   "levels": [
+    "A1"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "gr_a1_fr_syn_001",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 10,
+   "title": {
+    "es": "Orden básico y pronombre sujeto obligatorio",
+    "fr": "Ordre de base et pronom sujet obligatoire"
+   },
+   "summary": {
+    "es": "El francés exige casi siempre un sujeto explícito; el español puede omitirlo.",
+    "fr": "Le français exige presque toujours un sujet explicite ; l'espagnol peut l'omettre."
+   },
+   "explanation": {
+    "es": "En español, el sujeto puede omitirse porque la terminación verbal da mucha información: 'Hablo francés'. En francés, el pronombre sujeto es obligatorio: 'Je parle français'. El orden básico del enunciado afirmativo es sujeto + verbo + objeto. Si se añade una expresión de tiempo al principio, el sujeto sigue delante del verbo: 'Demain, je travaille'.",
+    "fr": "En espagnol, le sujet peut être omis parce que la terminaison du verbe donne beaucoup d'informations : 'Hablo francés'. En français, le pronom sujet est obligatoire : 'Je parle français'. L'ordre de base de la phrase affirmative est sujet + verbe + objet. Si on ajoute une expression de temps au début, le sujet reste devant le verbe : 'Demain, je travaille'."
+   },
+   "contrast": {
+    "es": "Español: sujeto flexible o implícito. Francés: pronombre sujeto obligatorio y orden sujeto-verbo-objeto.",
+    "fr": "Espagnol : sujet flexible ou implicite. Français : pronom sujet obligatoire et ordre sujet-verbe-objet."
+   },
+   "examples": [
+    {
+     "l1": "Hablo francés.",
+     "l2": "Je parle français.",
+     "hint": {
+      "es": "sujeto obligatorio",
+      "fr": "sujet obligatoire"
+     }
+    },
+    {
+     "l1": "Mañana trabajo.",
+     "l2": "Demain, je travaille.",
+     "hint": {
+      "es": "el sujeto no desaparece",
+      "fr": "le sujet ne disparaît pas"
+     }
+    },
+    {
+     "l1": "No vivimos aquí.",
+     "l2": "Nous n'habitons pas ici.",
+     "hint": {
+      "es": "sujeto 'nous'",
+      "fr": "sujet 'nous'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Parle français.",
+    "correct": "Je parle français.",
+    "why": {
+     "es": "El francés no permite omitir el sujeto como el español en una frase declarativa.",
+     "fr": "Le français ne permet pas d'omettre le sujet comme l'espagnol dans une phrase déclarative."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Hablamos francés.'",
+     "fr": "Traduis : 'Hablamos francés.'"
+    },
+    "solution": "Nous parlons français.",
+    "accepted": [
+     "Nous parlons le français."
+    ]
+   },
+   "tags": [
+    "word_order",
+    "subject_pronouns",
+    "svo"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_syn_002",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 20,
+   "title": {
+    "es": "il y a: existencia",
+    "fr": "il y a : l'existence"
+   },
+   "summary": {
+    "es": "Para 'hay' se usa 'il y a', nunca 'il a'.",
+    "fr": "Pour 'hay', on utilise 'il y a', jamais 'il a'."
+   },
+   "explanation": {
+    "es": "El español usa una sola forma, 'hay', para singular y plural. El francés usa 'il y a' para todo: 'Il y a un parc', 'Il y a deux parcs'. En preguntas A1 se usa sobre todo 'Est-ce qu'il y a... ?'. En negativa: 'Il n'y a pas de...'.",
+    "fr": "L'espagnol utilise une seule forme, 'hay', pour le singulier et le pluriel. Le français utilise 'il y a' pour tout : 'Il y a un parc', 'Il y a deux parcs'. Dans les questions A1, on utilise surtout 'Est-ce qu'il y a... ?'. À la forme négative : 'Il n'y a pas de...'."
+   },
+   "contrast": {
+    "es": "Español: 'hay' para singular y plural. Francés: 'il y a' para todo.",
+    "fr": "Espagnol : 'hay' pour singulier et pluriel. Français : 'il y a' pour tout."
+   },
+   "examples": [
+    {
+     "l1": "Hay un parque.",
+     "l2": "Il y a un parc.",
+     "hint": {
+      "es": "singular",
+      "fr": "singulier"
+     }
+    },
+    {
+     "l1": "¿Hay una farmacia aquí?",
+     "l2": "Est-ce qu'il y a une pharmacie ici ?",
+     "hint": {
+      "es": "pregunta con est-ce que",
+      "fr": "question avec est-ce que"
+     }
+    },
+    {
+     "l1": "No hay problemas.",
+     "l2": "Il n'y a pas de problèmes.",
+     "hint": {
+      "es": "negación",
+      "fr": "négation"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Il a un parc.",
+    "correct": "Il y a un parc.",
+    "why": {
+     "es": "No hay que confundir 'hay' con 'il a' (él tiene). Para existencia se usa 'il y a'.",
+     "fr": "Il ne faut pas confondre 'hay' avec 'il a' (il possède). Pour l'existence, on utilise 'il y a'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: '¿Hay un supermercado?'",
+     "fr": "Traduis : '¿Hay un supermercado?'"
+    },
+    "solution": "Est-ce qu'il y a un supermarché ?",
+    "accepted": [
+     "Y a-t-il un supermarché ?"
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_fr_syn_001"
+   ],
+   "tags": [
+    "il_y_a",
+    "existence",
+    "questions"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_syn_003",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 30,
+   "title": {
+    "es": "Imperativo: verbo sin sujeto",
+    "fr": "Impératif : verbe sans sujet"
+   },
+   "summary": {
+    "es": "El imperativo francés no lleva pronombre sujeto y tiene formas especiales.",
+    "fr": "L'impératif français ne prend pas de pronom sujet et a des formes spéciales."
+   },
+   "explanation": {
+    "es": "Para órdenes y consejos, el francés usa el imperativo sin pronombre sujeto: 'Parle !', 'Mangeons !', 'Parlez !'. Con los verbos en -er, la forma de 'tu' pierde la -s: 'Parle !', no 'Parles !'. En negativo, se añade 'ne...pas': 'Ne parle pas !'.",
+    "fr": "Pour les ordres et conseils, le français utilise l'impératif sans pronom sujet : 'Parle !', 'Mangeons !', 'Parlez !'. Avec les verbes en -er, la forme 'tu' perd le -s : 'Parle !', et non 'Parles !'. À la forme négative, on ajoute 'ne...pas' : 'Ne parle pas !'."
+   },
+   "contrast": {
+    "es": "Español: imperativo con sujeto omitido y partículas. Francés: imperativo sin sujeto y formas propias.",
+    "fr": "Espagnol : impératif avec sujet omis et particules. Français : impératif sans sujet et formes propres."
+   },
+   "examples": [
+    {
+     "l1": "¡Habla más despacio!",
+     "l2": "Parle plus lentement !",
+     "hint": {
+      "es": "forma de tu",
+      "fr": "forme tu"
+     }
+    },
+    {
+     "l1": "¡Comamos!",
+     "l2": "Mangeons !",
+     "hint": {
+      "es": "forma de nous",
+      "fr": "forme nous"
+     }
+    },
+    {
+     "l1": "¡No abras la ventana!",
+     "l2": "N'ouvre pas la fenêtre !",
+     "hint": {
+      "es": "negación",
+      "fr": "négation"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Parles !",
+    "correct": "Parle !",
+    "why": {
+     "es": "En imperativo de 'tu', los verbos en -er no llevan -s.",
+     "fr": "À l'impératif 'tu', les verbes en -er ne prennent pas de -s."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: '¡Escucha!'",
+     "fr": "Traduis : '¡Escucha!'"
+    },
+    "solution": "Écoute !",
+    "accepted": [
+     "Écoute"
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_fr_syn_001"
+   ],
+   "tags": [
+    "imperative",
+    "verb_forms",
+    "politeness"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_con_001",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 10,
+   "title": {
+    "es": "y, o, pero: coordinadores básicos",
+    "fr": "et, ou, mais : coordonnants de base"
+   },
+   "summary": {
+    "es": "Las conjunciones básicas no cambian el orden, pero hay que usar 'et', 'ou', 'mais'.",
+    "fr": "Les conjonctions de base ne changent pas l'ordre, mais il faut utiliser 'et', 'ou', 'mais'."
+   },
+   "explanation": {
+    "es": "Las conjunciones más frecuentes son 'et' (y), 'ou' (o) y 'mais' (pero). Unen palabras u oraciones y mantienen el orden normal. En español, 'y' puede cambiar a 'e' y 'o' a 'u'; en francés, 'et' y 'ou' no cambian.",
+    "fr": "Les conjonctions les plus fréquentes sont 'et' (y), 'ou' (o) et 'mais' (pero). Elles relient des mots ou des phrases et gardent l'ordre normal. En espagnol, 'y' peut devenir 'e' et 'o' devenir 'u' ; en français, 'et' et 'ou' ne changent pas."
+   },
+   "contrast": {
+    "es": "Español: y/e, o/u, pero. Francés: et, ou, mais, sin variantes.",
+    "fr": "Espagnol : y/e, o/u, pero. Français : et, ou, mais, sans variantes."
+   },
+   "examples": [
+    {
+     "l1": "Quiero té y café.",
+     "l2": "Je veux du thé et du café."
+    },
+    {
+     "l1": "¿Prefieres té o café?",
+     "l2": "Tu préfères le thé ou le café ?"
+    },
+    {
+     "l1": "Estoy cansado, pero feliz.",
+     "l2": "Je suis fatigué, mais heureux.",
+     "hint": {
+      "es": "pero = mais",
+      "fr": "pero = mais"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je suis fatigué pero heureux.",
+    "correct": "Je suis fatigué, mais heureux.",
+    "why": {
+     "es": "'pero' es español; en francés se dice 'mais'.",
+     "fr": "'pero' est espagnol ; en français, on dit 'mais'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Hablo francés y español.'",
+     "fr": "Traduis : 'Hablo francés y español.'"
+    },
+    "solution": "Je parle français et espagnol.",
+    "accepted": [
+     "Je parle le français et l'espagnol."
+    ]
+   },
+   "tags": [
+    "conjunctions",
+    "et",
+    "mais"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_con_002",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 20,
+   "title": {
+    "es": "porque, cuando, si: subordinadas básicas",
+    "fr": "parce que, quand, si : subordonnées de base"
+   },
+   "summary": {
+    "es": "Después de 'parce que', 'quand' y 'si', la frase francesa mantiene sujeto + verbo.",
+    "fr": "Après 'parce que', 'quand' et 'si', la phrase française garde sujet + verbe."
+   },
+   "explanation": {
+    "es": "Para explicar causas, momentos o condiciones, se usan 'parce que', 'quand' y 'si'. La subordinada francesa tiene sujeto explícito y orden normal: 'parce que j'aime voyager'. El español puede omitir el sujeto, pero el francés no.",
+    "fr": "Pour expliquer des causes, des moments ou des conditions, on utilise 'parce que', 'quand' et 'si'. La subordonnée française a un sujet explicite et un ordre normal : 'parce que j'aime voyager'. L'espagnol peut omettre le sujet, mais pas le français."
+   },
+   "contrast": {
+    "es": "Español: puede omitir sujeto en subordinadas. Francés: sujeto obligatorio.",
+    "fr": "Espagnol : sujet parfois omis dans les subordonnées. Français : sujet obligatoire."
+   },
+   "examples": [
+    {
+     "l1": "Aprendo francés porque me gusta viajar.",
+     "l2": "J'apprends le français parce que j'aime voyager.",
+     "hint": {
+      "es": "porque = parce que",
+      "fr": "porque = parce que"
+     }
+    },
+    {
+     "l1": "Cuando llego a casa, descanso.",
+     "l2": "Quand j'arrive à la maison, je me repose."
+    },
+    {
+     "l1": "Si llueve, me quedo en casa.",
+     "l2": "S'il pleut, je reste à la maison.",
+     "hint": {
+      "es": "si + condición",
+      "fr": "si + condition"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "J'apprends le français parce que aime voyager.",
+    "correct": "J'apprends le français parce que j'aime voyager.",
+    "why": {
+     "es": "Después de 'parce que' hace falta el sujeto 'je'.",
+     "fr": "Après 'parce que', il faut le sujet 'je'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Me quedo porque estoy cansado.'",
+     "fr": "Traduis : 'Me quedo porque estoy cansado.'"
+    },
+    "solution": "Je reste parce que je suis fatigué.",
+    "accepted": [
+     "Je reste parce que je suis fatiguée."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_fr_con_001"
+   ],
+   "tags": [
+    "conjunctions",
+    "parce_que",
+    "si"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_vrb_001",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 10,
+   "title": {
+    "es": "Presente: conjugación básica",
+    "fr": "Présent : conjugaison de base"
+   },
+   "summary": {
+    "es": "El francés tiene un solo presente, como el español, pero exige pronombre sujeto.",
+    "fr": "Le français a un seul présent, comme l'espagnol, mais exige un pronom sujet."
+   },
+   "explanation": {
+    "es": "Para hablar de hábitos, hechos y situaciones actuales, se usa el presente. Los verbos en -er son los más regulares: 'parler' -> 'je parle', 'tu parles', 'il parle', 'nous parlons', 'vous parlez', 'ils parlent'. Muchas terminaciones no se pronuncian, por eso es importante aprender la forma escrita y la forma oral.",
+    "fr": "Pour parler d'habitudes, de faits et de situations actuelles, on utilise le présent. Les verbes en -er sont les plus réguliers : 'parler' -> 'je parle', 'tu parles', 'il parle', 'nous parlons', 'vous parlez', 'ils parlent'. Beaucoup de terminaisons ne se prononcent pas, il est donc important d'apprendre la forme écrite et la forme orale."
+   },
+   "contrast": {
+    "es": "Español: presente con sujeto opcional. Francés: presente con pronombre sujeto obligatorio.",
+    "fr": "Espagnol : présent avec sujet facultatif. Français : présent avec pronom sujet obligatoire."
+   },
+   "examples": [
+    {
+     "l1": "Trabajo en una oficina.",
+     "l2": "Je travaille dans un bureau."
+    },
+    {
+     "l1": "Comemos a las dos.",
+     "l2": "Nous mangeons à deux heures."
+    },
+    {
+     "l1": "Ella vive en París.",
+     "l2": "Elle habite à Paris.",
+     "hint": {
+      "es": "sujeto 'elle'",
+      "fr": "sujet 'elle'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je travailler à Paris.",
+    "correct": "Je travaille à Paris.",
+    "why": {
+     "es": "Después del pronombre sujeto hay que conjugar el verbo, no dejarlo en infinitivo.",
+     "fr": "Après le pronom sujet, il faut conjuguer le verbe, pas le laisser à l'infinitif."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Completa: 'Elle ___ (chanter) bien.'",
+     "fr": "Complète : 'Elle ___ (chanter) bien.'"
+    },
+    "solution": "chante",
+    "accepted": []
+   },
+   "exam_focus": {
+    "es": "La conjugación del presente es básica en DELF A1.",
+    "fr": "La conjugaison du présent est fondamentale au DELF A1."
+   },
+   "tags": [
+    "present",
+    "conjugation",
+    "er_verbs"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_vrb_002",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 20,
+   "title": {
+    "es": "Passé composé: pasado con avoir",
+    "fr": "Passé composé : passé avec avoir"
+   },
+   "summary": {
+    "es": "Muchos pasados A1 se forman con 'avoir' + participio pasado.",
+    "fr": "Beaucoup de passés A1 se forment avec 'avoir' + participe passé."
+   },
+   "explanation": {
+    "es": "El francés A1 usa mucho el passé composé para acciones terminadas. Se forma con el presente de 'avoir' y el participio pasado: 'j'ai parlé', 'nous avons mangé', 'elle a fini'. El participio de los verbos en -er acaba en -é, en -ir en -i y en -re en -u. En negativa, 'ne...pas' rodea al auxiliar.",
+    "fr": "Le français A1 utilise beaucoup le passé composé pour des actions terminées. Il se forme avec le présent de 'avoir' et le participe passé : 'j'ai parlé', 'nous avons mangé', 'elle a fini'. Le participe des verbes en -er finit en -é, en -ir en -i et en -re en -u. À la forme négative, 'ne...pas' entoure l'auxiliaire."
+   },
+   "contrast": {
+    "es": "Español: pretérito perfecto/indefinido con 'haber' o forma simple. Francés: passé composé casi siempre con 'avoir'.",
+    "fr": "Espagnol : passé composé/indefinido avec 'haber' ou forme simple. Français : passé composé presque toujours avec 'avoir'."
+   },
+   "examples": [
+    {
+     "l1": "He hablado con María.",
+     "l2": "J'ai parlé avec Marie."
+    },
+    {
+     "l1": "Hemos comido una ensalada.",
+     "l2": "Nous avons mangé une salade."
+    },
+    {
+     "l1": "No he visto la película.",
+     "l2": "Je n'ai pas vu le film.",
+     "hint": {
+      "es": "negación rodea avoir",
+      "fr": "la négation entoure avoir"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je suis mangé une salade.",
+    "correct": "J'ai mangé une salade.",
+    "why": {
+     "es": "La mayoría de los verbos usan 'avoir' en passé composé, no 'être'.",
+     "fr": "La plupart des verbes utilisent 'avoir' au passé composé, pas 'être'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'He comprado un libro.'",
+     "fr": "Traduis : 'He comprado un libro.'"
+    },
+    "solution": "J'ai acheté un livre.",
+    "accepted": [
+     "J'ai acheté un livre."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_fr_vrb_001",
+    "gr_a1_fr_bhv_002"
+   ],
+   "tags": [
+    "passe_compose",
+    "past",
+    "avoir"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_vrb_003",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 30,
+   "title": {
+    "es": "Futur proche: ir + infinitivo",
+    "fr": "Futur proche : aller + infinitif"
+   },
+   "summary": {
+    "es": "Para planes próximos se usa 'aller' + infinitivo, como 'ir a' en español.",
+    "fr": "Pour des projets proches, on utilise 'aller' + infinitif, comme 'ir a' en espagnol."
+   },
+   "explanation": {
+    "es": "El futuro próximo se forma con el verbo 'aller' en presente y un infinitivo: 'Je vais manger'. Es muy útil en A1 porque evita el futuro simple. No se añade preposición entre 'aller' y el infinitivo.",
+    "fr": "Le futur proche se forme avec le verbe 'aller' au présent et un infinitif : 'Je vais manger'. Il est très utile en A1 parce qu'il évite le futur simple. On n'ajoute pas de préposition entre 'aller' et l'infinitif."
+   },
+   "contrast": {
+    "es": "Español: ir a + infinitivo. Francés: aller + infinitivo sin preposición.",
+    "fr": "Espagnol : ir a + infinitif. Français : aller + infinitif sans préposition."
+   },
+   "examples": [
+    {
+     "l1": "Voy a comer.",
+     "l2": "Je vais manger."
+    },
+    {
+     "l1": "Vamos a viajar a Francia.",
+     "l2": "Nous allons voyager en France."
+    },
+    {
+     "l1": "Ella va a estudiar.",
+     "l2": "Elle va étudier."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je vais à manger.",
+    "correct": "Je vais manger.",
+    "why": {
+     "es": "En futuro próximo no se usa preposición antes del infinitivo.",
+     "fr": "Au futur proche, on n'utilise pas de préposition avant l'infinitif."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Voy a trabajar mañana.'",
+     "fr": "Traduis : 'Voy a trabajar mañana.'"
+    },
+    "solution": "Je vais travailler demain.",
+    "accepted": [
+     "Je vais travailler demain."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_fr_vrb_001"
+   ],
+   "tags": [
+    "futur_proche",
+    "future",
+    "aller"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_vrb_004",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 40,
+   "title": {
+    "es": "Passé composé con être: verbos de movimiento",
+    "fr": "Passé composé avec être : verbes de mouvement"
+   },
+   "summary": {
+    "es": "Verbos como 'aller', 'venir' y 'arriver' usan 'être' en pasado.",
+    "fr": "Des verbes comme 'aller', 'venir' et 'arriver' utilisent 'être' au passé."
+   },
+   "explanation": {
+    "es": "Algunos verbos A1 de movimiento y cambio de estado forman el passé composé con 'être': 'aller', 'venir', 'arriver', 'partir', 'entrer', 'sortir', 'tomber', 'rester'. El participio pasado concuerda con el sujeto: 'Elle est arrivée'. En español, estos verbos usan 'haber' en pretérito perfecto, no 'ser'.",
+    "fr": "Certains verbes A1 de mouvement et de changement d'état forment le passé composé avec 'être' : 'aller', 'venir', 'arriver', 'partir', 'entrer', 'sortir', 'tomber', 'rester'. Le participe passé s'accorde avec le sujet : 'Elle est arrivée'. En espagnol, ces verbes utilisent 'haber' au passé composé, pas 'être'."
+   },
+   "contrast": {
+    "es": "Español: pretérito perfecto con 'haber'. Francés: certains verbos con 'être'.",
+    "fr": "Espagnol : passé avec 'haber'. Français : certains verbes avec 'être'."
+   },
+   "examples": [
+    {
+     "l1": "He ido a París.",
+     "l2": "Je suis allé à Paris."
+    },
+    {
+     "l1": "Ella llegó ayer.",
+     "l2": "Elle est arrivée hier.",
+     "hint": {
+      "es": "concordancia femenina",
+      "fr": "accord féminin"
+     }
+    },
+    {
+     "l1": "Nosotros salimos a las ocho.",
+     "l2": "Nous sommes sortis à huit heures."
+    }
+   ],
+   "pitfall": {
+    "wrong": "J'ai allé à Paris.",
+    "correct": "Je suis allé à Paris.",
+    "why": {
+     "es": "'Aller' usa 'être' en passé composé.",
+     "fr": "'Aller' utilise 'être' au passé composé."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'He llegado.'",
+     "fr": "Traduis : 'He llegado.'"
+    },
+    "solution": "Je suis arrivé.",
+    "accepted": [
+     "Je suis arrivée."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_fr_vrb_002"
+   ],
+   "tags": [
+    "passe_compose",
+    "etre",
+    "movement_verbs"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_bhv_001",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 10,
+   "title": {
+    "es": "être: ser y estar en una sola forma",
+    "fr": "être : ser et estar en une seule forme"
+   },
+   "summary": {
+    "es": "El francés usa 'être' tanto para identidad como para estados y lugares.",
+    "fr": "Le français utilise 'être' pour l'identité, les états et la position."
+   },
+   "explanation": {
+    "es": "El español distingue 'ser' y 'estar'. El francés usa un solo verbo, 'être': 'Je suis professeur' (soy profesor), 'Je suis fatigué' (estoy cansado), 'Je suis à Madrid' (estoy en Madrid). Las formas son: je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont.",
+    "fr": "L'espagnol distingue 'ser' et 'estar'. Le français utilise un seul verbe, 'être' : 'Je suis professeur' (soy profesor), 'Je suis fatigué' (estoy cansado), 'Je suis à Madrid' (estoy en Madrid). Les formes sont : je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont."
+   },
+   "contrast": {
+    "es": "Español: ser/estar. Francés: être.",
+    "fr": "Espagnol : ser/estar. Français : être."
+   },
+   "examples": [
+    {
+     "l1": "Soy profesor.",
+     "l2": "Je suis professeur."
+    },
+    {
+     "l1": "Estoy cansado.",
+     "l2": "Je suis fatigué."
+    },
+    {
+     "l1": "La casa es grande.",
+     "l2": "La maison est grande."
+    }
+   ],
+   "pitfall": {
+    "wrong": "J'ai fatigué.",
+    "correct": "Je suis fatigué.",
+    "why": {
+     "es": "Los estados físicos y emocionales usan 'être', no 'avoir'.",
+     "fr": "Les états physiques et émotionnels utilisent 'être', pas 'avoir'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Estoy contenta.'",
+     "fr": "Traduis : 'Estoy contenta.'"
+    },
+    "solution": "Je suis contente.",
+    "accepted": [
+     "Je suis content."
+    ]
+   },
+   "tags": [
+    "etre",
+    "copula",
+    "states"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_bhv_002",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 20,
+   "title": {
+    "es": "avoir: posesión, edad y sensaciones",
+    "fr": "avoir : possession, âge et sensations"
+   },
+   "summary": {
+    "es": "El francés usa 'avoir' para posesión, edad, hambre, sed y frío.",
+    "fr": "Le français utilise 'avoir' pour la possession, l'âge, la faim, la soif et le froid."
+   },
+   "explanation": {
+    "es": "El español usa 'tener' para muchas situaciones. El francés también usa 'avoir': 'J'ai une voiture', 'J'ai vingt ans', 'J'ai faim', 'J'ai soif', 'J'ai froid'. Las formas son: j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont.",
+    "fr": "L'espagnol utilise 'tener' dans beaucoup de situations. Le français utilise aussi 'avoir' : 'J'ai une voiture', 'J'ai vingt ans', 'J'ai faim', 'J'ai soif', 'J'ai froid'. Les formes sont : j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont."
+   },
+   "contrast": {
+    "es": "Español: tener para edad y sensaciones. Francés: avoir.",
+    "fr": "Espagnol : tener pour l'âge et les sensations. Français : avoir."
+   },
+   "examples": [
+    {
+     "l1": "Tengo un coche.",
+     "l2": "J'ai une voiture."
+    },
+    {
+     "l1": "Tengo veinte años.",
+     "l2": "J'ai vingt ans.",
+     "hint": {
+      "es": "edad con avoir",
+      "fr": "âge avec avoir"
+     }
+    },
+    {
+     "l1": "Tengo hambre.",
+     "l2": "J'ai faim."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je suis vingt ans.",
+    "correct": "J'ai vingt ans.",
+    "why": {
+     "es": "La edad se expresa con 'avoir', no con 'être'.",
+     "fr": "L'âge s'exprime avec 'avoir', pas avec 'être'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Tiene sed.'",
+     "fr": "Traduis : 'Tiene sed.'"
+    },
+    "solution": "Il a soif.",
+    "accepted": [
+     "Elle a soif."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_fr_bhv_001"
+   ],
+   "tags": [
+    "avoir",
+    "possession",
+    "age"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_mdl_001",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 10,
+   "title": {
+    "es": "pouvoir, vouloir, devoir + infinitivo",
+    "fr": "pouvoir, vouloir, devoir + infinitif"
+   },
+   "summary": {
+    "es": "Los modales van seguidos de infinitivo sin preposición.",
+    "fr": "Les modaux sont suivis de l'infinitif sans préposition."
+   },
+   "explanation": {
+    "es": "Los verbos modales básicos son 'pouvoir' (poder), 'vouloir' (querer) y 'devoir' (deber). Se conjugan y van seguidos directamente de un infinitivo: 'Je peux parler', 'Je veux manger', 'Tu dois étudier'. No se usa preposición entre el modal y el infinitivo.",
+    "fr": "Les verbes modaux de base sont 'pouvoir' (poder), 'vouloir' (querer) et 'devoir' (deber). Ils se conjuguent et sont suivis directement d'un infinitif : 'Je peux parler', 'Je veux manger', 'Tu dois étudier'. On n'utilise pas de préposition entre le modal et l'infinitif."
+   },
+   "contrast": {
+    "es": "Español: poder/querer/deber + infinitivo. Francés: pouvoir/vouloir/devoir + infinitivo.",
+    "fr": "Espagnol : poder/querer/deber + infinitif. Français : pouvoir/vouloir/devoir + infinitif."
+   },
+   "examples": [
+    {
+     "l1": "Puedo hablar francés.",
+     "l2": "Je peux parler français."
+    },
+    {
+     "l1": "Quiero comer.",
+     "l2": "Je veux manger."
+    },
+    {
+     "l1": "Debes estudiar.",
+     "l2": "Tu dois étudier."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je peux à parler français.",
+    "correct": "Je peux parler français.",
+    "why": {
+     "es": "Después de 'pouvoir', 'vouloir' y 'devoir' no se usa preposición.",
+     "fr": "Après 'pouvoir', 'vouloir' et 'devoir', on n'utilise pas de préposition."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Podemos viajar.'",
+     "fr": "Traduis : 'Podemos viajar.'"
+    },
+    "solution": "Nous pouvons voyager.",
+    "accepted": [
+     "Nous pouvons voyager."
+    ]
+   },
+   "tags": [
+    "modal_verbs",
+    "pouvoir",
+    "devoir"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_mdl_002",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 20,
+   "title": {
+    "es": "il faut y avoir besoin de",
+    "fr": "il faut et avoir besoin de"
+   },
+   "summary": {
+    "es": "'Il faut' expresa necesidad general; 'avoir besoin de' expresa necesidad personal.",
+    "fr": "'Il faut' exprime une nécessité générale ; 'avoir besoin de' exprime une nécessité personnelle."
+   },
+   "explanation": {
+    "es": "Para decir que algo es necesario, el francés usa 'il faut' + infinitivo o nombre: 'Il faut travailler', 'Il faut un stylo'. Para necesidades personales se usa 'avoir besoin de': 'J'ai besoin d'eau'. En español equivale a 'hay que', 'hace falta' y 'necesitar'.",
+    "fr": "Pour dire que quelque chose est nécessaire, le français utilise 'il faut' + infinitif ou nom : 'Il faut travailler', 'Il faut un stylo'. Pour des besoins personnels, on utilise 'avoir besoin de' : 'J'ai besoin d'eau'. En espagnol, cela correspond à 'hay que', 'hace falta' et 'necesitar'."
+   },
+   "contrast": {
+    "es": "Español: hay que / necesitar. Francés: il faut / avoir besoin de.",
+    "fr": "Espagnol : hay que / necesitar. Français : il faut / avoir besoin de."
+   },
+   "examples": [
+    {
+     "l1": "Hay que trabajar.",
+     "l2": "Il faut travailler."
+    },
+    {
+     "l1": "Necesito un bolígrafo.",
+     "l2": "J'ai besoin d'un stylo."
+    },
+    {
+     "l1": "Necesitamos tiempo.",
+     "l2": "Nous avons besoin de temps."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Il faut à travailler.",
+    "correct": "Il faut travailler.",
+    "why": {
+     "es": "'Il faut' va seguido directamente del infinitivo.",
+     "fr": "'Il faut' est suivi directement de l'infinitif."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Necesito agua.'",
+     "fr": "Traduis : 'Necesito agua.'"
+    },
+    "solution": "J'ai besoin d'eau.",
+    "accepted": [
+     "J'ai besoin d'eau."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_fr_mdl_001"
+   ],
+   "tags": [
+    "necessity",
+    "il_faut",
+    "avoir_besoin"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_qst_001",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 10,
+   "title": {
+    "es": "Sí/no: est-ce que y entonación",
+    "fr": "Questions oui/non : est-ce que et intonation"
+   },
+   "summary": {
+    "es": "Puedes preguntar con entonación o con 'est-ce que'.",
+    "fr": "On peut interroger par intonation ou avec 'est-ce que'."
+   },
+   "explanation": {
+    "es": "En A1, la forma más segura para preguntas de sí/no es 'est-ce que' + sujeto + verbo: 'Est-ce que tu parles français ?'. También se puede usar la entonación: 'Tu parles français ?'. La inversión es más formal: 'Parles-tu français ?'.",
+    "fr": "En A1, la forme la plus sûre pour les questions oui/non est 'est-ce que' + sujet + verbe : 'Est-ce que tu parles français ?'. On peut aussi utiliser l'intonation : 'Tu parles français ?'. L'inversion est plus formelle : 'Parles-tu français ?'."
+   },
+   "contrast": {
+    "es": "Español: entonación o signos. Francés: est-ce que, entonación o inversión.",
+    "fr": "Espagnol : intonation ou signes. Français : est-ce que, intonation ou inversion."
+   },
+   "examples": [
+    {
+     "l1": "¿Hablas francés?",
+     "l2": "Est-ce que tu parles français ?"
+    },
+    {
+     "l1": "¿Vive ella en París?",
+     "l2": "Est-ce qu'elle habite à Paris ?"
+    },
+    {
+     "l1": "¿Estás listo?",
+     "l2": "Est-ce que tu es prêt ?"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Est-ce que tu parle français ?",
+    "correct": "Est-ce que tu parles français ?",
+    "why": {
+     "es": "Con 'tu', el verbo en -er lleva -s en presente.",
+     "fr": "Avec 'tu', le verbe en -er prend un -s au présent."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: '¿Trabajas aquí?'",
+     "fr": "Traduis : '¿Trabajas aquí?'"
+    },
+    "solution": "Est-ce que tu travailles ici ?",
+    "accepted": [
+     "Tu travailles ici ?",
+     "Travailles-tu ici ?"
+    ]
+   },
+   "tags": [
+    "questions",
+    "est_ce_que",
+    "yes_no"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_qst_002",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 20,
+   "title": {
+    "es": "Preguntas con palabra interrogativa",
+    "fr": "Questions avec mot interrogatif"
+   },
+   "summary": {
+    "es": "Palabra interrogativa + 'est-ce que' o inversión.",
+    "fr": "Mot interrogatif + 'est-ce que' ou inversion."
+   },
+   "explanation": {
+    "es": "Las palabras interrogativas básicas son 'qui', 'que', 'où', 'quand', 'pourquoi', 'comment', 'combien'. En A1 se usa mucho 'palabra interrogativa + est-ce que + sujeto + verbo': 'Où est-ce que tu habites ?'. También se puede usar la inversión: 'Où habites-tu ?'.",
+    "fr": "Les mots interrogatifs de base sont 'qui', 'que', 'où', 'quand', 'pourquoi', 'comment', 'combien'. En A1, on utilise beaucoup 'mot interrogatif + est-ce que + sujet + verbe' : 'Où est-ce que tu habites ?'. On peut aussi utiliser l'inversion : 'Où habites-tu ?'."
+   },
+   "contrast": {
+    "es": "Español: palabra interrogativa + verbo + sujeto. Francés: palabra + est-ce que/inversión.",
+    "fr": "Espagnol : mot interrogatif + verbe + sujet. Français : mot + est-ce que/inversion."
+   },
+   "examples": [
+    {
+     "l1": "¿Dónde vives?",
+     "l2": "Où est-ce que tu habites ?"
+    },
+    {
+     "l1": "¿Cuándo empieza el curso?",
+     "l2": "Quand est-ce que le cours commence ?"
+    },
+    {
+     "l1": "¿Por qué estudias francés?",
+     "l2": "Pourquoi est-ce que tu étudies le français ?"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Où habites ?",
+    "correct": "Où habites-tu ?",
+    "why": {
+     "es": "En la inversión, el pronombre sujeto va después del verbo con guion.",
+     "fr": "Dans l'inversion, le pronom sujet va après le verbe avec un trait d'union."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: '¿Dónde está la estación?'",
+     "fr": "Traduis : '¿Dónde está la estación?'"
+    },
+    "solution": "Où est la gare ?",
+    "accepted": [
+     "Où est la gare."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_fr_qst_001"
+   ],
+   "tags": [
+    "wh_questions",
+    "questions",
+    "est_ce_que"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_qst_003",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 30,
+   "title": {
+    "es": "Negación: ne...pas",
+    "fr": "Négation : ne...pas"
+   },
+   "summary": {
+    "es": "La negación francesa rodea el verbo conjugado.",
+    "fr": "La négation française entoure le verbe conjugué."
+   },
+   "explanation": {
+    "es": "En español basta con 'no' antes del verbo. En francés, la negación básica usa dos partes: 'ne' antes del verbo y 'pas' después: 'Je ne parle pas'. Delante de vocal, 'ne' se convierte en 'n'': 'Je n'aime pas'. Con passé composé, 'ne...pas' rodea el auxiliar: 'Je n'ai pas vu'.",
+    "fr": "En espagnol, 'no' avant le verbe suffit. En français, la négation de base utilise deux parties : 'ne' avant le verbe et 'pas' après : 'Je ne parle pas'. Devant une voyelle, 'ne' devient 'n'' : 'Je n'aime pas'. Au passé composé, 'ne...pas' entoure l'auxiliaire : 'Je n'ai pas vu'."
+   },
+   "contrast": {
+    "es": "Español: no + verbo. Francés: ne + verbo + pas.",
+    "fr": "Espagnol : no + verbe. Français : ne + verbe + pas."
+   },
+   "examples": [
+    {
+     "l1": "No hablo francés.",
+     "l2": "Je ne parle pas français."
+    },
+    {
+     "l1": "No tengo coche.",
+     "l2": "Je n'ai pas de voiture.",
+     "hint": {
+      "es": "negación con avoir",
+      "fr": "négation avec avoir"
+     }
+    },
+    {
+     "l1": "Ella no está aquí.",
+     "l2": "Elle n'est pas ici."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je ne parle français.",
+    "correct": "Je ne parle pas français.",
+    "why": {
+     "es": "La negación necesita normalmente 'pas'.",
+     "fr": "La négation a normalement besoin de 'pas'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Haz negativa: 'Il aime le café.'",
+     "fr": "Mets à la forme négative : 'Il aime le café.'"
+    },
+    "solution": "Il n'aime pas le café.",
+    "accepted": [
+     "Il n'aime pas le café."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_fr_qst_001"
+   ],
+   "tags": [
+    "negation",
+    "ne_pas",
+    "questions"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_nou_001",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 10,
+   "title": {
+    "es": "Género y artículos: le, la, un, une",
+    "fr": "Genre et articles : le, la, un, une"
+   },
+   "summary": {
+    "es": "El francés tiene género gramatical, como el español, pero los artículos cambian.",
+    "fr": "Le français a un genre grammatical, comme l'espagnol, mais les articles changent."
+   },
+   "explanation": {
+    "es": "Los nombres franceses son masculinos o femeninos. El artículo definido es 'le' para masculino, 'la' para femenino y 'l'' delante de vocal; el plural es 'les'. El indefinido es 'un', 'une' y 'des'. Hay que aprender el género con cada palabra, porque no siempre coincide con el español.",
+    "fr": "Les noms français sont masculins ou féminins. L'article défini est 'le' pour le masculin, 'la' pour le féminin et 'l'' devant une voyelle ; le pluriel est 'les'. L'article indéfini est 'un', 'une' et 'des'. Il faut apprendre le genre avec chaque mot, car il ne correspond pas toujours à l'espagnol."
+   },
+   "contrast": {
+    "es": "Español: el/la/un/una. Francés: le/la/l'/un/une/des.",
+    "fr": "Espagnol : el/la/un/una. Français : le/la/l'/un/une/des."
+   },
+   "examples": [
+    {
+     "l1": "el libro",
+     "l2": "le livre"
+    },
+    {
+     "l1": "la mesa",
+     "l2": "la table"
+    },
+    {
+     "l1": "unos amigos",
+     "l2": "des amis",
+     "hint": {
+      "es": "plural indefinido",
+      "fr": "pluriel indéfini"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "le table",
+    "correct": "la table",
+    "why": {
+     "es": "'table' es femenino en francés.",
+     "fr": "'table' est féminin en français."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Completa con un/une: '___ voiture'",
+     "fr": "Complète avec un/une : '___ voiture'"
+    },
+    "solution": "une",
+    "accepted": []
+   },
+   "tags": [
+    "articles",
+    "gender",
+    "nouns"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_nou_002",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 20,
+   "title": {
+    "es": "Plural: normalmente -s, a veces -x",
+    "fr": "Pluriel : normalement -s, parfois -x"
+   },
+   "summary": {
+    "es": "La mayoría de los plurales añaden -s; algunos añaden -x.",
+    "fr": "La plupart des pluriels ajoutent -s ; certains ajoutent -x."
+   },
+   "explanation": {
+    "es": "El plural francés suele añadir -s al singular: 'livre' -> 'livres'. Algunas palabras en -au, -eau y -eu añaden -x: 'journal' -> 'journaux', 'château' -> 'châteaux'. La -s final casi no se pronuncia. En el plural indefinido se usa 'des': 'des livres'.",
+    "fr": "Le pluriel français ajoute généralement -s au singulier : 'livre' -> 'livres'. Certains mots en -au, -eau et -eu ajoutent -x : 'journal' -> 'journaux', 'château' -> 'châteaux'. Le -s final ne se prononce presque pas. Au pluriel indéfini, on utilise 'des' : 'des livres'."
+   },
+   "contrast": {
+    "es": "Español: -s/-es. Francés: -s y algunos -x.",
+    "fr": "Espagnol : -s/-es. Français : -s et certains -x."
+   },
+   "examples": [
+    {
+     "l1": "un libro - dos libros",
+     "l2": "un livre - deux livres"
+    },
+    {
+     "l1": "una flor - dos flores",
+     "l2": "une fleur - deux fleurs"
+    },
+    {
+     "l1": "un periódico - dos periódicos",
+     "l2": "un journal - deux journaux",
+     "hint": {
+      "es": "plural en -aux",
+      "fr": "pluriel en -aux"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "deux journals",
+    "correct": "deux journaux",
+    "why": {
+     "es": "'journal' tiene plural irregular 'journaux'.",
+     "fr": "'journal' a le pluriel irrégulier 'journaux'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Forma el plural: 'un animal – deux ___'",
+     "fr": "Forme le pluriel : 'un animal – deux ___'"
+    },
+    "solution": "animaux",
+    "accepted": []
+   },
+   "tags": [
+    "plural",
+    "nouns",
+    "irregular_plurals"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_nou_003",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 30,
+   "title": {
+    "es": "Contracciones: au, aux, du, des",
+    "fr": "Contractions : au, aux, du, des"
+   },
+   "summary": {
+    "es": "'à + le' se convierte en 'au'; 'de + le' se convierte en 'du'.",
+    "fr": "'à + le' devient 'au' ; 'de + le' devient 'du'."
+   },
+   "explanation": {
+    "es": "En francés, la preposición 'à' y la preposición 'de' se contraen con los artículos definidos. 'à + le' = 'au', 'à + les' = 'aux', 'de + le' = 'du', 'de + les' = 'des'. No se dice 'à le' ni 'de le'.",
+    "fr": "En français, la préposition 'à' et la préposition 'de' se contractent avec les articles définis. 'à + le' = 'au', 'à + les' = 'aux', 'de + le' = 'du', 'de + les' = 'des'. On ne dit pas 'à le' ni 'de le'."
+   },
+   "contrast": {
+    "es": "Español: al, del. Francés: au, aux, du, des.",
+    "fr": "Espagnol : al, del. Français : au, aux, du, des."
+   },
+   "examples": [
+    {
+     "l1": "Voy al mercado.",
+     "l2": "Je vais au marché."
+    },
+    {
+     "l1": "Hablo del profesor.",
+     "l2": "Je parle du professeur."
+    },
+    {
+     "l1": "Voy a los Estados Unidos.",
+     "l2": "Je vais aux États-Unis."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je vais à le marché.",
+    "correct": "Je vais au marché.",
+    "why": {
+     "es": "'à le' se contrae siempre en 'au'.",
+     "fr": "'à le' se contracte toujours en 'au'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Vengo del cine.'",
+     "fr": "Traduis : 'Vengo del cine.'"
+    },
+    "solution": "Je viens du cinéma.",
+    "accepted": [
+     "Je viens du cinéma."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_fr_nou_001"
+   ],
+   "tags": [
+    "contractions",
+    "prepositions",
+    "articles"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_det_001",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 10,
+   "title": {
+    "es": "Cantidad: beaucoup de, peu de, un peu de",
+    "fr": "Quantité : beaucoup de, peu de, un peu de"
+   },
+   "summary": {
+    "es": "Después de expresiones de cantidad se usa 'de' o 'd'' sin artículo.",
+    "fr": "Après les expressions de quantité, on utilise 'de' ou 'd'' sans article."
+   },
+   "explanation": {
+    "es": "Para expresar cantidad, el francés usa 'beaucoup de' (mucho), 'peu de' (poco), 'un peu de' (un poco), 'trop de' (demasiado). Delante de vocal se usa 'd'': 'beaucoup d'amis'. Normalmente no se añade artículo definido después.",
+    "fr": "Pour exprimer la quantité, le français utilise 'beaucoup de' (mucho), 'peu de' (poco), 'un peu de' (un poco), 'trop de' (demasiado). Devant une voyelle, on utilise 'd'' : 'beaucoup d'amis'. Normalement, on n'ajoute pas d'article défini après."
+   },
+   "contrast": {
+    "es": "Español: mucho/poco + nombre. Francés: beaucoup/peu + de + nombre.",
+    "fr": "Espagnol : mucho/poco + nom. Français : beaucoup/peu + de + nom."
+   },
+   "examples": [
+    {
+     "l1": "Tengo mucho trabajo.",
+     "l2": "J'ai beaucoup de travail."
+    },
+    {
+     "l1": "Hay poca agua.",
+     "l2": "Il y a peu d'eau."
+    },
+    {
+     "l1": "Quiero un poco de pan.",
+     "l2": "Je veux un peu de pain."
+    }
+   ],
+   "pitfall": {
+    "wrong": "J'ai beaucoup du travail.",
+    "correct": "J'ai beaucoup de travail.",
+    "why": {
+     "es": "Después de expresiones de cantidad se usa 'de', no 'du'.",
+     "fr": "Après les expressions de quantité, on utilise 'de', pas 'du'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Tiene muchos amigos.'",
+     "fr": "Traduis : 'Tiene muchos amigos.'"
+    },
+    "solution": "Il a beaucoup d'amis.",
+    "accepted": [
+     "Elle a beaucoup d'amis."
+    ]
+   },
+   "tags": [
+    "quantifiers",
+    "beaucoup",
+    "de"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_det_002",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 20,
+   "title": {
+    "es": "Partitivo: du, de la, de l', des",
+    "fr": "Partitif : du, de la, de l', des"
+   },
+   "summary": {
+    "es": "Para cantidades no precisadas se usa el artículo partitivo.",
+    "fr": "Pour des quantités non précisées, on utilise l'article partitif."
+   },
+   "explanation": {
+    "es": "El español puede usar el nombre sin artículo: 'Como pan'. El francés necesita un artículo partitivo para cantidades no contables o no precisadas: 'du' masculino, 'de la' femenino, 'de l'' ante vocal, 'des' plural: 'Je mange du pain', 'Je bois de l'eau'. En negativa, se usa normalmente 'de': 'Je ne mange pas de pain'.",
+    "fr": "L'espagnol peut utiliser le nom sans article : 'Como pan'. Le français a besoin d'un article partitif pour des quantités non comptables ou non précisées : 'du' masculin, 'de la' féminin, 'de l'' devant une voyelle, 'des' pluriel : 'Je mange du pain', 'Je bois de l'eau'. À la forme négative, on utilise normalement 'de' : 'Je ne mange pas de pain'."
+   },
+   "contrast": {
+    "es": "Español: nombre sin artículo para cantidades indefinidas. Francés: partitivo obligatorio.",
+    "fr": "Espagnol : nom sans article pour des quantités indéfinies. Français : partitif obligatoire."
+   },
+   "examples": [
+    {
+     "l1": "Como pan.",
+     "l2": "Je mange du pain."
+    },
+    {
+     "l1": "Bebo agua.",
+     "l2": "Je bois de l'eau.",
+     "hint": {
+      "es": "de l' ante vocal",
+      "fr": "de l' devant voyelle"
+     }
+    },
+    {
+     "l1": "Quiero queso.",
+     "l2": "Je veux du fromage."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je mange pain.",
+    "correct": "Je mange du pain.",
+    "why": {
+     "es": "El francés necesita artículo partitivo para una cantidad no precisada.",
+     "fr": "Le français a besoin de l'article partitif pour une quantité non précisée."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Bebo leche.'",
+     "fr": "Traduis : 'Bebo leche.'"
+    },
+    "solution": "Je bois du lait.",
+    "accepted": [
+     "Je bois du lait."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_fr_nou_001"
+   ],
+   "tags": [
+    "partitive",
+    "articles",
+    "quantity"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_pro_001",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 10,
+   "title": {
+    "es": "Pronombres sujeto: tu y vous",
+    "fr": "Pronoms sujets : tu et vous"
+   },
+   "summary": {
+    "es": "El francés tiene 'tu' y 'vous'; no existe 'vosotros'.",
+    "fr": "Le français a 'tu' et 'vous' ; il n'existe pas de 'vosotros'."
+   },
+   "explanation": {
+    "es": "Los pronombres sujeto son: je, tu, il/elle/on, nous, vous, ils/elles. 'Tu' corresponde a 'tú'. 'Vous' corresponde a 'usted' y también a 'vosotros/ustedes' para varias personas. Para el tratamiento formal se usa 'vous'.",
+    "fr": "Les pronoms sujets sont : je, tu, il/elle/on, nous, vous, ils/elles. 'Tu' correspond à 'tú'. 'Vous' correspond à 'usted' et aussi à 'vosotros/ustedes' pour plusieurs personnes. Pour le vouvoiement, on utilise 'vous'."
+   },
+   "contrast": {
+    "es": "Español: tú, usted, vosotros/ustedes. Francés: tu, vous.",
+    "fr": "Espagnol : tú, usted, vosotros/ustedes. Français : tu, vous."
+   },
+   "examples": [
+    {
+     "l1": "Tú hablas francés.",
+     "l2": "Tu parles français."
+    },
+    {
+     "l1": "¿Cómo está usted?",
+     "l2": "Comment allez-vous ?",
+     "hint": {
+      "es": "formalidad con vous",
+      "fr": "formalité avec vous"
+     }
+    },
+    {
+     "l1": "Vosotros estáis aquí.",
+     "l2": "Vous êtes ici."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Tu êtes ici.",
+    "correct": "Vous êtes ici.",
+    "why": {
+     "es": "Con 'vous', el verbo es 'êtes', no 'es'.",
+     "fr": "Avec 'vous', le verbe est 'êtes', pas 'es'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: '¿Cómo está usted?'",
+     "fr": "Traduis : '¿Cómo está usted?'"
+    },
+    "solution": "Comment allez-vous ?",
+    "accepted": [
+     "Comment allez-vous ?"
+    ]
+   },
+   "tags": [
+    "subject_pronouns",
+    "tu_vous",
+    "politeness"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_pro_002",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 20,
+   "title": {
+    "es": "Pronombres objeto: me, te, le, la",
+    "fr": "Pronoms objets : me, te, le, la"
+   },
+   "summary": {
+    "es": "Los pronombres objeto van normalmente delante del verbo.",
+    "fr": "Les pronoms objets se placent normalement devant le verbe."
+   },
+   "explanation": {
+    "es": "Para decir 'me', 'te', 'lo', 'la', 'nos', 'os', el francés usa pronombres objeto delante del verbo conjugado: 'Je te vois', 'Elle me parle'. Delante de vocal, 'me', 'te', 'le' y 'la' se convierten en 'm'', 't'', 'l'': 'Je l'achète'. En negativo, el pronombre queda entre 'ne' y el verbo.",
+    "fr": "Pour dire 'me', 'te', 'lo', 'la', 'nos', 'os', le français utilise des pronoms objets devant le verbe conjugué : 'Je te vois', 'Elle me parle'. Devant une voyelle, 'me', 'te', 'le' et 'la' deviennent 'm'', 't'', 'l'' : 'Je l'achète'. À la forme négative, le pronom reste entre 'ne' et le verbe."
+   },
+   "contrast": {
+    "es": "Español: pronombres objeto antes del verbo conjugado o unidos al infinitivo. Francés: antes del verbo conjugado.",
+    "fr": "Espagnol : pronoms objets avant le verbe conjugué ou attachés à l'infinitif. Français : avant le verbe conjugué."
+   },
+   "examples": [
+    {
+     "l1": "Te veo.",
+     "l2": "Je te vois."
+    },
+    {
+     "l1": "Ella me habla.",
+     "l2": "Elle me parle."
+    },
+    {
+     "l1": "Lo compro.",
+     "l2": "Je l'achète.",
+     "hint": {
+      "es": "elisión delante de vocal",
+      "fr": "élision devant voyelle"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je vois te.",
+    "correct": "Je te vois.",
+    "why": {
+     "es": "El pronombre objeto va delante del verbo conjugado.",
+     "fr": "Le pronom objet se place devant le verbe conjugué."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Me escucha.'",
+     "fr": "Traduis : 'Me escucha.'"
+    },
+    "solution": "Il m'écoute.",
+    "accepted": [
+     "Elle m'écoute."
+    ]
+   },
+   "tags": [
+    "object_pronouns",
+    "pronouns",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_pro_003",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 30,
+   "title": {
+    "es": "Posesivos: mon, ma, mes",
+    "fr": "Possessifs : mon, ma, mes"
+   },
+   "summary": {
+    "es": "El posesivo concuerda con la cosa poseída, no con el poseedor.",
+    "fr": "Le possessif s'accorde avec la chose possédée, pas avec le possesseur."
+   },
+   "explanation": {
+    "es": "Los posesivos básicos para 'yo' son 'mon' (masculino singular), 'ma' (femenino singular) y 'mes' (plural): 'mon livre', 'ma maison', 'mes amis'. Para 'tú' se usa 'ton', 'ta', 'tes'; para 'él/ella', 'son', 'sa', 'ses'. Delante de un nombre femenino que empieza por vocal se usa 'mon', 'ton' o 'son': 'mon amie'.",
+    "fr": "Les possessifs de base pour 'yo' sont 'mon' (masculin singulier), 'ma' (féminin singulier) et 'mes' (pluriel) : 'mon livre', 'ma maison', 'mes amis'. Pour 'tú', on utilise 'ton', 'ta', 'tes' ; pour 'él/ella', 'son', 'sa', 'ses'. Devant un nom féminin commençant par une voyelle, on utilise 'mon', 'ton' ou 'son' : 'mon amie'."
+   },
+   "contrast": {
+    "es": "Español: mi/mis, sin género. Francés: mon/ma/mes según el nombre poseído.",
+    "fr": "Espagnol : mi/mis, sans genre. Français : mon/ma/mes selon le nom possédé."
+   },
+   "examples": [
+    {
+     "l1": "mi libro",
+     "l2": "mon livre"
+    },
+    {
+     "l1": "mi casa",
+     "l2": "ma maison"
+    },
+    {
+     "l1": "mis amigos",
+     "l2": "mes amis"
+    }
+   ],
+   "pitfall": {
+    "wrong": "ma amie",
+    "correct": "mon amie",
+    "why": {
+     "es": "Delante de nombre femenino con vocal se usa 'mon'.",
+     "fr": "Devant un nom féminin commençant par une voyelle, on utilise 'mon'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Mi hermana'",
+     "fr": "Traduis : 'Mi hermana'"
+    },
+    "solution": "Ma sœur.",
+    "accepted": [
+     "Ma sœur."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_fr_pro_001"
+   ],
+   "tags": [
+    "possessives",
+    "mon_ma_mes",
+    "agreement"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_adj_001",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 10,
+   "title": {
+    "es": "Adjetivos: concordancia y posición",
+    "fr": "Adjectifs : accord et place"
+   },
+   "summary": {
+    "es": "El adjetivo concuerda en género y número; normalmente va después del nombre.",
+    "fr": "L'adjectif s'accorde en genre et en nombre ; il se place normalement après le nom."
+   },
+   "explanation": {
+    "es": "El adjetivo francés suele ir después del nombre: 'une maison blanche'. Concuerda en género y número: 'grand', 'grande', 'grands', 'grandes'. Algunos adjetivos cortos y frecuentes van delante: 'petit', 'grand', 'bon', 'mauvais', 'jeune', 'vieux'. En español también hay concordancia, pero la posición puede variar más.",
+    "fr": "L'adjectif français se place généralement après le nom : 'une maison blanche'. Il s'accorde en genre et en nombre : 'grand', 'grande', 'grands', 'grandes'. Quelques adjectifs courts et fréquents se placent avant : 'petit', 'grand', 'bon', 'mauvais', 'jeune', 'vieux'. En espagnol aussi il y a accord, mais la position peut varier davantage."
+   },
+   "contrast": {
+    "es": "Español: adjetivo normalmente después, concordancia. Francés: adjetivo normalmente después, concordancia y algunos antes.",
+    "fr": "Espagnol : adjectif généralement après, accord. Français : adjectif généralement après, accord et certains avant."
+   },
+   "examples": [
+    {
+     "l1": "una casa blanca",
+     "l2": "une maison blanche"
+    },
+    {
+     "l1": "un coche rojo",
+     "l2": "une voiture rouge"
+    },
+    {
+     "l1": "un buen libro",
+     "l2": "un bon livre",
+     "hint": {
+      "es": "adjetivo antes del nombre",
+      "fr": "adjectif avant le nom"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "une maison blanc",
+    "correct": "une maison blanche",
+    "why": {
+     "es": "'maison' es femenino; el adjetivo debe ser 'blanche'.",
+     "fr": "'maison' est féminin ; l'adjectif doit être 'blanche'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Pon en femenino: 'un ami gentil'",
+     "fr": "Mets au féminin : 'un ami gentil'"
+    },
+    "solution": "une amie gentille",
+    "accepted": [
+     "une amie gentille."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_fr_nou_001"
+   ],
+   "tags": [
+    "adjectives",
+    "agreement",
+    "position"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_adj_002",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 20,
+   "title": {
+    "es": "Comparativo y superlativo",
+    "fr": "Comparatif et superlatif"
+   },
+   "summary": {
+    "es": "más ... que = plus ... que; el más = le plus",
+    "fr": "plus ... que = comparatif ; le plus = superlatif"
+   },
+   "explanation": {
+    "es": "Para comparar, se usa 'plus ... que' (más ... que), 'moins ... que' (menos ... que) y 'aussi ... que' (tan ... como). Para el superlativo se añade el artículo: 'le plus', 'la plus', 'les plus': 'C'est le plus grand'. El adjetivo concuerda si es necesario.",
+    "fr": "Pour comparer, on utilise 'plus ... que' (más ... que), 'moins ... que' (menos ... que) et 'aussi ... que' (tan ... como). Pour le superlatif, on ajoute l'article : 'le plus', 'la plus', 'les plus' : 'C'est le plus grand'. L'adjectif s'accorde si nécessaire."
+   },
+   "contrast": {
+    "es": "Español: más/menos ... que; el más. Francés: plus/moins ... que; le plus.",
+    "fr": "Espagnol : más/menos ... que ; el más. Français : plus/moins ... que ; le plus."
+   },
+   "examples": [
+    {
+     "l1": "París es más grande que Lyon.",
+     "l2": "Paris est plus grand que Lyon."
+    },
+    {
+     "l1": "Este libro es menos interesante.",
+     "l2": "Ce livre est moins intéressant."
+    },
+    {
+     "l1": "Es el más alto.",
+     "l2": "Il est le plus grand.",
+     "hint": {
+      "es": "superlativo con artículo",
+      "fr": "superlatif avec article"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Paris est plus grand de Lyon.",
+    "correct": "Paris est plus grand que Lyon.",
+    "why": {
+     "es": "El segundo término del comparativo se introduce con 'que'.",
+     "fr": "Le deuxième terme de la comparaison est introduit par 'que'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Ella es más joven que yo.'",
+     "fr": "Traduis : 'Ella es más joven que yo.'"
+    },
+    "solution": "Elle est plus jeune que moi.",
+    "accepted": [
+     "Elle est plus jeune que moi."
+    ]
+   },
+   "tags": [
+    "comparatives",
+    "superlatives",
+    "plus_que"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_adj_003",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 30,
+   "title": {
+    "es": "Adverbios: -ment y posición",
+    "fr": "Adverbes : -ment et position"
+   },
+   "summary": {
+    "es": "Muchos adverbios se forman con -ment y van después del verbo.",
+    "fr": "Beaucoup d'adverbes se forment avec -ment et se placent après le verbe."
+   },
+   "explanation": {
+    "es": "Para describir cómo se hace una acción, se usan adverbios. Muchos se forman a partir del adjetivo femenino + -ment: 'lent' -> 'lente' -> 'lentement'. Otros son irregulares: 'bon' -> 'bien', 'mauvais' -> 'mal'. En frases simples, el adverbio suele ir después del verbo.",
+    "fr": "Pour décrire comment une action est faite, on utilise des adverbes. Beaucoup se forment à partir de l'adjectif féminin + -ment : 'lent' -> 'lente' -> 'lentement'. D'autres sont irréguliers : 'bon' -> 'bien', 'mauvais' -> 'mal'. Dans des phrases simples, l'adverbe se place généralement après le verbe."
+   },
+   "contrast": {
+    "es": "Español: -mente y adverbios simples. Francés: -ment y adverbios simples.",
+    "fr": "Espagnol : -mente et adverbes simples. Français : -ment et adverbes simples."
+   },
+   "examples": [
+    {
+     "l1": "Habla lentamente.",
+     "l2": "Elle parle lentement."
+    },
+    {
+     "l1": "Trabaja rápido.",
+     "l2": "Il travaille vite."
+    },
+    {
+     "l1": "Canta bien.",
+     "l2": "Elle chante bien."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Elle parle lent.",
+    "correct": "Elle parle lentement.",
+    "why": {
+     "es": "Para modificar el verbo se necesita el adverbio, no el adjetivo.",
+     "fr": "Pour modifier le verbe, il faut l'adverbe, pas l'adjectif."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Habla despacio.'",
+     "fr": "Traduis : 'Habla despacio.'"
+    },
+    "solution": "Il parle lentement.",
+    "accepted": [
+     "Elle parle lentement."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_fr_adj_001"
+   ],
+   "tags": [
+    "adverbs",
+    "ment",
+    "manner"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_prp_001",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 10,
+   "title": {
+    "es": "Lugar: dans, sur, sous, chez",
+    "fr": "Lieu : dans, sur, sous, chez"
+   },
+   "summary": {
+    "es": "Para lugares concretos se usan preposiciones específicas.",
+    "fr": "Pour des lieux précis, on utilise des prépositions spécifiques."
+   },
+   "explanation": {
+    "es": "Para expresar dónde está algo, el francés usa preposiciones como 'dans' (dentro), 'sur' (sobre), 'sous' (debajo), 'à côté de' (al lado de) y 'chez' (casa de, consulta de). El español puede usar 'en' para muchos casos, pero el francés distingue más.",
+    "fr": "Pour exprimer où se trouve quelque chose, le français utilise des prépositions comme 'dans' (dentro), 'sur' (sobre), 'sous' (debajo), 'à côté de' (al lado de) et 'chez' (casa de, consulta de). L'espagnol peut utiliser 'en' dans beaucoup de cas, mais le français distingue davantage."
+   },
+   "contrast": {
+    "es": "Español: 'en' para muchos lugares. Francés: dans/sur/sous/chez según relación.",
+    "fr": "Espagnol : 'en' pour beaucoup de lieux. Français : dans/sur/sous/chez selon la relation."
+   },
+   "examples": [
+    {
+     "l1": "Estoy en la cocina.",
+     "l2": "Je suis dans la cuisine."
+    },
+    {
+     "l1": "El libro está en la mesa.",
+     "l2": "Le livre est sur la table.",
+     "hint": {
+      "es": "superficie: sur",
+      "fr": "surface : sur"
+     }
+    },
+    {
+     "l1": "Voy a casa de mi abuela.",
+     "l2": "Je vais chez ma grand-mère.",
+     "hint": {
+      "es": "casa de alguien: chez",
+      "fr": "chez quelqu'un : chez"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Le livre est dans la table.",
+    "correct": "Le livre est sur la table.",
+    "why": {
+     "es": "Si algo está encima de una superficie, se usa 'sur'.",
+     "fr": "Si quelque chose est sur une surface, on utilise 'sur'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'El gato está bajo la mesa.'",
+     "fr": "Traduis : 'El gato está bajo la mesa.'"
+    },
+    "solution": "Le chat est sous la table.",
+    "accepted": [
+     "Le chat est sous la table."
+    ]
+   },
+   "tags": [
+    "prepositions",
+    "place",
+    "chez"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_prp_002",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 20,
+   "title": {
+    "es": "Ciudades y países: à, en, au, aux",
+    "fr": "Villes et pays : à, en, au, aux"
+   },
+   "summary": {
+    "es": "Ciudades con 'à'; países según género y número.",
+    "fr": "Villes avec 'à' ; pays selon genre et nombre."
+   },
+   "explanation": {
+    "es": "Con ciudades se usa normalmente 'à': 'à Madrid', 'à Paris'. Con países femeninos singulares se usa 'en': 'en France', 'en Espagne'. Con países masculinos singulares se usa 'au': 'au Portugal', 'au Canada'. Con países plurales se usa 'aux': 'aux États-Unis'.",
+    "fr": "Avec les villes, on utilise normalement 'à' : 'à Madrid', 'à Paris'. Avec les pays féminins singuliers, on utilise 'en' : 'en France', 'en Espagne'. Avec les pays masculins singuliers, on utilise 'au' : 'au Portugal', 'au Canada'. Avec les pays pluriels, on utilise 'aux' : 'aux États-Unis'."
+   },
+   "contrast": {
+    "es": "Español: a/en para ciudades y países. Francés: à/en/au/aux según género y número.",
+    "fr": "Espagnol : a/en pour villes et pays. Français : à/en/au/aux selon genre et nombre."
+   },
+   "examples": [
+    {
+     "l1": "Vivo en Madrid.",
+     "l2": "J'habite à Madrid."
+    },
+    {
+     "l1": "Voy a Francia.",
+     "l2": "Je vais en France.",
+     "hint": {
+      "es": "país femenino",
+      "fr": "pays féminin"
+     }
+    },
+    {
+     "l1": "Vivo en Estados Unidos.",
+     "l2": "J'habite aux États-Unis."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je vais à France.",
+    "correct": "Je vais en France.",
+    "why": {
+     "es": "'France' es país femenino singular: se usa 'en'.",
+     "fr": "'France' est un pays féminin singulier : on utilise 'en'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Vivo en España.'",
+     "fr": "Traduis : 'Vivo en España.'"
+    },
+    "solution": "J'habite en Espagne.",
+    "accepted": [
+     "J'habite en Espagne."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_fr_prp_001"
+   ],
+   "tags": [
+    "prepositions",
+    "countries",
+    "cities"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_prp_003",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 30,
+   "title": {
+    "es": "Tiempo: à, en, le matin",
+    "fr": "Temps : à, en, le matin"
+   },
+   "summary": {
+    "es": "Horas con 'à'; meses, años y estaciones con 'en'; rutinas con 'le'.",
+    "fr": "Heures avec 'à' ; mois, années et saisons avec 'en' ; routines avec 'le'."
+   },
+   "explanation": {
+    "es": "Para la hora se usa 'à': 'à huit heures'. Para meses, años y estaciones se usa 'en': 'en mai', 'en 2026', 'en hiver'. Para rutinas diarias, el francés usa el artículo definido: 'le matin', 'l'après-midi', 'le soir'. El español usa 'por la mañana' o 'en la mañana'.",
+    "fr": "Pour l'heure, on utilise 'à' : 'à huit heures'. Pour les mois, les années et les saisons, on utilise 'en' : 'en mai', 'en 2026', 'en hiver'. Pour les routines quotidiennes, le français utilise l'article défini : 'le matin', 'l'après-midi', 'le soir'. L'espagnol utilise 'por la mañana' ou 'en la mañana'."
+   },
+   "contrast": {
+    "es": "Español: a/en/por. Francés: à/en/le según el tipo de tiempo.",
+    "fr": "Espagnol : a/en/por. Français : à/en/le selon le type de temps."
+   },
+   "examples": [
+    {
+     "l1": "La reunión es a las diez.",
+     "l2": "La réunion est à dix heures."
+    },
+    {
+     "l1": "Mi cumpleaños es en mayo.",
+     "l2": "Mon anniversaire est en mai."
+    },
+    {
+     "l1": "Trabajo por la mañana.",
+     "l2": "Je travaille le matin.",
+     "hint": {
+      "es": "rutina diaria",
+      "fr": "routine quotidienne"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je travaille dans le matin.",
+    "correct": "Je travaille le matin.",
+    "why": {
+     "es": "Para rutinas se usa 'le matin', no 'dans le matin'.",
+     "fr": "Pour les routines, on utilise 'le matin', pas 'dans le matin'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'El tren sale a las ocho.'",
+     "fr": "Traduis : 'El tren sale a las ocho.'"
+    },
+    "solution": "Le train part à huit heures.",
+    "accepted": [
+     "Le train part à huit heures."
+    ]
+   },
+   "tags": [
+    "prepositions",
+    "time",
+    "hours"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2119 @@
+{
+ "schema_version": "2.0.0",
+ "content_version": "0.1.0",
+ "generated": "2026-12-19",
+ "framework": "CEFR",
+ "direction": {
+  "l1": "es",
+  "l2": "en"
+ },
+ "ui_languages": [
+  "es"
+ ],
+ "l1_variant": "es-ES",
+ "l2_variant": "en-GB",
+ "content_status": "draft",
+ "review": {
+  "status": "draft",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "sources": [
+   "CEFR A1 descriptors",
+   "telc English A1",
+   "LanguageCert A1",
+   "Trinity GESE Grade 1-2"
+  ]
+ },
+ "field_docs": {
+  "id": "stabil, eindeutig, nie wiederverwenden. Empfehlung: L2-Präfix, z. B. gr_a1_en_syn_001 (Fortschritts-Schlüssel)",
+  "level": "CEFR-Stufe, z. B. A1",
+  "category": "ID einer Kategorie aus categories",
+  "order": "Sortierung innerhalb der Kategorie, in 10er-Schritten",
+  "title": "UI-Titel, keyed by ui_languages",
+  "summary": "Ein Satz für die Listenansicht, keyed by ui_languages",
+  "explanation": "Ausführliche Erklärung, keyed by ui_languages",
+  "contrast": "Kernunterschied L1 - L2, keyed by ui_languages",
+  "examples": "Liste aus {l1, l2, hint?}; hint keyed by ui_languages",
+  "pitfall": "{wrong, correct, why}; wrong/correct in L2, why keyed by ui_languages",
+  "quick_check": "{task (ui_languages), solution (L2), accepted (L2, optional)}",
+  "prerequisites": "optional, IDs von Blöcken, die vorher gelesen sein sollten",
+  "exam_focus": "optional, Prüfungshinweis, keyed by ui_languages",
+  "tags": "freie Schlagworte für Filter/Suche"
+ },
+ "levels": [
+  "A1"
+ ],
+ "levels_info": [
+  {
+   "level": "A1",
+   "title": {
+    "es": "Primeros pasos",
+    "en": "Beginner"
+   },
+   "can_do": {
+    "es": "Formar y entender frases sencillas sobre uno mismo y la vida cotidiana.",
+    "en": "Understand and build simple sentences about yourself and everyday life."
+   },
+   "exams": [
+    "telc English A1",
+    "LanguageCert A1",
+    "Trinity GESE Grade 1-2"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": "sentence_structure",
+   "order": 1,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Estructura de la oración y orden de palabras",
+    "en": "Sentence structure and word order"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "verbs_tenses",
+   "order": 2,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Verbos y tiempos",
+    "en": "Verbs and tenses"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "be_and_have",
+   "order": 3,
+   "scope": "en",
+   "parent": "verbs_tenses",
+   "title": {
+    "es": "be y have",
+    "en": "be and have"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "modal_verbs",
+   "order": 4,
+   "scope": "en",
+   "parent": "verbs_tenses",
+   "title": {
+    "es": "Verbos modales",
+    "en": "Modal verbs"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "questions_negation",
+   "order": 5,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Preguntas y negación",
+    "en": "Questions and negation"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "nouns_articles",
+   "order": 6,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Sustantivos y artículos",
+    "en": "Nouns and articles"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "determiners_quantifiers",
+   "order": 7,
+   "scope": "shared",
+   "parent": "nouns_articles",
+   "title": {
+    "es": "Determinantes y cuantificadores",
+    "en": "Determiners and quantifiers"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "pronouns",
+   "order": 8,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Pronombres",
+    "en": "Pronouns"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "adjectives_adverbs",
+   "order": 9,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Adjetivos, adverbios, comparación",
+    "en": "Adjectives, adverbs, comparison"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "prepositions",
+   "order": 10,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Preposiciones",
+    "en": "Prepositions"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "conjunctions",
+   "order": 11,
+   "scope": "shared",
+   "parent": "sentence_structure",
+   "title": {
+    "es": "Conjunciones",
+    "en": "Conjunctions"
+   },
+   "levels": [
+    "A1"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "gr_a1_en_syn_001",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 10,
+   "title": {
+    "es": "Orden fijo: sujeto - verbo - objeto",
+    "en": "Fixed word order: subject - verb - object"
+   },
+   "summary": {
+    "es": "El español permite más flexibilidad; el inglés ordena por función.",
+    "en": "Spanish allows more flexibility; English orders by function."
+   },
+   "explanation": {
+    "es": "En inglés, una frase enunciativa sigue el esquema sujeto - verbo - objeto: 'I read a book.' La primera posición es casi siempre el sujeto. En español, el sujeto puede omitirse o colocarse después del verbo: 'Hoy leo un libro.' En inglés no se puede decir 'Today read I a book': después de una expresión de tiempo al inicio va el sujeto: 'Today I read a book.' Además, el inglés no separa el verbo de su objeto: 'I read a book every day', no 'I read every day a book'.",
+    "en": "An English statement follows the pattern subject - verb - object: 'I read a book.' The first position is almost always the subject. In Spanish, the subject can be omitted or placed after the verb: 'Hoy leo un libro.' English cannot say 'Today read I a book': after a fronted time expression the subject comes next: 'Today I read a book.' English also keeps verb and object together: 'I read a book every day', never 'I read every day a book'."
+   },
+   "contrast": {
+    "es": "Español: sujeto frecuentemente omitido y orden flexible ('Hoy leo un libro'). Inglés: sujeto explícito casi obligatorio y orden S-V-O rígido ('Today I read a book').",
+    "en": "Spanish: subject often omitted and flexible order ('Hoy leo un libro'). English: subject almost obligatory and rigid S-V-O order ('Today I read a book')."
+   },
+   "examples": [
+    {
+     "l1": "Aprendo inglés todos los días.",
+     "l2": "I learn English every day.",
+     "hint": {
+      "es": "expresión de tiempo al final",
+      "en": "time expression at the end"
+     }
+    },
+    {
+     "l1": "Todos los días aprendo inglés.",
+     "l2": "Every day I learn English.",
+     "hint": {
+      "es": "no se intercambian sujeto y verbo",
+      "en": "no swap of subject and verb"
+     }
+    },
+    {
+     "l1": "He leído el libro.",
+     "l2": "I have read the book.",
+     "hint": {
+      "es": "have read permanece junto",
+      "en": "have read stays together"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Today learn I English.",
+    "correct": "Today I learn English.",
+    "why": {
+     "es": "Después de una expresión de tiempo al inicio, en inglés va el sujeto, no el verbo.",
+     "en": "After a fronted time expression, English puts the subject next, not the verb."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce como hábito: 'Todos los días cocino sopa.'",
+     "en": "Translate as a habit: 'Todos los días cocino sopa.'"
+    },
+    "solution": "Every day I cook soup.",
+    "accepted": [
+     "I cook soup every day."
+    ]
+   },
+   "exam_focus": {
+    "es": "El orden sujeto-verbo-objeto se evalúa con frecuencia en exámenes A1 al formar y traducir frases.",
+    "en": "Subject-verb-object order is regularly tested in A1 exams in sentence building and translation."
+   },
+   "tags": [
+    "word_order",
+    "svo",
+    "verb_bracket"
+   ]
+  },
+  {
+   "id": "gr_a1_en_syn_002",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 20,
+   "title": {
+    "es": "there is / there are en lugar de 'hay'",
+    "en": "there is / there are instead of 'hay'"
+   },
+   "summary": {
+    "es": "El español usa 'hay' para todo; el inglés distingue there is / there are.",
+    "en": "Spanish uses 'hay' for everything; English distinguishes there is / there are."
+   },
+   "explanation": {
+    "es": "El español usa 'hay' para existencia, sin distinguir singular y plural: 'Hay un parque', 'Hay dos baños'. El inglés usa there is con singular y there are con plural: 'There is a park', 'There are two bathrooms'. El verbo concuerda con lo que viene después. En preguntas, is/are pasa al principio: 'Is there a park near here?' No se traduce 'hay' como 'it gives'.",
+    "en": "Spanish uses 'hay' for existence without distinguishing singular and plural: 'Hay un parque', 'Hay dos baños'. English uses there is with singular and there are with plural: 'There is a park', 'There are two bathrooms'. The verb agrees with what follows. In questions, is/are moves to the front: 'Is there a park near here?' Do not translate 'hay' as 'it gives'."
+   },
+   "contrast": {
+    "es": "Español: 'hay' invariable para singular y plural. Inglés: there is + singular, there are + plural; el verbo concuerda con el elemento posterior.",
+    "en": "Spanish: invariable 'hay' for singular and plural. English: there is + singular, there are + plural; the verb agrees with the following element."
+   },
+   "examples": [
+    {
+     "l1": "Hay un supermercado cerca.",
+     "l2": "There is a supermarket nearby.",
+     "hint": {
+      "es": "singular: there is",
+      "en": "singular: there is"
+     }
+    },
+    {
+     "l1": "¿Hay un café aquí?",
+     "l2": "Is there a café here?",
+     "hint": {
+      "es": "pregunta: is al principio",
+      "en": "question: is at the front"
+     }
+    },
+    {
+     "l1": "Hay dos baños en la casa.",
+     "l2": "There are two bathrooms in the house.",
+     "hint": {
+      "es": "plural: there are",
+      "en": "plural: there are"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "It gives a supermarket nearby.",
+    "correct": "There is a supermarket nearby.",
+    "why": {
+     "es": "'Hay' no se traduce literalmente como 'it gives'. Para existencia se usa there is / there are.",
+     "en": "'Hay' does not translate literally as 'it gives'. Existence uses there is / there are."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: '¿Hay una farmacia aquí?'",
+     "en": "Translate: '¿Hay una farmacia aquí?'"
+    },
+    "solution": "Is there a pharmacy here?",
+    "accepted": [
+     "Is there a chemist's here?"
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_en_syn_001"
+   ],
+   "tags": [
+    "there_is",
+    "existential",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_en_syn_003",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 30,
+   "title": {
+    "es": "Imperativo: verbo delante, sin sujeto",
+    "en": "Imperative: verb first, no subject"
+   },
+   "summary": {
+    "es": "El inglés usa la forma base sin sujeto; 'do' solo aparece en la negación.",
+    "en": "English uses the base form without a subject; 'do' appears only in the negative."
+   },
+   "explanation": {
+    "es": "El imperativo se dirige a una o varias personas. El español tiene formas propias ('abre', 'abra', 'abrid') y a veces pronombres enclíticos ('ábrela'). El inglés usa la forma base del verbo sin sujeto: 'Open the door!' La cortesía se añade con 'please': 'Please open the door.' La negación se forma con don't: 'Don't open the door!' En imperativo afirmativo no se usa 'do' ni 'you'.",
+    "en": "The imperative addresses one or several people. Spanish has dedicated forms ('abre', 'abra', 'abrid') and sometimes enclitic pronouns ('ábrela'). English uses the base form of the verb without a subject: 'Open the door!' Politeness is added with 'please': 'Please open the door.' The negative is formed with don't: 'Don't open the door!' Affirmative imperatives take neither 'do' nor 'you'."
+   },
+   "contrast": {
+    "es": "Español: formas de imperativo según persona y pronombres enclíticos. Inglés: una sola forma base, sin sujeto; negación con don't.",
+    "en": "Spanish: imperative forms vary by person and use enclitic pronouns. English: one base form, no subject; negative with don't."
+   },
+   "examples": [
+    {
+     "l1": "¡Abre la puerta!",
+     "l2": "Open the door!",
+     "hint": {
+      "es": "forma base, sin sujeto",
+      "en": "base form, no subject"
+     }
+    },
+    {
+     "l1": "Por favor, siéntese.",
+     "l2": "Please sit down.",
+     "hint": {
+      "es": "'please' cubre la cortesía",
+      "en": "'please' covers the polite form"
+     }
+    },
+    {
+     "l1": "¡No abras la ventana!",
+     "l2": "Don't open the window!",
+     "hint": {
+      "es": "negación con don't",
+      "en": "negative with don't"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "You open the door!",
+    "correct": "Open the door!",
+    "why": {
+     "es": "En el imperativo afirmativo inglés no se pone 'you'. El sujeto se omite, como en español.",
+     "en": "The affirmative imperative takes no 'you'. Both languages drop the subject."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Cierra la puerta, por favor.'",
+     "en": "Translate: 'Cierra la puerta, por favor.'"
+    },
+    "solution": "Close the door, please.",
+    "accepted": [
+     "Please close the door."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_en_syn_001"
+   ],
+   "tags": [
+    "imperative",
+    "word_order",
+    "politeness"
+   ]
+  },
+  {
+   "id": "gr_a1_en_syn_004",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 10,
+   "title": {
+    "es": "and, but, or, because: enlazar sin cambiar el orden",
+    "en": "and, but, or, because: linking without changing word order"
+   },
+   "summary": {
+    "es": "El español usa 'porque' con orden normal; el inglés 'because' tampoco cambia el orden.",
+    "en": "Spanish 'porque' keeps normal order; English 'because' does not change it either."
+   },
+   "explanation": {
+    "es": "Las conjunciones más frecuentes son 'and' (y), 'but' (pero), 'or' (o) y 'because' (porque). 'and', 'but' y 'or' unen palabras u oraciones principales sin cambiar el orden: 'I am tired but happy.' Con 'because' se mantiene el orden sujeto-verbo-objeto: 'I am tired because I work a lot.' En español, 'porque' también introduce una explicación con orden normal, así que aquí la estructura es parecida; lo importante es no copiar el orden interrogativo ni omitir el sujeto inglés.",
+    "en": "The most common conjunctions are 'and', 'but', 'or' and 'because'. 'and', 'but' and 'or' link words or main clauses without changing order: 'I am tired but happy.' With 'because' the normal subject-verb-object order stays: 'I am tired because I work a lot.' Spanish 'porque' also introduces an explanation with normal order, so the structure is similar; the key is not to copy question order or omit the English subject."
+   },
+   "contrast": {
+    "es": "Español: 'porque' + orden normal, sujeto a menudo omitido. Inglés: 'because' + orden normal, pero el sujeto inglés debe aparecer.",
+    "en": "Spanish: 'porque' + normal order, subject often omitted. English: 'because' + normal order, but the English subject must appear."
+   },
+   "examples": [
+    {
+     "l1": "Me gusta el té y el café.",
+     "l2": "I like tea and coffee."
+    },
+    {
+     "l1": "Estoy cansado, pero feliz.",
+     "l2": "I am tired but happy."
+    },
+    {
+     "l1": "Aprendo inglés porque lo necesito.",
+     "l2": "I learn English because I need it.",
+     "hint": {
+      "es": "sin verbo al final",
+      "en": "no verb at the end"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I learn English because I it need.",
+    "correct": "I learn English because I need it.",
+    "why": {
+     "es": "El orden inglés es sujeto + verbo + objeto; el pronombre 'it' va después del verbo.",
+     "en": "English order is subject + verb + object; the pronoun 'it' goes after the verb."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Me quedo en casa porque llueve.'",
+     "en": "Translate: 'Me quedo en casa porque llueve.'"
+    },
+    "solution": "I stay at home because it is raining.",
+    "accepted": [
+     "I stay at home because it rains.",
+     "I'm staying at home because it's raining."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_en_syn_001"
+   ],
+   "tags": [
+    "conjunctions",
+    "because",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_en_vrb_001",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 10,
+   "title": {
+    "es": "Present simple: hábitos y hechos",
+    "en": "Present simple: habits and facts"
+   },
+   "summary": {
+    "es": "El español tiene una forma presente; el inglés añade -s en he/she/it.",
+    "en": "Spanish has one present form; English adds -s for he/she/it."
+   },
+   "explanation": {
+    "es": "El español usa el presente para hábitos, hechos y también para lo que pasa ahora: 'Trabajo todos los días', 'Trabajo ahora'. El inglés separa: present simple para hábitos y hechos ('I work every day') y present progressive para lo que ocurre ahora ('I am working now'). En tercera persona singular, el verbo lleva -s: 'She works.' Verbos terminados en -s/-sh/-ch/-x añaden -es (go → goes, watch → watches); consonante + y pasa a -ies (study → studies). En preguntas y negaciones con do/does, el verbo vuelve a la forma base.",
+    "en": "Spanish uses the present for habits, facts and also for what is happening now: 'Trabajo todos los días', 'Trabajo ahora'. English splits these jobs: present simple for habits and facts ('I work every day') and present progressive for actions happening now ('I am working now'). In the third person singular the verb takes -s: 'She works.' Verbs ending in -s/-sh/-ch/-x add -es (go → goes, watch → watches); consonant + y becomes -ies (study → studies). In questions and negatives with do/does the verb returns to its base form."
+   },
+   "contrast": {
+    "es": "Español: presente con terminaciones personales (-o, -as, -a...). Inglés: forma base + -s solo en he/she/it; do/does para preguntas y negaciones.",
+    "en": "Spanish: present with personal endings (-o, -as, -a...). English: base form + -s only in he/she/it; do/does for questions and negatives."
+   },
+   "examples": [
+    {
+     "l1": "Bebo café cada mañana.",
+     "l2": "I drink coffee every morning."
+    },
+    {
+     "l1": "Ella bebe té cada mañana.",
+     "l2": "She drinks tea every morning.",
+     "hint": {
+      "es": "-s con she",
+      "en": "-s with she"
+     }
+    },
+    {
+     "l1": "El agua hierve a 100 grados.",
+     "l2": "Water boils at 100 degrees."
+    }
+   ],
+   "pitfall": {
+    "wrong": "She drink tea.",
+    "correct": "She drinks tea.",
+    "why": {
+     "es": "Falta la -s de tercera persona, el error más común de principiantes y penalizado en exámenes.",
+     "en": "The missing third-person -s is the most common beginner error and is penalised in exams."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Completa con la forma correcta: 'My brother ___ (play) football on Sundays.'",
+     "en": "Fill in the correct form: 'My brother ___ (play) football on Sundays.'"
+    },
+    "solution": "plays",
+    "accepted": []
+   },
+   "exam_focus": {
+    "es": "La -s de tercera persona singular es un punto central en exámenes A1.",
+    "en": "The third-person -s is a core A1 exam item."
+   },
+   "tags": [
+    "present_simple",
+    "third_person_s",
+    "habits"
+   ]
+  },
+  {
+   "id": "gr_a1_en_vrb_002",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 20,
+   "title": {
+    "es": "Present progressive: lo que pasa ahora",
+    "en": "Present progressive: what is happening right now"
+   },
+   "summary": {
+    "es": "Para 'ahora mismo' el inglés exige be + -ing: 'I am working', no 'I work now'.",
+    "en": "For 'right now' English needs be + -ing: 'I am working', not 'I work now'."
+   },
+   "explanation": {
+    "es": "El español tiene 'estar + gerundio' ('Estoy leyendo'), pero también usa el presente simple con 'ahora': 'Ahora leo'. El inglés no acepta el simple present para lo que ocurre ahora: 'I read now' suena incorrecto; se dice 'I am reading now'. La forma es be (am/is/are) + verbo con -ing. Algunos verbos casi no usan -ing: like, want, know, need: 'I want coffee', no 'I am wanting coffee'.",
+    "en": "Spanish has 'estar + gerundio' ('Estoy leyendo'), but also uses the simple present with 'ahora': 'Ahora leo'. English does not accept the simple present for what is happening now: 'I read now' sounds wrong; say 'I am reading now'. The form is be (am/is/are) + verb with -ing. Some verbs rarely take -ing: like, want, know, need: 'I want coffee', not 'I am wanting coffee'."
+   },
+   "contrast": {
+    "es": "Español: 'estoy leyendo' o 'leo ahora' según contexto. Inglés: para 'ahora mismo' solo be + -ing; el simple present es para hábitos.",
+    "en": "Spanish: 'estoy leyendo' or 'leo ahora' depending on context. English: for 'right now' only be + -ing; the simple present is for habits."
+   },
+   "examples": [
+    {
+     "l1": "Estoy trabajando ahora.",
+     "l2": "I am working now.",
+     "hint": {
+      "es": "am + -ing para 'ahora'",
+      "en": "am + -ing for 'now'"
+     }
+    },
+    {
+     "l1": "¿Qué estás haciendo?",
+     "l2": "What are you doing?",
+     "hint": {
+      "es": "pregunta: are al principio",
+      "en": "question: are moves to the front"
+     }
+    },
+    {
+     "l1": "Me gusta el café.",
+     "l2": "I like coffee.",
+     "hint": {
+      "es": "like no lleva -ing",
+      "en": "like does not take -ing"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I read now.",
+    "correct": "I am reading now.",
+    "why": {
+     "es": "Para 'ahora mismo' el inglés exige be + -ing; el simple present indica hábito.",
+     "en": "'Right now' requires the progressive be + -ing; the simple present is for habits."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Ella está durmiendo ahora.'",
+     "en": "Translate: 'Ella está durmiendo ahora.'"
+    },
+    "solution": "She is sleeping now.",
+    "accepted": [
+     "She is sleeping."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_en_vrb_001",
+    "gr_a1_en_bhv_001"
+   ],
+   "tags": [
+    "present_progressive",
+    "ing",
+    "now"
+   ]
+  },
+  {
+   "id": "gr_a1_en_vrb_004",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 30,
+   "title": {
+    "es": "would like: más cortés que want",
+    "en": "would like: politer than want"
+   },
+   "summary": {
+    "es": "'I'd like a coffee' equivale a 'Me gustaría un café'; más suave que 'I want'.",
+    "en": "'I'd like a coffee' matches 'Me gustaría un café'; softer than 'I want'."
+   },
+   "explanation": {
+    "es": "Para deseos y peticiones corteses, el inglés usa 'would like', a menudo contraído como 'I'd like'. Equivale al español 'me gustaría' y suena más cortés que 'want'. Después de 'would like' puede ir un sustantivo ('I'd like a coffee.') o un infinitivo con to ('I'd like to go home.'). En preguntas, 'would' va antes del sujeto: 'Would you like some tea?' La respuesta 'Sí, por favor' es 'Yes, please.'",
+    "en": "For wishes and polite requests, English uses 'would like', often contracted to 'I'd like'. It matches Spanish 'me gustaría' and sounds politer than 'want'. 'would like' is followed either by a noun ('I'd like a coffee.') or by a to-infinitive ('I'd like to go home.'). In questions, 'would' comes before the subject: 'Would you like some tea?' 'Sí, por favor' becomes 'Yes, please.'"
+   },
+   "contrast": {
+    "es": "Español: 'me gustaría' + sustantivo o infinitivo. Inglés: 'would like' + sustantivo o to-infinitive; 'would' antes del sujeto en preguntas.",
+    "en": "Spanish: 'me gustaría' + noun or infinitive. English: 'would like' + noun or to-infinitive; 'would' before the subject in questions."
+   },
+   "examples": [
+    {
+     "l1": "Me gustaría un café.",
+     "l2": "I'd like a coffee.",
+     "hint": {
+      "es": "sustantivo directo tras would like",
+      "en": "noun straight after would like"
+     }
+    },
+    {
+     "l1": "Me gustaría ir a casa.",
+     "l2": "I'd like to go home.",
+     "hint": {
+      "es": "infinitivo con to",
+      "en": "to-infinitive"
+     }
+    },
+    {
+     "l1": "¿Quiere té?",
+     "l2": "Would you like some tea?",
+     "hint": {
+      "es": "would antes del sujeto",
+      "en": "would before the subject"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I would like a coffee to drink.",
+    "correct": "I'd like a coffee.",
+    "why": {
+     "es": "'would like' + sustantivo no necesita un infinitivo extra; no se traduce 'para beber'.",
+     "en": "'would like' + noun needs no extra infinitive; 'para beber' is not carried over."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce con cortesía: 'Me gustaría un agua.'",
+     "en": "Translate politely: 'Me gustaría un agua.'"
+    },
+    "solution": "I'd like a water.",
+    "accepted": [
+     "I would like a water.",
+     "I'd like some water."
+    ]
+   },
+   "tags": [
+    "would_like",
+    "politeness",
+    "requests"
+   ]
+  },
+  {
+   "id": "gr_a1_en_qst_001",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 10,
+   "title": {
+    "es": "Preguntas y negación con do / does",
+    "en": "Questions and negatives with do / does"
+   },
+   "summary": {
+    "es": "El inglés necesita do/does; el español pregunta solo con entonación o inversión.",
+    "en": "English needs do/does; Spanish questions work with intonation or inversion alone."
+   },
+   "explanation": {
+    "es": "En español, una pregunta se forma muchas veces solo con entonación: '¿Juegas al tenis?' o invirtiendo: '¿Vienes?'. La negación usa 'no': 'No juego.' El inglés, con la mayoría de verbos, usa el auxiliar do/does: 'Do you play?' y 'I don't play.' El verbo principal queda en forma base y la -s pasa a does: 'Does she play?' – 'She doesn't play.' Excepción: be y los modales no usan do: 'Are you ready?' – 'I can't swim.'",
+    "en": "In Spanish, a question is often formed by intonation alone: '¿Juegas al tenis?' or by inversion: '¿Vienes?'. Negation uses 'no': 'No juego.' With most verbs, English uses the auxiliary do/does: 'Do you play?' and 'I don't play.' The main verb stays in the base form and the -s moves to does: 'Does she play?' – 'She doesn't play.' Exception: be and modal verbs work without do: 'Are you ready?' – 'I can't swim.'"
+   },
+   "contrast": {
+    "es": "Español: entonación, inversión o 'no' bastan. Inglés: do/does como auxiliar de pregunta y negación; verbo principal en forma base; solo be y modales sin do.",
+    "en": "Spanish: intonation, inversion or 'no' is enough. English: do/does carries the question or negation, main verb in the base form; only be and modals manage without do."
+   },
+   "examples": [
+    {
+     "l1": "¿Juegas al tenis?",
+     "l2": "Do you play tennis?"
+    },
+    {
+     "l1": "Ella no juega al tenis.",
+     "l2": "She doesn't play tennis.",
+     "hint": {
+      "es": "does lleva la -s",
+      "en": "does carries the -s"
+     }
+    },
+    {
+     "l1": "¿Estás cansado?",
+     "l2": "Are you tired?",
+     "hint": {
+      "es": "be no necesita do",
+      "en": "be needs no do"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Does she plays tennis?",
+    "correct": "Does she play tennis?",
+    "why": {
+     "es": "Solo una marca por oración: does ya lleva la -s, el verbo principal queda en forma base.",
+     "en": "Only one marker per clause: does already carries the -s, so the main verb stays bare."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Pon en negativo: 'He likes coffee.'",
+     "en": "Make it negative: 'He likes coffee.'"
+    },
+    "solution": "He doesn't like coffee.",
+    "accepted": [
+     "He does not like coffee."
+    ]
+   },
+   "exam_focus": {
+    "es": "do/does es el tema central A1 para preguntas y negaciones.",
+    "en": "do/does is the central A1 topic for questions and negatives."
+   },
+   "tags": [
+    "do_support",
+    "questions",
+    "negation"
+   ]
+  },
+  {
+   "id": "gr_a1_en_qst_002",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 20,
+   "title": {
+    "es": "Preguntas Wh: palabra interrogativa + do/does + sujeto",
+    "en": "Wh-questions: question word + do/does + subject"
+   },
+   "summary": {
+    "es": "Tras la palabra interrogativa, el inglés necesita do/does y luego el sujeto.",
+    "en": "After the question word, English needs do/does and then the subject."
+   },
+   "explanation": {
+    "es": "Las preguntas Wh en español suelen ser palabra interrogativa + verbo + sujeto: '¿Dónde vives?', '¿Cuándo empieza la película?'. En inglés, tras la palabra interrogativa va un auxiliar, luego el sujeto y después el verbo principal: 'Where do you live?' – 'When does the film start?' Con be no se usa do: 'Where are you?' Cuidado con who: si who es el sujeto, se mantiene el orden de frase: 'Who lives here?' (no 'Who does live here?').",
+    "en": "Spanish wh-questions are usually question word + verb + subject: '¿Dónde vives?', '¿Cuándo empieza la película?'. In English, an auxiliary comes after the question word, then the subject, then the main verb: 'Where do you live?' – 'When does the film start?' With be, no do is needed: 'Where are you?' Watch out for who: when who is itself the subject, statement order stays: 'Who lives here?' (not 'Who does live here?')."
+   },
+   "contrast": {
+    "es": "Español: palabra interrogativa - verbo - sujeto. Inglés: palabra interrogativa - do/does - sujeto - forma base; sin do con be o cuando la palabra interrogativa es sujeto.",
+    "en": "Spanish: question word - verb - subject. English: question word - do/does - subject - base form; no do with be or when the question word itself is the subject."
+   },
+   "examples": [
+    {
+     "l1": "¿Dónde vives?",
+     "l2": "Where do you live?"
+    },
+    {
+     "l1": "¿Cuándo empieza la película?",
+     "l2": "When does the film start?",
+     "hint": {
+      "es": "does + forma base start",
+      "en": "does + base form start"
+     }
+    },
+    {
+     "l1": "¿Dónde estás?",
+     "l2": "Where are you?",
+     "hint": {
+      "es": "be sin do",
+      "en": "be without do"
+     }
+    },
+    {
+     "l1": "¿Quién vive aquí?",
+     "l2": "Who lives here?",
+     "hint": {
+      "es": "who es sujeto: sin do",
+      "en": "who is the subject: no do swap"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Where you live?",
+    "correct": "Where do you live?",
+    "why": {
+     "es": "Sin auxiliar la frase es agramatical; tras la palabra interrogativa va do/does.",
+     "en": "Without an auxiliary the sentence is ungrammatical; do/does belongs right after the question word."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: '¿Cuándo juegas al tenis?'",
+     "en": "Translate: '¿Cuándo juegas al tenis?'"
+    },
+    "solution": "When do you play tennis?",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_en_qst_001"
+   ],
+   "tags": [
+    "wh_questions",
+    "do_support",
+    "questions"
+   ]
+  },
+  {
+   "id": "gr_a1_en_qst_003",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 30,
+   "title": {
+    "es": "Respuestas cortas: Yes, I do. / No, I don't.",
+    "en": "Short answers: Yes, I do. / No, I don't."
+   },
+   "summary": {
+    "es": "El español responde 'Sí' o 'No'; el inglés repite el auxiliar.",
+    "en": "Spanish says just 'Sí' or 'No'; English echoes the auxiliary."
+   },
+   "explanation": {
+    "es": "A una pregunta de sí/no, el español suele responder solo 'Sí' o 'No'. El inglés añade el auxiliar de la pregunta: 'Do you like coffee?' – 'Yes, I do.' / 'No, I don't.' Con be y modales se repite el verbo: 'Are you tired?' – 'Yes, I am.' / 'No, I'm not.' 'Can you swim?' – 'Yes, I can.' / 'No, I can't.' La respuesta corta es la norma; un simple 'Yes' suena a menudo brusco o incompleto.",
+    "en": "To a yes/no question, Spanish often replies with just 'Sí' or 'No'. English echoes the auxiliary from the question: 'Do you like coffee?' – 'Yes, I do.' / 'No, I don't.' With 'be' and modal verbs, the verb itself is repeated: 'Are you tired?' – 'Yes, I am.' / 'No, I'm not.' 'Can you swim?' – 'Yes, I can.' / 'No, I can't.' The short answer is the everyday norm; a bare 'Yes' often sounds abrupt or incomplete."
+   },
+   "contrast": {
+    "es": "Español: 'Sí' / 'No' basta. Inglés: se repite el auxiliar de la pregunta (do/does, be, can/must...).",
+    "en": "Spanish: 'Sí' / 'No' is enough. English: the auxiliary of the question is echoed (do/does, be, can/must...)."
+   },
+   "examples": [
+    {
+     "l1": "¿Te gusta el café? – Sí.",
+     "l2": "Do you like coffee? – Yes, I do.",
+     "hint": {
+      "es": "se repite do de la pregunta",
+      "en": "do echoed from the question"
+     }
+    },
+    {
+     "l1": "¿Estás cansado? – No.",
+     "l2": "Are you tired? – No, I'm not.",
+     "hint": {
+      "es": "be con contracción",
+      "en": "be with contraction"
+     }
+    },
+    {
+     "l1": "¿Sabes nadar? – Sí.",
+     "l2": "Can you swim? – Yes, I can.",
+     "hint": {
+      "es": "se repite el modal",
+      "en": "modal echoed"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Yes, I like.",
+    "correct": "Yes, I do.",
+    "why": {
+     "es": "El verbo principal 'like' no aparece en la respuesta corta; se repite el auxiliar 'do'.",
+     "en": "The main verb 'like' does not appear in the short answer. The auxiliary 'do' is echoed."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Responde brevemente: 'Do you play tennis?' (afirmativo)",
+     "en": "Give a short answer: 'Do you play tennis?' (affirmative)"
+    },
+    "solution": "Yes, I do.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_en_qst_001"
+   ],
+   "tags": [
+    "short_answers",
+    "auxiliaries",
+    "questions"
+   ]
+  },
+  {
+   "id": "gr_a1_en_nou_001",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 10,
+   "title": {
+    "es": "Sin género en inglés, pero los artículos importan",
+    "en": "No gender in English – but articles still matter"
+   },
+   "summary": {
+    "es": "El español tiene género y concordancia; el inglés usa a/an/the sin género.",
+    "en": "Spanish has gender and agreement; English uses a/an/the without gender."
+   },
+   "explanation": {
+    "es": "Los sustantivos españoles tienen género (el/la) y los artículos y adjetivos concuerdan: 'un hombre', 'una mujer', 'los hombres'. El inglés no tiene género gramatical ni concordancia: 'the man' y 'the woman' usan el mismo artículo. La diferencia está en a/an/the: a/an para algo nuevo o no específico ('a book'), the para algo conocido ('the book'). Antes de sonido consonántico se usa a; antes de sonido vocálico, an: a university, an hour. En plurales generales y sustantivos no contables suele no haber artículo: 'Books are expensive.' – 'Water is important.'",
+    "en": "Spanish nouns have gender (el/la) and articles and adjectives agree: 'un hombre', 'una mujer', 'los hombres'. English has no grammatical gender and no agreement: 'the man' and 'the woman' use the same article. The difference lies in a/an/the: a/an introduces something new or non-specific ('a book'), the points to something known ('the book'). Use a before a consonant sound and an before a vowel sound: a university, an hour. General plurals and uncountable nouns often take no article: 'Books are expensive.' – 'Water is important.'"
+   },
+   "contrast": {
+    "es": "Español: género (el/la) y concordancia de artículo y adjetivo. Inglés: solo a/an/the, sin género ni concordancia, pero con reglas fijas de uso.",
+    "en": "Spanish: gender (el/la) and agreement of article and adjective. English: only a/an/the, no gender or agreement, but firm rules for article use."
+   },
+   "examples": [
+    {
+     "l1": "Veo a un hombre.",
+     "l2": "I see a man.",
+     "hint": {
+      "es": "sin artículo de acusativo",
+      "en": "no accusative article"
+     }
+    },
+    {
+     "l1": "El hombre es simpático.",
+     "l2": "The man is nice."
+    },
+    {
+     "l1": "Necesito una hora.",
+     "l2": "I need an hour.",
+     "hint": {
+      "es": "an ante sonido vocálico",
+      "en": "an before a vowel sound"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I am teacher.",
+    "correct": "I am a teacher.",
+    "why": {
+     "es": "Las profesiones llevan a/an en inglés, a diferencia del español ('Soy profesor').",
+     "en": "Jobs take a/an in English, unlike Spanish ('Soy profesor')."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Completa con a/an: 'She is ___ engineer.'",
+     "en": "Fill in a/an: 'She is ___ engineer.'"
+    },
+    "solution": "an",
+    "accepted": []
+   },
+   "tags": [
+    "articles",
+    "gender",
+    "countability"
+   ]
+  },
+  {
+   "id": "gr_a1_en_nou_002",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 20,
+   "title": {
+    "es": "Plural: normalmente -s, pocas excepciones",
+    "en": "Plurals: mostly just -s, a few exceptions"
+   },
+   "summary": {
+    "es": "El plural español en -s/-es se parece, pero el inglés tiene menos variación y excepciones distintas.",
+    "en": "Spanish plural -s/-es is similar, but English has less variation and different exceptions."
+   },
+   "explanation": {
+    "es": "El español forma el plural con -s o -es: 'coche – coches', 'ciudad – ciudades'. El inglés es más regular: casi todo lleva -s (car – cars, book – books). Tras -s/-sh/-ch/-x se añade -es (bus – buses); consonante + y pasa a -ies (city – cities). Irregulares importantes: man – men, woman – women, child – children, person – people, foot – feet. El artículo indefinido desaparece en plural: 'a book' – 'books'.",
+    "en": "Spanish forms the plural with -s or -es: 'coche – coches', 'ciudad – ciudades'. English is more regular: almost everything takes -s (car – cars, book – books). After -s/-sh/-ch/-x you add -es (bus – buses); consonant + y becomes -ies (city – cities). Key irregulars: man – men, woman – women, child – children, person – people, foot – feet. The indefinite article disappears in the plural: 'a book' – 'books'."
+   },
+   "contrast": {
+    "es": "Español: -s/-es según terminación, con cambios ortográficos. Inglés: -s por defecto, -es tras ciertas terminaciones, -ies tras consonante + y, y una lista corta de irregulares.",
+    "en": "Spanish: -s/-es depending on the ending, with spelling changes. English: default -s, -es after certain endings, -ies after consonant + y, and a short list of irregulars."
+   },
+   "examples": [
+    {
+     "l1": "un libro – dos libros",
+     "l2": "a book – two books",
+     "hint": {
+      "es": "solo -s",
+      "en": "just -s"
+     }
+    },
+    {
+     "l1": "una ciudad – cinco ciudades",
+     "l2": "a city – five cities",
+     "hint": {
+      "es": "y pasa a -ies",
+      "en": "y becomes -ies"
+     }
+    },
+    {
+     "l1": "un niño – tres niños",
+     "l2": "a child – three children",
+     "hint": {
+      "es": "plural irregular",
+      "en": "irregular plural"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Two childrens.",
+    "correct": "Two children.",
+    "why": {
+     "es": "children ya es plural; no se añade otra -s.",
+     "en": "children is already the plural; no second -s is added."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Forma el plural: 'one person – three ___'",
+     "en": "Form the plural: 'one person – three ___'"
+    },
+    "solution": "people",
+    "accepted": []
+   },
+   "tags": [
+    "plurals",
+    "irregular_plurals",
+    "countability"
+   ]
+  },
+  {
+   "id": "gr_a1_en_nou_003",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 10,
+   "title": {
+    "es": "some y any: 'algo de' según el tipo de frase",
+    "en": "some and any: 'some' vs 'any' by sentence type"
+   },
+   "summary": {
+    "es": "some en afirmativas, any en preguntas y negativas; el español a menudo omite el artículo.",
+    "en": "some in positive statements, any in questions and negatives; Spanish often drops the article."
+   },
+   "explanation": {
+    "es": "Para cantidades indefinidas, el inglés usa 'some' en afirmativas y 'any' en preguntas y negativas: 'I have some bread.' – 'Do you have any bread?' – 'I don't have any bread.' El español suele usar 'algo de' o ningún artículo: 'Tengo pan.' 'Some' también aparece en peticiones corteses que formalmente son preguntas: 'Can I have some water?' La regla vale para plurales contables y sustancias no contables (bread, water, money).",
+    "en": "For indefinite quantities, English uses 'some' in positive statements and 'any' in questions and negatives: 'I have some bread.' – 'Do you have any bread?' – 'I don't have any bread.' Spanish often uses 'algo de' or no article at all: 'Tengo pan.' 'Some' also appears in polite requests that are formally questions: 'Can I have some water?' The rule applies to countable plurals and uncountable substances (bread, water, money) alike."
+   },
+   "contrast": {
+    "es": "Español: a menudo sin artículo ('Tengo pan') o 'algo de'. Inglés: some en afirmativas, any en preguntas y negativas; peticiones corteses mantienen some.",
+    "en": "Spanish: often no article ('Tengo pan') or 'algo de'. English: some in statements, any in questions and negatives; polite requests keep some."
+   },
+   "examples": [
+    {
+     "l1": "Tengo pan.",
+     "l2": "I have some bread.",
+     "hint": {
+      "es": "afirmativa: some",
+      "en": "positive: some"
+     }
+    },
+    {
+     "l1": "¿Tienes dinero?",
+     "l2": "Do you have any money?",
+     "hint": {
+      "es": "pregunta: any",
+      "en": "question: any"
+     }
+    },
+    {
+     "l1": "No tengo tiempo.",
+     "l2": "I don't have any time.",
+     "hint": {
+      "es": "negativa: any",
+      "en": "negative: any"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I have any bread.",
+    "correct": "I have some bread.",
+    "why": {
+     "es": "'any' va en preguntas y negativas; en afirmativas se usa 'some'.",
+     "en": "'any' belongs in questions and negatives; positive statements take 'some'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Completa con some o any: 'Do you have ___ brothers?'",
+     "en": "Fill in some or any: 'Do you have ___ brothers?'"
+    },
+    "solution": "any",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_en_nou_001"
+   ],
+   "tags": [
+    "some_any",
+    "quantifiers",
+    "articles"
+   ]
+  },
+  {
+   "id": "gr_a1_en_nou_004",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 20,
+   "title": {
+    "es": "much y many: contable o no contable",
+    "en": "much and many: countable or uncountable"
+   },
+   "summary": {
+    "es": "many + plural (many books), much + sustancia (much water); el español usa 'mucho/muchos'.",
+    "en": "many + plural (many books), much + substance (much water); Spanish uses 'mucho/muchos'."
+   },
+   "explanation": {
+    "es": "El inglés separa plurales contables de sustancias no contables. Con plurales contables se usa 'many': 'many books', 'many people'. Con no contables se usa 'much': 'much water', 'much time', 'much money'. El español usa 'mucho/muchos': 'muchos libros', 'mucha agua'. En preguntas y negativas ambos son habituales; en afirmativas 'much' y 'many' suenan a veces rígidos, y se prefiere 'a lot of' o 'lots of': 'I have a lot of books.'",
+    "en": "English separates countable plurals from uncountable substances. Countable plurals take 'many': 'many books', 'many people'. Uncountable substances take 'much': 'much water', 'much time', 'much money'. Spanish uses 'mucho/muchos': 'muchos libros', 'mucha agua'. Both work in questions and negatives; in positive statements 'much' and 'many' can sound stiff, and 'a lot of' or 'lots of' is more natural: 'I have a lot of books.'"
+   },
+   "contrast": {
+    "es": "Español: 'mucho/muchos' según género y número. Inglés: much solo con no contables, many solo con plurales contables; en afirmativas a menudo 'a lot of'.",
+    "en": "Spanish: 'mucho/muchos' by gender and number. English: much only with uncountables, many only with countable plurals; statements often use 'a lot of'."
+   },
+   "examples": [
+    {
+     "l1": "Tengo muchos libros.",
+     "l2": "I have many books.",
+     "hint": {
+      "es": "plural contable: many",
+      "en": "countable plural: many"
+     }
+    },
+    {
+     "l1": "No tengo mucho tiempo.",
+     "l2": "I don't have much time.",
+     "hint": {
+      "es": "no contable: much",
+      "en": "uncountable: much"
+     }
+    },
+    {
+     "l1": "Ella tiene muchos amigos.",
+     "l2": "She has a lot of friends.",
+     "hint": {
+      "es": "más natural en afirmativa: a lot of",
+      "en": "more natural in statements: a lot of"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I have much books.",
+    "correct": "I have many books.",
+    "why": {
+     "es": "'much' solo va con no contables. Para plurales contables se usa 'many'.",
+     "en": "'much' goes only with uncountable substances. Countable plurals take 'many'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Completa con much o many: 'How ___ people live here?'",
+     "en": "Fill in much or many: 'How ___ people live here?'"
+    },
+    "solution": "many",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_en_nou_003"
+   ],
+   "tags": [
+    "much_many",
+    "quantifiers",
+    "countability"
+   ]
+  },
+  {
+   "id": "gr_a1_en_pro_001",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 10,
+   "title": {
+    "es": "Pronombres: un 'you' para todo, pero sujeto y objeto se separan",
+    "en": "Pronouns: one you for everyone, subject is not object"
+   },
+   "summary": {
+    "es": "El español distingue tú/usted/vosotros y omite sujetos; el inglés usa you y exige sujeto.",
+    "en": "Spanish distinguishes tú/usted/vosotros and drops subjects; English uses you and requires a subject."
+   },
+   "explanation": {
+    "es": "El español distingue tú / usted / vosotros y tiene pronombres de objeto como me, te, lo, la, le. El inglés es más simple en una parte: you sirve para una persona, varias, formal e informal. Pero separa formas de sujeto y objeto: I – me, he – him, she – her, we – us, they – them. Tras preposición siempre va la forma de objeto: 'with me', 'for him'. Además, el inglés casi siempre necesita pronombre sujeto explícito: 'I am tired', no 'Am tired'.",
+    "en": "Spanish distinguishes tú / usted / vosotros and has object pronouns such as me, te, lo, la, le. English is simpler in one respect: you works for one person or several, formally and informally. But it separates subject and object forms: I – me, he – him, she – her, we – us, they – them. After prepositions always use the object form: 'with me', 'for him'. English also almost always needs an explicit subject pronoun: 'I am tired', not 'Am tired'."
+   },
+   "contrast": {
+    "es": "Español: tú/usted/vosotros, pronombres de objeto y sujeto omitido. Inglés: un solo you, pero series I/me y sujeto explícito obligatorio.",
+    "en": "Spanish: tú/usted/vosotros, object pronouns and omitted subject. English: a single you, but I/me sets and an obligatory explicit subject."
+   },
+   "examples": [
+    {
+     "l1": "Él me ve. / Él me da el libro.",
+     "l2": "He sees me. / He gives me the book.",
+     "hint": {
+      "es": "me = me",
+      "en": "me = me"
+     }
+    },
+    {
+     "l1": "¿Vienes con nosotros?",
+     "l2": "Are you coming with us?",
+     "hint": {
+      "es": "forma de objeto tras with",
+      "en": "object form after with"
+     }
+    },
+    {
+     "l1": "¿Cómo está usted?",
+     "l2": "How are you?",
+     "hint": {
+      "es": "sin forma formal separada",
+      "en": "no separate polite form"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "She gave it to I.",
+    "correct": "She gave it to me.",
+    "why": {
+     "es": "Tras preposiciones (to, for, with) siempre se usa me/him/her/us/them.",
+     "en": "After prepositions (to, for, with) always use me/him/her/us/them."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Ella nos ayuda.'",
+     "en": "Translate: 'Ella nos ayuda.'"
+    },
+    "solution": "She helps us.",
+    "accepted": [
+     "She is helping us."
+    ]
+   },
+   "tags": [
+    "personal_pronouns",
+    "object_forms",
+    "politeness"
+   ]
+  },
+  {
+   "id": "gr_a1_en_pro_002",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 20,
+   "title": {
+    "es": "Posesivos: my/mine, sin concordancia con el objeto",
+    "en": "Possessives: my/mine, no agreement with the thing"
+   },
+   "summary": {
+    "es": "El español concuerda mi/mis con el objeto; el inglés my no cambia.",
+    "en": "Spanish mi/mis agrees with the object; English my never changes."
+   },
+   "explanation": {
+    "es": "En español, el posesivo concuerda con el objeto poseído en número: 'mi libro' – 'mis libros'; y nuestro/nuestra también en género. En inglés, la forma depende del poseedor, no del objeto: 'my book' – 'my books', 'my husband', 'my wife', 'my child'. Delante del sustantivo se usa la forma corta (my, your, his, her, its, our, their). Sin sustantivo se usa la forma larga: 'This book is mine.' Cuidado: 'it's' (it is) y 'its' (posesivo) son distintos.",
+    "en": "In Spanish, the possessive agrees with the possessed object in number: 'mi libro' – 'mis libros'; nuestro/nuestra also agrees in gender. In English, the form depends on the owner, not the object: 'my book' – 'my books', 'my husband', 'my wife', 'my child'. Before a noun use the short form (my, your, his, her, its, our, their). Without a noun use the long form: 'This book is mine.' Careful: 'it's' (it is) and 'its' (possessive) are different words."
+   },
+   "contrast": {
+    "es": "Español: mi/mis y nuestro/nuestra concuerdan con el objeto. Inglés: una forma por poseedor; my antes del sustantivo, mine solo; sin concordancia con el objeto.",
+    "en": "Spanish: mi/mis and nuestro/nuestra agree with the object. English: one form per owner; my before a noun, mine alone; no agreement with the object."
+   },
+   "examples": [
+    {
+     "l1": "Esta es mi bolsa.",
+     "l2": "This is my bag.",
+     "hint": {
+      "es": "my antes del sustantivo, sin género",
+      "en": "my before the noun, regardless of gender"
+     }
+    },
+    {
+     "l1": "¿De quién es este libro? – Es suyo.",
+     "l2": "Whose book is this? – It's his.",
+     "hint": {
+      "es": "forma larga sin sustantivo",
+      "en": "long form without a noun"
+     }
+    },
+    {
+     "l1": "Los niños nunca olvidan sus deberes.",
+     "l2": "The children never forget their homework.",
+     "hint": {
+      "es": "su/sus = their aquí (poseedores: los niños)",
+      "en": "Spanish su/sus maps to their here (owners: the children)"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Its mine.",
+    "correct": "It's mine.",
+    "why": {
+     "es": "its = posesivo ('su' de cosa); it's = contracción de it is. Falta el apóstrofo con mucha frecuencia.",
+     "en": "its is the possessive ('su' for things); it's is short for it is. The missing apostrophe is a very common error."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Esta es su mujer (la mujer de Max).'",
+     "en": "Translate: 'Esta es su mujer (la mujer de Max).'"
+    },
+    "solution": "This is his wife.",
+    "accepted": [
+     "That is his wife."
+    ]
+   },
+   "tags": [
+    "possessives",
+    "my_mine",
+    "its_vs_its"
+   ]
+  },
+  {
+   "id": "gr_a1_en_pro_003",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 30,
+   "title": {
+    "es": "this/that, these/those: cercanía y lejanía sin género",
+    "en": "this/that, these/those: near and far without gender"
+   },
+   "summary": {
+    "es": "El español distingue este/esta/estos; el inglés solo cercanía y número.",
+    "en": "Spanish distinguishes este/esta/estos; English only marks near/far and number."
+   },
+   "explanation": {
+    "es": "Con 'this' (cerca) y 'that' (lejos) se señalan cosas individuales: 'this book', 'that car'. Para varias están 'these' (cerca) y 'those' (lejos): 'these books', 'those cars'. A diferencia del español este/esta/estos/estas, no hay forma de género: 'this' sirve para cualquier sustantivo. También pueden usarse solos: 'This is my bag.' – 'That is my bag.' El español tiene además 'aquel/aquella' para lejanía mayor; en A1 inglés basta that/those.",
+    "en": "'This' (near) and 'that' (far) point at single things: 'this book', 'that car'. For several, 'these' (near) and 'those' (far) are used: 'these books', 'those cars'. Unlike Spanish este/esta/estos/estas, there are no gender forms: 'this' works with any noun. They can also stand alone: 'This is my bag.' – 'That is my bag.' Spanish also has 'aquel/aquella' for greater distance; at A1 English, that/those are enough."
+   },
+   "contrast": {
+    "es": "Español: este/esta/estos/estas según género y número; aquel para lejanía. Inglés: this/that solo según cercanía, these/those según cercanía y plural.",
+    "en": "Spanish: este/esta/estos/estas by gender and number; aquel for greater distance. English: this/that mark near/far only, these/those add plural."
+   },
+   "examples": [
+    {
+     "l1": "Este libro es bueno.",
+     "l2": "This book is good.",
+     "hint": {
+      "es": "sin género: this para todos",
+      "en": "no gender: this for all"
+     }
+    },
+    {
+     "l1": "Estos libros son buenos.",
+     "l2": "These books are good.",
+     "hint": {
+      "es": "plural cercano: these",
+      "en": "near plural: these"
+     }
+    },
+    {
+     "l1": "Ese coche es caro.",
+     "l2": "That car is expensive.",
+     "hint": {
+      "es": "lejano: that",
+      "en": "far: that"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "These book is good.",
+    "correct": "This book is good.",
+    "why": {
+     "es": "'these' es plural; con un sustantivo singular se usa 'this'.",
+     "en": "'these' is plural; a single noun takes 'this'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Estas sillas son nuevas.'",
+     "en": "Translate: 'Estas sillas son nuevas.'"
+    },
+    "solution": "These chairs are new.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_en_nou_001"
+   ],
+   "tags": [
+    "demonstratives",
+    "this_that",
+    "pronouns"
+   ]
+  },
+  {
+   "id": "gr_a1_en_adj_001",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 10,
+   "title": {
+    "es": "Adjetivos sin terminaciones – y la diferencia con el adverbio",
+    "en": "Adjectives without endings – and the adverb difference"
+   },
+   "summary": {
+    "es": "El español concuerda el adjetivo; el inglés no cambia, pero usa -ly para adverbios.",
+    "en": "Spanish agrees the adjective; English never changes it, but uses -ly for adverbs."
+   },
+   "explanation": {
+    "es": "En español, el adjetivo concuerda en género y número: 'un coche rápido', 'una mujer rápida', 'unos coches rápidos'. En inglés no cambia: 'a fast car', 'the fast woman', 'with the fast car'. El adjetivo va delante del sustantivo o después de be/seem/look: 'The car is fast.' Para la manera de una acción, el inglés suele usar adverbio en -ly: 'He drives quickly.' El español usa -mente ('conduce rápidamente') o el mismo adjetivo con valor adverbial. Excepción clave: good → well.",
+    "en": "In Spanish, the adjective agrees in gender and number: 'un coche rápido', 'una mujer rápida', 'unos coches rápidos'. In English it never changes: 'a fast car', 'the fast woman', 'with the fast car'. The adjective stands before a noun or after be/seem/look: 'The car is fast.' To describe how an action is done, English normally uses an adverb in -ly: 'He drives quickly.' Spanish uses -mente ('conduce rápidamente') or the same adjective adverbially. Key exception: good becomes well."
+   },
+   "contrast": {
+    "es": "Español: adjetivo con género y número, a menudo detrás del sustantivo; adverbio en -mente. Inglés: adjetivo invariable delante del sustantivo; adverbio en -ly; excepciones good/well, fast/fast, hard/hard.",
+    "en": "Spanish: adjective with gender and number, often after the noun; adverb in -mente. English: invariable adjective before the noun; adverb in -ly; exceptions good/well, fast/fast, hard/hard."
+   },
+   "examples": [
+    {
+     "l1": "un libro interesante",
+     "l2": "an interesting book"
+    },
+    {
+     "l1": "Ella canta bonito.",
+     "l2": "She sings beautifully.",
+     "hint": {
+      "es": "-ly para la manera",
+      "en": "-ly for manner"
+     }
+    },
+    {
+     "l1": "Él conduce bien.",
+     "l2": "He drives well.",
+     "hint": {
+      "es": "good se convierte en well",
+      "en": "good becomes well"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "She sings beautiful.",
+    "correct": "She sings beautifully.",
+    "why": {
+     "es": "Tras un verbo pleno se necesita adverbio. En español 'bonito' puede funcionar así, y ahí está la trampa.",
+     "en": "After a full verb you need the adverb. Spanish 'bonito' can work adverbially, which creates the trap."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Completa: 'He speaks English very ___ (good).'",
+     "en": "Fill in: 'He speaks English very ___ (good).'"
+    },
+    "solution": "well",
+    "accepted": []
+   },
+   "tags": [
+    "adjective_endings",
+    "adverbs",
+    "good_vs_well"
+   ]
+  },
+  {
+   "id": "gr_a1_en_adj_002",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 20,
+   "title": {
+    "es": "Comparación: -er/more y 'the' en el superlativo",
+    "en": "Comparison: -er/more and 'the' for the superlative"
+   },
+   "summary": {
+    "es": "más grande que = bigger than; el más grande = the biggest – con 'the'.",
+    "en": "Spanish 'más grande que' becomes bigger than; 'el más grande' becomes the biggest – with 'the'."
+   },
+   "explanation": {
+    "es": "Para comparar, los adjetivos cortos añaden -er: 'taller than me'; los largos usan more: 'more expensive than'. El superlativo lleva the: 'the tallest', 'the most expensive'. En español se usa 'más ... que' y 'el/la más ...', y el artículo aparece en el superlativo; en inglés 'the' es obligatorio. La comparación usa than = que: 'She is taller than her brother.' Nunca se duplica: 'more taller' no existe. Irregulares: good – better – the best, bad – worse – the worst.",
+    "en": "For comparison, short adjectives add -er: 'taller than me'; longer ones take more: 'more expensive than'. The superlative takes the: 'the tallest', 'the most expensive'. Spanish uses 'más ... que' and 'el/la más ...', and the article appears in the superlative; in English 'the' is compulsory. Comparison uses than = que: 'She is taller than her brother.' Never double up: 'more taller' does not exist. Irregulars: good – better – the best, bad – worse – the worst."
+   },
+   "contrast": {
+    "es": "Español: más ... que, el/la más ...; adjetivo invariable en género? No: concuerda. Inglés: -er/more + than, the + -est/most; sin concordancia de género.",
+    "en": "Spanish: más ... que, el/la más ...; adjective agrees in gender. English: -er/more + than, the + -est/most; no gender agreement."
+   },
+   "examples": [
+    {
+     "l1": "Zúrich es más grande que Berna.",
+     "l2": "Zurich is bigger than Bern.",
+     "hint": {
+      "es": "-er + than",
+      "en": "-er + than"
+     }
+    },
+    {
+     "l1": "Este hotel es más caro.",
+     "l2": "This hotel is more expensive.",
+     "hint": {
+      "es": "adjetivo largo: more",
+      "en": "longer adjective: more"
+     }
+    },
+    {
+     "l1": "Es la montaña más alta.",
+     "l2": "It is the highest mountain.",
+     "hint": {
+      "es": "the en el superlativo",
+      "en": "the with the superlative"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "She is more taller than me.",
+    "correct": "She is taller than me.",
+    "why": {
+     "es": "Solo una marca de comparación: o -er o more, nunca las dos.",
+     "en": "Only one comparison marker: either -er or more, never both."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Él es el más joven de la clase.'",
+     "en": "Translate: 'Él es el más joven de la clase.'"
+    },
+    "solution": "He is the youngest in the class.",
+    "accepted": []
+   },
+   "tags": [
+    "comparatives",
+    "superlatives",
+    "than"
+   ]
+  },
+  {
+   "id": "gr_a1_en_adj_003",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 30,
+   "title": {
+    "es": "Adverbios de frecuencia: always antes del verbo principal",
+    "en": "Adverbs of frequency: always before the main verb"
+   },
+   "summary": {
+    "es": "always, usually, often, sometimes, never van antes del verbo principal, pero después de 'be'.",
+    "en": "always, usually, often, sometimes, never go before the main verb but after 'be'."
+   },
+   "explanation": {
+    "es": "Los adverbios de frecuencia dicen con qué frecuencia ocurre algo: 'always' (siempre), 'usually' (normalmente), 'often' (a menudo), 'sometimes' (a veces), 'never' (nunca). Su posición es fija: antes del verbo principal ('I always drink coffee'), pero después de 'be' ('I am always tired'). En español 'siempre' suele ir después del verbo o al final; en inglés va entre sujeto y verbo. 'never' ya es negativo: añadir 'not' es incorrecto.",
+    "en": "Adverbs of frequency say how often something happens: 'always', 'usually', 'often', 'sometimes', 'never'. Their position is fixed: before the main verb ('I always drink coffee') but after 'be' ('I am always tired'). Spanish 'siempre' usually sits after the verb or at the end; in English the adverb moves between subject and verb. 'never' is already negative – adding 'not' is wrong."
+   },
+   "contrast": {
+    "es": "Español: 'siempre' a menudo después del verbo o al final. Inglés: always/usually/often/sometimes/never entre sujeto y verbo principal, después de 'be'.",
+    "en": "Spanish: 'siempre' often after the verb or at the end. English: always/usually/often/sometimes/never sit between subject and main verb, after 'be'."
+   },
+   "examples": [
+    {
+     "l1": "Siempre bebo café.",
+     "l2": "I always drink coffee.",
+     "hint": {
+      "es": "antes del verbo principal",
+      "en": "before the main verb"
+     }
+    },
+    {
+     "l1": "Siempre estoy cansado.",
+     "l2": "I am always tired.",
+     "hint": {
+      "es": "después de 'be'",
+      "en": "after 'be'"
+     }
+    },
+    {
+     "l1": "Ella nunca llega puntual.",
+     "l2": "She is never on time.",
+     "hint": {
+      "es": "'never' ya es negativo",
+      "en": "'never' is already negative"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I drink always coffee.",
+    "correct": "I always drink coffee.",
+    "why": {
+     "es": "El adverbio de frecuencia va entre sujeto y verbo principal, no después.",
+     "en": "The adverb of frequency sits between subject and main verb, not after it."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Inserta 'often': 'She ___ reads books.'",
+     "en": "Insert 'often': 'She ___ reads books.'"
+    },
+    "solution": "often",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_en_syn_001"
+   ],
+   "tags": [
+    "adverbs_frequency",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_en_prp_001",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 10,
+   "title": {
+    "es": "in / on / at: lugar y tiempo se separan",
+    "en": "in / on / at: place and time are separate systems"
+   },
+   "summary": {
+    "es": "El español usa 'en' para mucho; el inglés separa interior, superficie y punto.",
+    "en": "Spanish often says 'en'; English splits container, surface and point in time."
+   },
+   "explanation": {
+    "es": "Lugar: in para espacios cerrados y áreas ('in the kitchen', 'in Switzerland'), on para superficies ('on the table', 'on the wall'), at para puntos y lugares de encuentro ('at school', 'at the bus stop', 'at home'). Tiempo: at con horas ('at 8 o'clock'), on con días ('on Monday', 'on my birthday'), in con meses, estaciones y años ('in May', 'in winter', 'in 2026'). El español no coincide: 'en la escuela' es 'at school', 'el lunes' es 'on Monday'.",
+    "en": "Place: in for enclosed spaces and areas ('in the kitchen', 'in Switzerland'), on for surfaces ('on the table', 'on the wall'), at for points and meeting points ('at school', 'at the bus stop', 'at home'). Time: at with clock times ('at 8 o'clock'), on with days ('on Monday', 'on my birthday'), in with months, seasons and years ('in May', 'in winter', 'in 2026'). Spanish does not map neatly: 'en la escuela' is 'at school', 'el lunes' is 'on Monday'."
+   },
+   "contrast": {
+    "es": "Español: 'en' cubre lugar y tiempo con matices; 'a' para dirección. Inglés: in = dentro, on = encima, at = en el punto; tres imágenes distintas, también en el tiempo.",
+    "en": "Spanish: 'en' covers place and time with nuances; 'a' for direction. English: in = inside, on = on top, at = at the point; three different pictures, for place and time alike."
+   },
+   "examples": [
+    {
+     "l1": "Estoy en la cocina.",
+     "l2": "I am in the kitchen."
+    },
+    {
+     "l1": "El libro está sobre la mesa.",
+     "l2": "The book is on the table.",
+     "hint": {
+      "es": "superficie: on",
+      "en": "surface: on"
+     }
+    },
+    {
+     "l1": "Nos encontramos a las siete y media.",
+     "l2": "We meet at half past seven.",
+     "hint": {
+      "es": "hora: at",
+      "en": "clock time: at"
+     }
+    },
+    {
+     "l1": "Trabajo en la escuela.",
+     "l2": "I work at school.",
+     "hint": {
+      "es": "punto/institución: at",
+      "en": "point/institution: at"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I get up on 7 o'clock.",
+    "correct": "I get up at 7 o'clock.",
+    "why": {
+     "es": "Las horas siempre llevan at, aunque el español use 'a' o 'en'.",
+     "en": "Clock times always take at, even though Spanish suggests a different preposition."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Completa: 'My birthday is ___ March.'",
+     "en": "Fill in: 'My birthday is ___ March.'"
+    },
+    "solution": "in",
+    "accepted": []
+   },
+   "tags": [
+    "prepositions",
+    "place",
+    "time"
+   ]
+  },
+  {
+   "id": "gr_a1_en_prp_002",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 20,
+   "title": {
+    "es": "Dirección: 'a casa' sin preposición en inglés",
+    "en": "Direction: English 'home' needs no preposition"
+   },
+   "summary": {
+    "es": "El español dice 'voy a casa'; el inglés dice 'I go home', sin 'to'.",
+    "en": "Spanish says 'voy a casa'; English says 'I go home', without 'to'."
+   },
+   "explanation": {
+    "es": "El español usa 'a' para dirección: 'Voy a Zúrich', 'Voy a casa', 'Voy al mercado'. El inglés usa casi siempre to: 'to Zurich', 'to the market', 'to school'. Pero con home la preposición desaparece: 'I go home', 'She comes home at five.' No se dice 'I go to home'.",
+    "en": "Spanish uses 'a' for direction: 'Voy a Zúrich', 'Voy a casa', 'Voy al mercado'. English almost always uses to: 'to Zurich', 'to the market', 'to school'. But with home the preposition disappears: 'I go home', 'She comes home at five.' Do not say 'I go to home'."
+   },
+   "contrast": {
+    "es": "Español: 'a' + destino, también 'a casa'. Inglés: casi siempre to + destino; solo home lleva la dirección en la palabra y no toma 'to'.",
+    "en": "Spanish: 'a' + destination, including 'a casa'. English: mostly to + destination; only home contains the direction in the word itself and takes no 'to'."
+   },
+   "examples": [
+    {
+     "l1": "Conduzco a Zúrich.",
+     "l2": "I drive to Zurich."
+    },
+    {
+     "l1": "¿Vamos al mercado?",
+     "l2": "Shall we go to the market?"
+    },
+    {
+     "l1": "Ahora me voy a casa.",
+     "l2": "I am going home now.",
+     "hint": {
+      "es": "sin 'to' delante de home",
+      "en": "no 'to' before home"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I go to home.",
+    "correct": "I go home.",
+    "why": {
+     "es": "home es un adverbio de dirección en inglés y no necesita 'to'.",
+     "en": "home is a direction adverb in English and does not take 'to'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Ella vuelve a casa a las cinco.'",
+     "en": "Translate: 'Ella vuelve a casa a las cinco.'"
+    },
+    "solution": "She comes home at five.",
+    "accepted": []
+   },
+   "tags": [
+    "prepositions",
+    "direction",
+    "home"
+   ]
+  },
+  {
+   "id": "gr_a1_en_bhv_001",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 10,
+   "title": {
+    "es": "am / is / are: 'be' no se puede omitir",
+    "en": "am / is / are: 'be' is never dropped"
+   },
+   "summary": {
+    "es": "El español omite el sujeto, pero no el verbo; el inglés exige am/is/are en estados.",
+    "en": "Spanish drops the subject, not the verb; English requires am/is/are for states."
+   },
+   "explanation": {
+    "es": "En español se omite el pronombre sujeto ('Estoy cansado'), pero el verbo estar/ser aparece. En inglés el verbo be es obligatorio en estados y descripciones: 'I am tired.', 'The soup is hot.', 'It is cold today.' No existe 'I tired'. La forma depende del sujeto: I am, you/we/they are, he/she/it is. Las contracciones 'I'm', 'you're', 'he's' son normales en el habla.",
+    "en": "Spanish omits the subject pronoun ('Estoy cansado'), but the verb estar/ser appears. In English, be is obligatory in states and descriptions: 'I am tired.', 'The soup is hot.', 'It is cold today.' 'I tired' does not exist. The form follows the subject: I am, you/we/they are, he/she/it is. Contractions 'I'm', 'you're', 'he's' are normal in speech."
+   },
+   "contrast": {
+    "es": "Español: ser/estar con sujeto omitido ('Estoy cansado'). Inglés: be obligatorio y sujeto explícito ('I am tired').",
+    "en": "Spanish: ser/estar with omitted subject ('Estoy cansado'). English: obligatory be and explicit subject ('I am tired')."
+   },
+   "examples": [
+    {
+     "l1": "Soy de Basilea.",
+     "l2": "I am from Basel."
+    },
+    {
+     "l1": "Hoy hace frío.",
+     "l2": "It is cold today.",
+     "hint": {
+      "es": "el tiempo necesita 'it' + is",
+      "en": "weather needs 'it' + is"
+     }
+    },
+    {
+     "l1": "Estamos listos.",
+     "l2": "We are ready.",
+     "hint": {
+      "es": "we lleva are",
+      "en": "we takes are"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I tired today.",
+    "correct": "I am tired today.",
+    "why": {
+     "es": "Sin 'am/are/is' la frase queda incompleta; en español 'Estoy cansado' sí funciona.",
+     "en": "Without 'am/are/is' the sentence is incomplete; Spanish 'Estoy cansado' works."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Completa con la forma correcta: 'She ___ my sister.'",
+     "en": "Fill in the correct form: 'She ___ my sister.'"
+    },
+    "solution": "is",
+    "accepted": []
+   },
+   "exam_focus": {
+    "es": "be es un componente obligatorio en cada examen A1: afirmaciones, preguntas y respuestas cortas.",
+    "en": "be is a compulsory building block in every A1 exam – in statements, questions and short answers."
+   },
+   "tags": [
+    "be",
+    "am_is_are",
+    "states"
+   ]
+  },
+  {
+   "id": "gr_a1_en_bhv_002",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 20,
+   "title": {
+    "es": "tener vs. be: 'Tengo hambre' vs 'I am hungry'",
+    "en": "tener vs. be: Spanish 'tener', English 'be'"
+   },
+   "summary": {
+    "es": "Estados como hambre, sed, miedo o edad: español con tener, inglés con be.",
+    "en": "States like hunger, thirst, fear and age use tener in Spanish and be in English."
+   },
+   "explanation": {
+    "es": "Muchos estados usan 'tener' en español: 'Tengo hambre', 'Tengo sed', 'Tengo miedo', 'Tengo 20 años'. El inglés los forma con be + adjetivo o con be para la edad: 'I am hungry', 'I am thirsty', 'I am scared', 'I am 20.' Have se usa para posesión real: 'I have a car', 'I have a brother and a sister.' En tercera persona: has. En preguntas y negaciones, have puede llevar do: 'Do you have time?' En inglés británico cotidiano también 'Have you got time?'.",
+    "en": "Many states use 'tener' in Spanish: 'Tengo hambre', 'Tengo sed', 'Tengo miedo', 'Tengo 20 años'. English builds these with be + adjective or be for age: 'I am hungry', 'I am thirsty', 'I am scared', 'I am 20.' Have is for real ownership: 'I have a car', 'I have a brother and a sister.' Third person: has. In questions and negatives, have can take do: 'Do you have time?' In everyday British English 'Have you got time?' is also common."
+   },
+   "contrast": {
+    "es": "Español: tengo hambre/sed/miedo/20 años. Inglés: am hungry/thirsty/scared/20 – be en lugar de tener; have solo para posesión y relaciones.",
+    "en": "Spanish: tengo hambre/sed/miedo/20 años. English: am hungry/thirsty/scared/20 – be instead of tener; have only for possessions and relationships."
+   },
+   "examples": [
+    {
+     "l1": "Tengo hambre.",
+     "l2": "I am hungry.",
+     "hint": {
+      "es": "be + adjetivo",
+      "en": "be + adjective"
+     }
+    },
+    {
+     "l1": "Tengo un hermano y una hermana.",
+     "l2": "I have a brother and a sister.",
+     "hint": {
+      "es": "posesión/relación: have",
+      "en": "possession/relationship: have"
+     }
+    },
+    {
+     "l1": "¿Tiene tiempo hoy?",
+     "l2": "Does she have time today?",
+     "hint": {
+      "es": "pregunta con do",
+      "en": "question with do"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I have hungry.",
+    "correct": "I am hungry.",
+    "why": {
+     "es": "'tener' + estado se convierte en inglés en be + adjetivo: am hungry, am thirsty, am scared.",
+     "en": "Spanish 'tener' + state maps to be + adjective in English: am hungry, am thirsty, am scared."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: '¿Tienes sed?'",
+     "en": "Translate: '¿Tienes sed?'"
+    },
+    "solution": "Are you thirsty?",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_en_bhv_001"
+   ],
+   "tags": [
+    "have",
+    "states",
+    "be_vs_have"
+   ]
+  },
+  {
+   "id": "gr_a1_en_bhv_003",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 30,
+   "title": {
+    "es": "have got: posesión en el inglés británico cotidiano",
+    "en": "have got: everyday British possession"
+   },
+   "summary": {
+    "es": "'I've got a car' es más habitual en en-GB que 'I have a car'.",
+    "en": "'I've got a car' is more common in everyday en-GB than 'I have a car'."
+   },
+   "explanation": {
+    "es": "En inglés británico, 'have got' expresa posesión y relaciones: 'I've got a car.', 'She's got two brothers.' La contracción de have + got es estándar en el habla. Preguntas y negaciones se forman sin do: 'Have you got a car?' – 'No, I haven't got a car.' En pasado y en inglés americano domina have sin got: 'I had a car.' – 'I have a car.' Para estados como hambre no se usa have got: 'I am hungry', no 'I've got hungry'.",
+    "en": "In British English, 'have got' expresses possession and relationships: 'I've got a car.', 'She's got two brothers.' The contraction of 'have' + 'got' is standard in speech. Questions and negatives are formed without 'do': 'Have you got a car?' – 'No, I haven't got a car.' In the past and in American English, plain 'have' dominates: 'I had a car.' – 'I have a car.' 'have got' does not work for states like hunger: 'I am hungry', not 'I've got hungry'."
+   },
+   "contrast": {
+    "es": "Español: 'Tengo un coche' con tener. Inglés (en-GB): 'I've got a car' en el día a día, 'I have a car' más neutro; pregunta sin do: 'Have you got...?'",
+    "en": "Spanish: 'Tengo un coche' with tener. English (en-GB): 'I've got a car' in everyday use, 'I have a car' more neutral; question without do: 'Have you got...?'"
+   },
+   "examples": [
+    {
+     "l1": "Tengo un coche.",
+     "l2": "I've got a car.",
+     "hint": {
+      "es": "en-GB cotidiano",
+      "en": "everyday en-GB"
+     }
+    },
+    {
+     "l1": "¿Tienes hermanos?",
+     "l2": "Have you got any brothers or sisters?",
+     "hint": {
+      "es": "pregunta sin do",
+      "en": "question without do"
+     }
+    },
+    {
+     "l1": "Ella no tiene tiempo.",
+     "l2": "She hasn't got any time.",
+     "hint": {
+      "es": "negación con hasn't got",
+      "en": "negative with hasn't got"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Do you have got a car?",
+    "correct": "Have you got a car?",
+    "why": {
+     "es": "'have got' forma preguntas por inversión, no con 'do'.",
+     "en": "'have got' forms questions by inversion, not with 'do'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Tengo un hermano.'",
+     "en": "Translate: 'Tengo un hermano.'"
+    },
+    "solution": "I've got a brother.",
+    "accepted": [
+     "I have got a brother.",
+     "I have a brother."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_en_bhv_002"
+   ],
+   "exam_focus": {
+    "es": "Los exámenes en-GB (telc, LanguageCert) aceptan 'have got' y 'have' por igual; se espera la forma de pregunta sin 'do'.",
+    "en": "en-GB exams (telc, LanguageCert) accept 'have got' and 'have' alike; the question form without 'do' is expected."
+   },
+   "tags": [
+    "have_got",
+    "possession",
+    "en_gb"
+   ]
+  },
+  {
+   "id": "gr_a1_en_mdl_001",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 10,
+   "title": {
+    "es": "Verbos modales: sin 'to', sin terminaciones, posición distinta",
+    "en": "Modal verbs: no 'to', no endings – and a different position"
+   },
+   "summary": {
+    "es": "can + forma base sin 'to', igual para todas las personas.",
+    "en": "can + base form, no 'to' and no change of ending for he/she/it."
+   },
+   "explanation": {
+    "es": "El español combina modal + infinitivo: 'Puedo cocinar bien hoy', 'Ella puede conducir'. El inglés coloca la forma base directamente detrás del modal: 'I can cook well today.' Nunca hay 'to' entre modal y verbo: 'I can swim', no 'I can to swim'. Los modales no llevan terminaciones: 'She can drive', no 'She cans drive'. La forma es igual para todas las personas.",
+    "en": "Spanish combines modal + infinitive: 'Puedo cocinar bien hoy', 'Ella puede conducir'. English puts the base form right after the modal: 'I can cook well today.' There is never a 'to' between the two: 'I can swim', not 'I can to swim'. Modals take no endings: 'She can drive', not 'She cans drive'. The form stays the same for every person."
+   },
+   "contrast": {
+    "es": "Español: poder/deber + infinitivo con terminaciones personales. Inglés: modal + forma base directamente detrás, sin 'to' y sin terminaciones.",
+    "en": "Spanish: poder/deber + infinitive with personal endings. English: modal + base form right after, with no 'to' and no personal endings."
+   },
+   "examples": [
+    {
+     "l1": "Puedo nadar.",
+     "l2": "I can swim."
+    },
+    {
+     "l1": "Ella sabe cocinar muy bien.",
+     "l2": "She can cook very well.",
+     "hint": {
+      "es": "can no lleva -s",
+      "en": "can takes no -s"
+     }
+    },
+    {
+     "l1": "¿Tienes que levantarte temprano mañana?",
+     "l2": "Do you have to get up early tomorrow?",
+     "hint": {
+      "es": "must es raro en preguntas; have to es la opción cotidiana",
+      "en": "must is rare in questions; have to is the everyday choice"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I can to swim.",
+    "correct": "I can swim.",
+    "why": {
+     "es": "Tras can/must/should va la forma base sin 'to'.",
+     "en": "can/must/should are followed by the bare base form, without 'to'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Él puede correr muy rápido.'",
+     "en": "Translate: 'Él puede correr muy rápido.'"
+    },
+    "solution": "He can run very fast.",
+    "accepted": []
+   },
+   "tags": [
+    "modal_verbs",
+    "can",
+    "bare_infinitive"
+   ]
+  },
+  {
+   "id": "gr_a1_en_mdl_002",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 20,
+   "title": {
+    "es": "must not no es 'no tener que' – prohibición vs. libertad",
+    "en": "must not is not 'no tener que' – prohibition vs. freedom"
+   },
+   "summary": {
+    "es": "must not = prohibido; don't have to = no es necesario. Dos significados distintos.",
+    "en": "must not forbids, don't have to frees – two very different meanings."
+   },
+   "explanation": {
+    "es": "En español, 'no tienes que venir' puede significar 'no es necesario'. El inglés separa dos mensajes: must not / mustn't significa prohibido ('You mustn't smoke here' = ¡prohibido!). La falta de necesidad se dice don't have to: 'You don't have to come' = puedes, pero no hace falta. Para reglas y prohibiciones se usa mustn't; para quitar obligación, don't have to.",
+    "en": "In Spanish, 'no tienes que venir' can mean 'it is not necessary'. English separates two messages: must not / mustn't means forbidden ('You mustn't smoke here'!). The absence of necessity is don't have to: 'You don't have to come' = you may, but you need not. Rules and bans take mustn't; reassurance takes don't have to."
+   },
+   "contrast": {
+    "es": "Español: 'no tienes que' = no es necesario; 'no debes' = prohibición. Inglés: mustn't = prohibido, don't have to = no es necesario. Negar must cambia el significado a prohibición.",
+    "en": "Spanish: 'no tienes que' = not necessary; 'no debes' = prohibition. English: mustn't = forbidden, don't have to = not necessary. Negating must shifts the meaning into prohibition."
+   },
+   "examples": [
+    {
+     "l1": "No puedes aparcar aquí.",
+     "l2": "You mustn't park here.",
+     "hint": {
+      "es": "prohibición: mustn't",
+      "en": "prohibition: mustn't"
+     }
+    },
+    {
+     "l1": "No tienes que pagar, es gratis.",
+     "l2": "You don't have to pay, it's free.",
+     "hint": {
+      "es": "sin necesidad: don't have to",
+      "en": "no necessity: don't have to"
+     }
+    },
+    {
+     "l1": "Tengo que levantarme temprano hoy.",
+     "l2": "I have to get up early today.",
+     "hint": {
+      "es": "uso cotidiano: have to",
+      "en": "everyday usage: have to"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "You mustn't come if you are busy.",
+    "correct": "You don't have to come if you are busy.",
+    "why": {
+     "es": "mustn't suena a prohibición. Para 'no es necesario' se usa don't have to.",
+     "en": "mustn't sounds like a ban. For 'not necessary', use don't have to."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Aquí no puedes hacer fotos.'",
+     "en": "Translate: 'Aquí no puedes hacer fotos.'"
+    },
+    "solution": "You mustn't take photos here.",
+    "accepted": [
+     "You can't take photos here."
+    ]
+   },
+   "tags": [
+    "must_not",
+    "have_to",
+    "modals"
+   ]
+  }
+ ]
+}

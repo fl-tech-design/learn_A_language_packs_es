@@ -1,0 +1,2095 @@
+{
+ "schema_version": "2.0.0",
+ "content_version": "0.1.0",
+ "generated": "2026-12-19",
+ "framework": "CEFR",
+ "direction": {
+  "l1": "es",
+  "l2": "de"
+ },
+ "ui_languages": [
+  "es"
+ ],
+ "l1_variant": "es-ES",
+ "l2_variant": "de-DE",
+ "content_status": "draft",
+ "review": {
+  "status": "draft",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "sources": [
+   "CEFR A1 descriptors",
+   "Goethe-Zertifikat A1: Start Deutsch 1",
+   "telc Deutsch A1",
+   "ÖSD A1"
+  ]
+ },
+ "field_docs": {
+  "id": "stabil, eindeutig, nie wiederverwenden. Empfehlung: L2-Präfix, z. B. gr_a1_de_syn_001 (Fortschritts-Schlüssel)",
+  "level": "CEFR-Stufe, z. B. A1",
+  "category": "ID einer Kategorie aus categories",
+  "order": "Sortierung innerhalb der Kategorie, in 10er-Schritten",
+  "title": "UI-Titel, keyed by ui_languages",
+  "summary": "Ein Satz für die Listenansicht, keyed by ui_languages",
+  "explanation": "Ausführliche Erklärung, keyed by ui_languages",
+  "contrast": "Kernunterschied L1 - L2, keyed by ui_languages",
+  "examples": "Liste aus {l1, l2, hint?}; hint keyed by ui_languages",
+  "pitfall": "{wrong, correct, why}; wrong/correct in L2, why keyed by ui_languages",
+  "quick_check": "{task (ui_languages), solution (L2), accepted (L2, optional)}",
+  "prerequisites": "optional, IDs von Blöcken, die vorher gelesen sein sollten",
+  "exam_focus": "optional, Prüfungshinweis, keyed by ui_languages",
+  "tags": "freie Schlagworte für Filter/Suche"
+ },
+ "levels": [
+  "A1"
+ ],
+ "levels_info": [
+  {
+   "level": "A1",
+   "title": {
+    "es": "Primeros pasos",
+    "de": "Erste Schritte"
+   },
+   "can_do": {
+    "es": "Comprender y formar frases sencillas sobre uno mismo y la vida cotidiana.",
+    "de": "Einfache Sätze über sich und den Alltag bilden und verstehen."
+   },
+   "exams": [
+    "Goethe-Zertifikat A1: Start Deutsch 1",
+    "telc Deutsch A1",
+    "ÖSD A1"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": "sentence_structure",
+   "order": 1,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Estructura de la frase y orden de palabras",
+    "de": "Satzbau und Wortstellung"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "verbs_tenses",
+   "order": 2,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Verbos y tiempos",
+    "de": "Verben und Zeiten"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "be_and_have",
+   "order": 3,
+   "scope": "de",
+   "parent": "verbs_tenses",
+   "title": {
+    "es": "sein y haben",
+    "de": "sein und haben"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "modal_verbs",
+   "order": 4,
+   "scope": "de",
+   "parent": "verbs_tenses",
+   "title": {
+    "es": "Verbos modales",
+    "de": "Modalverben"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "questions_negation",
+   "order": 5,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Preguntas y negación",
+    "de": "Fragen und Verneinung"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "nouns_articles",
+   "order": 6,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Sustantivos y artículos",
+    "de": "Nomen und Artikel"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "determiners_quantifiers",
+   "order": 7,
+   "scope": "shared",
+   "parent": "nouns_articles",
+   "title": {
+    "es": "Determinantes y cuantificadores",
+    "de": "Begleiter und Mengenwörter"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "pronouns",
+   "order": 8,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Pronombres",
+    "de": "Pronomen"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "adjectives_adverbs",
+   "order": 9,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Adjetivos, adverbios y comparación",
+    "de": "Adjektive, Adverbien, Steigerung"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "prepositions",
+   "order": 10,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Preposiciones",
+    "de": "Präpositionen"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "conjunctions",
+   "order": 11,
+   "scope": "shared",
+   "parent": "sentence_structure",
+   "title": {
+    "es": "Conjunciones",
+    "de": "Konjunktionen"
+   },
+   "levels": [
+    "A1"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "gr_a1_de_syn_001",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 10,
+   "title": {
+    "es": "Orden fijo: sujeto - verbo - objeto y verbo en segunda posición",
+    "de": "Feste Wortstellung: Subjekt - Verb - Objekt und Verb an zweiter Stelle"
+   },
+   "summary": {
+    "es": "El alemán exige sujeto explícito y verbo en segunda posición; el español omite sujetos y tiene más libertad.",
+    "de": "Deutsch verlangt ein explizites Subjekt und das Verb an zweiter Stelle; Spanisch lässt das Subjekt oft weg."
+   },
+   "explanation": {
+    "es": "En español el sujeto suele omitirse y el orden es flexible: 'Hoy aprendo alemán' o 'Aprendo alemán hoy'. En alemán, la frase principal tiene el verbo conjugado en segunda posición. Si algo distinto del sujeto ocupa la primera posición, el sujeto pasa detrás del verbo: 'Heute lerne ich Deutsch.' El sujeto no puede faltar: 'Ich lerne Deutsch', no 'Lerne Deutsch' en una afirmación normal. Además, el alemán forma una especie de paréntesis verbal con haben/sein + participio: 'Ich habe das Buch gelesen.'",
+    "de": "Im Spanischen wird das Subjekt oft weggelassen und die Wortstellung ist flexibel: 'Hoy aprendo alemán' oder 'Aprendo alemán hoy'. Im Deutschen steht das konjugierte Verb im Hauptsatz an zweiter Stelle. Steht etwas anderes als das Subjekt vorn, rückt das Subjekt hinter das Verb: 'Heute lerne ich Deutsch.' Das Subjekt darf nicht fehlen: 'Ich lerne Deutsch', nicht 'Lerne Deutsch' als normale Aussage. Außerdem bildet Deutsch eine Verbklammer mit haben/sein + Partizip: 'Ich habe das Buch gelesen.'"
+   },
+   "contrast": {
+    "es": "Español: sujeto frecuentemente omitido, orden flexible. Alemán: sujeto explícito, verbo conjugado en segunda posición, inversión tras elemento inicial y paréntesis verbal.",
+    "de": "Spanisch: Subjekt oft weggelassen, flexible Wortstellung. Deutsch: explizites Subjekt, konjugiertes Verb an zweiter Stelle, Inversion nach Voranstellung und Verbklammer."
+   },
+   "examples": [
+    {
+     "l1": "Yo aprendo alemán todos los días.",
+     "l2": "Ich lerne jeden Tag Deutsch.",
+     "hint": {
+      "es": "sujeto explícito en alemán",
+      "de": "explizites Subjekt im Deutschen"
+     }
+    },
+    {
+     "l1": "Todos los días aprendo alemán.",
+     "l2": "Jeden Tag lerne ich Deutsch.",
+     "hint": {
+      "es": "inversión: verbo antes del sujeto",
+      "de": "Inversion: Verb vor dem Subjekt"
+     }
+    },
+    {
+     "l1": "He leído el libro.",
+     "l2": "Ich habe das Buch gelesen.",
+     "hint": {
+      "es": "paréntesis verbal haben + participio",
+      "de": "Verbklammer haben + Partizip"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Heute ich lerne Deutsch.",
+    "correct": "Heute lerne ich Deutsch.",
+    "why": {
+     "es": "Si la frase empieza con una expresión de tiempo, el verbo conjugado va en segunda posición y el sujeto detrás.",
+     "de": "Wenn die Aussage mit einer Zeitangabe beginnt, steht das konjugierte Verb an zweiter Stelle und das Subjekt dahinter."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce como hábito: 'Todos los días cocino sopa.'",
+     "de": "Übersetze als Gewohnheit: 'Todos los días cocino sopa.'"
+    },
+    "solution": "Jeden Tag koche ich Suppe.",
+    "accepted": [
+     "Ich koche jeden Tag Suppe."
+    ]
+   },
+   "exam_focus": {
+    "es": "La posición del verbo y la inversión se practican mucho en exámenes A1 de alemán.",
+    "de": "Verbstellung und Inversion werden in A1-Prüfungen Deutsch häufig geübt."
+   },
+   "tags": [
+    "word_order",
+    "svo",
+    "verb_second",
+    "verb_bracket"
+   ]
+  },
+  {
+   "id": "gr_a1_de_syn_002",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 20,
+   "title": {
+    "es": "es gibt frente a hay",
+    "de": "es gibt statt hay"
+   },
+   "summary": {
+    "es": "Donde el español dice 'hay', el alemán usa 'es gibt' + acusativo.",
+    "de": "Wo Spanisch 'hay' sagt, verwendet Deutsch 'es gibt' + Akkusativ."
+   },
+   "explanation": {
+    "es": "El español usa 'hay' para expresar existencia, sin cambiar de forma: 'Hay un parque', 'Hay dos baños'. El alemán usa 'es gibt' y el verbo 'gibt' no cambia: 'Es gibt einen Park', 'Es gibt zwei Bäder'. El sustantivo que sigue va en acusativo: 'einen Supermarkt', 'ein Café', 'eine Apotheke'. En preguntas se invierte: 'Gibt es hier ein Café?'",
+    "de": "Spanisch verwendet 'hay' für Existenz, ohne Formveränderung: 'Hay un parque', 'Hay dos baños'. Deutsch verwendet 'es gibt', und 'gibt' bleibt unverändert: 'Es gibt einen Park', 'Es gibt zwei Bäder'. Das folgende Nomen steht im Akkusativ: 'einen Supermarkt', 'ein Café', 'eine Apotheke'. In Fragen wird invertiert: 'Gibt es hier ein Café?'"
+   },
+   "contrast": {
+    "es": "Español: hay + sustantivo sin caso. Alemán: es gibt + acusativo; el verbo gibt es siempre igual.",
+    "de": "Spanisch: hay + Nomen ohne Kasus. Deutsch: es gibt + Akkusativ; die Form gibt bleibt immer gleich."
+   },
+   "examples": [
+    {
+     "l1": "Hay un supermercado cerca.",
+     "l2": "Es gibt einen Supermarkt in der Nähe.",
+     "hint": {
+      "es": "acusativo masculino: einen",
+      "de": "Akkusativ maskulin: einen"
+     }
+    },
+    {
+     "l1": "¿Hay un café aquí?",
+     "l2": "Gibt es hier ein Café?",
+     "hint": {
+      "es": "pregunta: gibt al principio",
+      "de": "Frage: gibt am Satzanfang"
+     }
+    },
+    {
+     "l1": "Hay dos baños en la casa.",
+     "l2": "Es gibt zwei Bäder im Haus.",
+     "hint": {
+      "es": "plural: Bäder",
+      "de": "Plural: Bäder"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Es gibt ein Supermarkt in der Nähe.",
+    "correct": "Es gibt einen Supermarkt in der Nähe.",
+    "why": {
+     "es": "Después de 'es gibt' el sustantivo masculino va en acusativo: einen Supermarkt.",
+     "de": "Nach 'es gibt' steht das maskuline Nomen im Akkusativ: einen Supermarkt."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: '¿Hay una farmacia aquí?'",
+     "de": "Übersetze: '¿Hay una farmacia aquí?'"
+    },
+    "solution": "Gibt es hier eine Apotheke?",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_syn_001"
+   ],
+   "tags": [
+    "es_gibt",
+    "existential",
+    "word_order",
+    "accusative"
+   ]
+  },
+  {
+   "id": "gr_a1_de_syn_003",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 30,
+   "title": {
+    "es": "Imperativo: verbo al principio, sin sujeto",
+    "de": "Imperativ: Verb vorne, kein Subjekt"
+   },
+   "summary": {
+    "es": "El imperativo alemán empieza por el verbo, sin pronombre; la forma de cortesía usa 'Sie'.",
+    "de": "Der deutsche Imperativ beginnt mit dem Verb, ohne Pronomen; die Höflichkeitsform nutzt 'Sie'."
+   },
+   "explanation": {
+    "es": "El imperativo alemán va sin sujeto en la forma afirmativa: 'Öffne die Tür!' o 'Mach die Tür auf!' Los verbos separables dejan la partícula al final: 'Mach ... auf'. La forma de cortesía usa 'Sie' y el verbo en infinitivo: 'Machen Sie die Tür auf!' La cortesía se expresa con 'bitte': 'Bitte öffne die Tür.' La negación se forma con 'nicht' o 'kein': 'Öffne das Fenster nicht!'",
+    "de": "Der bejahte Imperativ steht ohne Subjekt: 'Öffne die Tür!' oder 'Mach die Tür auf!' Trennbare Verben lassen die Partikel am Ende: 'Mach ... auf'. Die Höflichkeitsform nutzt 'Sie' und die Infinitivform: 'Machen Sie die Tür auf!' Höflichkeit kommt über 'bitte': 'Bitte öffne die Tür.' Die Verneinung steht mit 'nicht' oder 'kein': 'Öffne das Fenster nicht!'"
+   },
+   "contrast": {
+    "es": "Español: imperativo con formas propias y sin sujeto. Alemán: verbo al principio, sin sujeto en la forma afirmativa; partículas separables al final; cortesía con Sie + bitte.",
+    "de": "Spanisch: Imperativ mit eigenen Formen und ohne Subjekt. Deutsch: Verb zuerst, kein Subjekt im bejahten Imperativ; trennbare Partikeln am Ende; Höflichkeit mit Sie + bitte."
+   },
+   "examples": [
+    {
+     "l1": "Abre la puerta.",
+     "l2": "Öffne die Tür!",
+     "hint": {
+      "es": "verbo al principio, sin sujeto",
+      "de": "Verb zuerst, kein Subjekt"
+     }
+    },
+    {
+     "l1": "Por favor, siéntese.",
+     "l2": "Bitte setzen Sie sich.",
+     "hint": {
+      "es": "cortesía con Sie",
+      "de": "Höflichkeitsform mit Sie"
+     }
+    },
+    {
+     "l1": "No abras la ventana.",
+     "l2": "Öffne das Fenster nicht!",
+     "hint": {
+      "es": "negación con nicht",
+      "de": "Verneinung mit nicht"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Du öffne die Tür!",
+    "correct": "Öffne die Tür!",
+    "why": {
+     "es": "En el imperativo afirmativo alemán no se usa el pronombre 'du'. El sujeto se omite.",
+     "de": "Im bejahten deutschen Imperativ steht kein 'du'. Das Subjekt wird weggelassen."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Cierra la puerta, por favor.'",
+     "de": "Übersetze: 'Cierra la puerta, por favor.'"
+    },
+    "solution": "Schließ die Tür, bitte.",
+    "accepted": [
+     "Bitte schließ die Tür."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_de_syn_001"
+   ],
+   "tags": [
+    "imperative",
+    "word_order",
+    "politeness"
+   ]
+  },
+  {
+   "id": "gr_a1_de_syn_004",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 10,
+   "title": {
+    "es": "und, aber, oder, weil: weil manda el verbo al final",
+    "de": "und, aber, oder, weil: weil schickt das Verb ans Ende"
+   },
+   "summary": {
+    "es": "El español 'porque' mantiene el orden normal; el alemán 'weil' pone el verbo al final.",
+    "de": "Spanisch 'porque' behält die normale Wortstellung; Deutsch 'weil' stellt das Verb ans Ende."
+   },
+   "explanation": {
+    "es": "Las conjunciones 'und' (y), 'aber' (pero) y 'oder' (o) unen palabras o frases sin cambiar el orden. Con 'weil' (porque) ocurre lo importante: el verbo conjugado va al final de la subordinada. Español: 'Aprendo alemán porque lo necesito.' Alemán: 'Ich lerne Deutsch, weil ich es brauche.' El orden 'weil ich brauche es' es incorrecto.",
+    "de": "Die Konjunktionen 'und' (y), 'aber' (pero) und 'oder' (o) verbinden Wörter oder Hauptsätze ohne Wortstellungsänderung. Bei 'weil' (porque) ist der Unterschied wichtig: Das konjugierte Verb steht am Ende des Nebensatzes. Spanisch: 'Aprendo alemán porque lo necesito.' Deutsch: 'Ich lerne Deutsch, weil ich es brauche.' Die Reihenfolge 'weil ich brauche es' ist falsch."
+   },
+   "contrast": {
+    "es": "Español: porque + orden normal. Alemán: weil + verbo conjugado al final.",
+    "de": "Spanisch: porque + normale Wortstellung. Deutsch: weil + konjugiertes Verb am Ende."
+   },
+   "examples": [
+    {
+     "l1": "Me gusta el té y el café.",
+     "l2": "Ich mag Tee und Kaffee."
+    },
+    {
+     "l1": "Estoy cansado pero feliz.",
+     "l2": "Ich bin müde, aber glücklich."
+    },
+    {
+     "l1": "Aprendo alemán porque lo necesito.",
+     "l2": "Ich lerne Deutsch, weil ich es brauche.",
+     "hint": {
+      "es": "verbo al final después de weil",
+      "de": "Verb am Ende nach weil"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich lerne Deutsch, weil ich brauche es.",
+    "correct": "Ich lerne Deutsch, weil ich es brauche.",
+    "why": {
+     "es": "Después de 'weil' el verbo conjugado va al final de la subordinada.",
+     "de": "Nach 'weil' steht das konjugierte Verb am Ende des Nebensatzes."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Me quedo en casa porque llueve.'",
+     "de": "Übersetze: 'Me quedo en casa porque llueve.'"
+    },
+    "solution": "Ich bleibe zu Hause, weil es regnet.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_syn_001"
+   ],
+   "tags": [
+    "conjunctions",
+    "weil",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_de_vrb_001",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 10,
+   "title": {
+    "es": "Presente: hábitos y hechos, sin progresivo",
+    "de": "Präsens: Gewohnheiten und Fakten, ohne Verlaufsform"
+   },
+   "summary": {
+    "es": "El presente alemán cubre hábitos y acciones en curso; no existe 'estar + gerundio'.",
+    "de": "Das deutsche Präsens deckt Gewohnheiten und laufende Handlungen ab; es gibt keine Verlaufsform."
+   },
+   "explanation": {
+    "es": "El español distingue 'trabajo' y 'estoy trabajando'. El alemán usa el presente para ambas ideas: 'Ich arbeite' puede ser 'trabajo' o 'estoy trabajando'. Para 'ahora mismo' se añade 'gerade' o 'jetzt': 'Ich arbeite gerade.' La conjugación alemana tiene terminaciones propias: ich arbeite, du arbeitest, er/sie/es arbeitet, wir arbeiten, ihr arbeitet, sie/Sie arbeiten. No hay una -s de tercera persona como en inglés.",
+    "de": "Spanisch unterscheidet 'trabajo' und 'estoy trabajando'. Deutsch verwendet das Präsens für beides: 'Ich arbeite' kann 'trabajo' oder 'estoy trabajando' bedeuten. Für 'gerade jetzt' ergänzt man 'gerade' oder 'jetzt': 'Ich arbeite gerade.' Die deutsche Konjugation hat eigene Endungen: ich arbeite, du arbeitest, er/sie/es arbeitet, wir arbeiten, ihr arbeitet, sie/Sie arbeiten. Es gibt kein englishes -s in der dritten Person."
+   },
+   "contrast": {
+    "es": "Español: presente simple y estar + gerundio. Alemán: solo presente; 'gerade' marca lo que pasa ahora.",
+    "de": "Spanisch: einfaches Präsens und estar + Gerundio. Deutsch: nur Präsens; 'gerade' markiert, was jetzt passiert."
+   },
+   "examples": [
+    {
+     "l1": "Bebo café cada mañana.",
+     "l2": "Ich trinke jeden Morgen Kaffee."
+    },
+    {
+     "l1": "Ella bebe té cada mañana.",
+     "l2": "Sie trinkt jeden Morgen Tee.",
+     "hint": {
+      "es": "tercera persona: -t",
+      "de": "dritte Person: -t"
+     }
+    },
+    {
+     "l1": "El agua hierve a 100 grados.",
+     "l2": "Wasser kocht bei 100 Grad."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Er arbeite jeden Tag.",
+    "correct": "Er arbeitet jeden Tag.",
+    "why": {
+     "es": "La tercera persona singular del presente alemán lleva -t: er arbeitet.",
+     "de": "Die dritte Person Singular Präsens endet auf -t: er arbeitet."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Completa: 'Mi hermano ___ (jugar) al fútbol los domingos.'",
+     "de": "Ergänze: 'Mein Bruder ___ (spielen) sonntags Fußball.'"
+    },
+    "solution": "spielt",
+    "accepted": []
+   },
+   "exam_focus": {
+    "es": "La conjugación regular del presente es un contenido central de los exámenes A1 de alemán.",
+    "de": "Die regelmäßige Präsenskonjugation ist ein Kerninhalt der A1-Prüfungen Deutsch."
+   },
+   "tags": [
+    "present",
+    "conjugation",
+    "habits"
+   ]
+  },
+  {
+   "id": "gr_a1_de_vrb_002",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 20,
+   "title": {
+    "es": "Presente + gerade: no hay estar + gerundio",
+    "de": "Präsens + gerade: kein estar + Gerundio"
+   },
+   "summary": {
+    "es": "Para 'estoy trabajando' el alemán dice 'ich arbeite gerade', no una forma progresiva.",
+    "de": "Für 'estoy trabajando' sagt Deutsch 'ich arbeite gerade', keine Verlaufsform."
+   },
+   "explanation": {
+    "es": "El español usa 'estar + gerundio' para lo que ocurre ahora: 'Estoy trabajando'. El alemán no tiene esta construcción en A1. Usa el presente y añade 'gerade', 'jetzt' o 'im Moment': 'Ich arbeite gerade.' Pregunta: 'Was machst du gerade?' = '¿Qué estás haciendo?' Verbos como 'mögen' no necesitan progresivo: 'Ich mag Kaffee.'",
+    "de": "Spanisch nutzt 'estar + Gerundio' für das, was jetzt passiert: 'Estoy trabajando'. Deutsch hat diese Konstruktion in A1 nicht. Es verwendet das Präsens und ergänzt 'gerade', 'jetzt' oder 'im Moment': 'Ich arbeite gerade.' Frage: 'Was machst du gerade?' = '¿Qué estás haciendo?' Verben wie 'mögen' brauchen keine Verlaufsform: 'Ich mag Kaffee.'"
+   },
+   "contrast": {
+    "es": "Español: estar + gerundio para acciones en curso. Alemán: presente + gerade/jetzt; no hay forma progresiva.",
+    "de": "Spanisch: estar + Gerundio für laufende Handlungen. Deutsch: Präsens + gerade/jetzt; keine Verlaufsform."
+   },
+   "examples": [
+    {
+     "l1": "Estoy trabajando ahora.",
+     "l2": "Ich arbeite gerade.",
+     "hint": {
+      "es": "gerade para 'ahora mismo'",
+      "de": "gerade für 'jetzt gerade'"
+     }
+    },
+    {
+     "l1": "¿Qué estás haciendo?",
+     "l2": "Was machst du gerade?",
+     "hint": {
+      "es": "pregunta con W-Wort",
+      "de": "Frage mit W-Wort"
+     }
+    },
+    {
+     "l1": "Me gusta el café.",
+     "l2": "Ich mag Kaffee.",
+     "hint": {
+      "es": "mag no necesita progresivo",
+      "de": "mag braucht keine Verlaufsform"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich bin arbeiten.",
+    "correct": "Ich arbeite gerade.",
+    "why": {
+     "es": "El alemán estándar no forma el progresivo con 'sein + infinitivo'. Usa el presente con 'gerade'.",
+     "de": "Das Standarddeutsche bildet keine Verlaufsform mit 'sein + Infinitiv'. Es nutzt das Präsens mit 'gerade'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Ella está durmiendo ahora.'",
+     "de": "Übersetze: 'Ella está durmiendo ahora.'"
+    },
+    "solution": "Sie schläft gerade.",
+    "accepted": [
+     "Sie schläft jetzt."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_de_vrb_001"
+   ],
+   "tags": [
+    "present",
+    "gerade",
+    "no_progressive"
+   ]
+  },
+  {
+   "id": "gr_a1_de_vrb_004",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 30,
+   "title": {
+    "es": "möchte: pedir con cortesía",
+    "de": "möchte: höflich bitten und wünschen"
+   },
+   "summary": {
+    "es": "'Me gustaría' o 'quiero' con cortesía se expresa en alemán con 'ich möchte'.",
+    "de": "'Me gustaría' oder höfliches 'quiero' heißt auf Deutsch 'ich möchte'."
+   },
+   "explanation": {
+    "es": "Para deseos y peticiones corteses, el alemán usa 'möchte', forma del subjuntivo II de 'mögen'. Es más suave que 'will' o 'quiero'. Con un sustantivo: 'Ich möchte einen Kaffee.' Con un verbo: 'Ich möchte nach Hause gehen.' En pregunta: 'Möchten Sie Tee?' La respuesta cortés es 'Ja, bitte.'",
+    "de": "Für Wünsche und höfliche Bitten verwendet Deutsch 'möchte', den Konjunktiv II von 'mögen'. Es klingt weicher als 'will'. Mit Nomen: 'Ich möchte einen Kaffee.' Mit Verb: 'Ich möchte nach Hause gehen.' In der Frage: 'Möchten Sie Tee?' Die höfliche Antwort ist 'Ja, bitte.'"
+   },
+   "contrast": {
+    "es": "Español: 'me gustaría' / 'quiero' + sustantivo o infinitivo. Alemán: 'ich möchte' + sustantivo en acusativo o infinitivo sin 'zu'.",
+    "de": "Spanisch: 'me gustaría' / 'quiero' + Nomen oder Infinitiv. Deutsch: 'ich möchte' + Nomen im Akkusativ oder Infinitiv ohne 'zu'."
+   },
+   "examples": [
+    {
+     "l1": "Me gustaría un café.",
+     "l2": "Ich möchte einen Kaffee.",
+     "hint": {
+      "es": "sustantivo en acusativo",
+      "de": "Nomen im Akkusativ"
+     }
+    },
+    {
+     "l1": "Quiero ir a casa.",
+     "l2": "Ich möchte nach Hause gehen.",
+     "hint": {
+      "es": "infinitivo sin zu",
+      "de": "Infinitiv ohne zu"
+     }
+    },
+    {
+     "l1": "¿Quiere té?",
+     "l2": "Möchten Sie Tee?",
+     "hint": {
+      "es": "pregunta con Sie",
+      "de": "Frage mit Sie"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich möchte einen Kaffee zu trinken.",
+    "correct": "Ich möchte einen Kaffee.",
+    "why": {
+     "es": "Con un sustantivo no se añade un infinitivo. 'Ich möchte einen Kaffee' ya está completo.",
+     "de": "Bei einem Nomen wird kein zusätzlicher Infinitiv angehängt. 'Ich möchte einen Kaffee' ist vollständig."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce con cortesía: 'Me gustaría un agua.'",
+     "de": "Übersetze höflich: 'Me gustaría un agua.'"
+    },
+    "solution": "Ich möchte ein Wasser.",
+    "accepted": [
+     "Ich hätte gern ein Wasser."
+    ]
+   },
+   "tags": [
+    "moechte",
+    "politeness",
+    "requests"
+   ]
+  },
+  {
+   "id": "gr_a1_de_qst_001",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 10,
+   "title": {
+    "es": "Preguntas y negación: inversión, nicht y kein",
+    "de": "Fragen und Verneinung: Inversion, nicht und kein"
+   },
+   "summary": {
+    "es": "El alemán no usa 'do': invierte verbo y sujeto y niega con nicht o kein.",
+    "de": "Deutsch nutzt kein 'do': es invertiert Verb und Subjekt und verneint mit nicht oder kein."
+   },
+   "explanation": {
+    "es": "En español una pregunta sí/no suele hacerse con entonación o inversión: '¿Juegas al tenis?' El alemán invierte verbo y sujeto: 'Spielst du Tennis?' No hay verbo auxiliar 'do'. La negación usa 'nicht' para verbos, adjetivos y adverbios: 'Ich spiele nicht.' Ante un sustantivo se usa 'kein/keine': 'Ich spiele kein Tennis.' 'Kein' concuerda en género y caso.",
+    "de": "Spanisch bildet Ja/Nein-Fragen oft mit Intonation oder Inversion: '¿Juegas al tenis?' Deutsch invertiert Verb und Subjekt: 'Spielst du Tennis?' Ein Hilfsverb 'do' gibt es nicht. Die Verneinung nutzt 'nicht' bei Verben, Adjektiven und Adverbien: 'Ich spiele nicht.' Vor einem Nomen steht 'kein/keine': 'Ich spiele kein Tennis.' 'Kein' richtet sich nach Genus und Kasus."
+   },
+   "contrast": {
+    "es": "Español: pregunta por entonación/inversión; negación con no. Alemán: inversión obligatoria en pregunta sí/no; nicht o kein según el elemento negado.",
+    "de": "Spanisch: Frage über Intonation/Inversion; Negation mit no. Deutsch: obligatorische Inversion in Ja/Nein-Fragen; nicht oder kein je nach verneintem Element."
+   },
+   "examples": [
+    {
+     "l1": "¿Juegas al tenis?",
+     "l2": "Spielst du Tennis?"
+    },
+    {
+     "l1": "Ella no juega al tenis.",
+     "l2": "Sie spielt kein Tennis.",
+     "hint": {
+      "es": "kein ante sustantivo",
+      "de": "kein vor Nomen"
+     }
+    },
+    {
+     "l1": "¿Estás cansado?",
+     "l2": "Bist du müde?",
+     "hint": {
+      "es": "sein se invierte",
+      "de": "sein wird invertiert"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Du spielst Tennis?",
+    "correct": "Spielst du Tennis?",
+    "why": {
+     "es": "La pregunta neutra sí/no en alemán exige el verbo al principio, no solo entonación.",
+     "de": "Die neutrale Ja/Nein-Frage verlangt das Verb am Anfang, nicht nur Intonation."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Niega: 'Él bebe café.'",
+     "de": "Verneine: 'Él bebe café.'"
+    },
+    "solution": "Er trinkt keinen Kaffee.",
+    "accepted": [
+     "Er trinkt nicht Kaffee."
+    ]
+   },
+   "exam_focus": {
+    "es": "La inversión en preguntas y nicht/kein son temas centrales de A1.",
+    "de": "Inversion in Fragen sowie nicht/kein sind zentrale A1-Themen."
+   },
+   "tags": [
+    "questions",
+    "negation",
+    "inversion",
+    "kein"
+   ]
+  },
+  {
+   "id": "gr_a1_de_qst_002",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 20,
+   "title": {
+    "es": "Preguntas con W-Wort: pregunta + verbo + sujeto",
+    "de": "W-Fragen: Fragewort + Verb + Subjekt"
+   },
+   "summary": {
+    "es": "El alemán coloca el verbo justo después del interrogativo; no hay 'do'.",
+    "de": "Deutsch stellt das Verb direkt nach dem Fragewort; kein 'do'."
+   },
+   "explanation": {
+    "es": "El español dice '¿Dónde vives?' con verbo antes del sujeto. El alemán hace lo mismo, pero sin auxiliar: 'Wo wohnst du?' La estructura es: W-Wort + verbo conjugado + sujeto. Si el interrogativo es el sujeto, no hay inversión: 'Wer wohnt hier?' = '¿Quién vive aquí?'",
+    "de": "Spanisch sagt '¿Dónde vives?' mit Verb vor dem Subjekt. Deutsch macht es genauso, aber ohne Hilfsverb: 'Wo wohnst du?' Die Struktur ist: W-Wort + konjugiertes Verb + Subjekt. Ist das Fragewort selbst das Subjekt, gibt es keine Inversion: 'Wer wohnt hier?' = '¿Quién vive aquí?'"
+   },
+   "contrast": {
+    "es": "Español: interrogativo + verbo + sujeto. Alemán: igual, pero el verbo conjugado va en segunda posición; sin do-support.",
+    "de": "Spanisch: Fragewort + Verb + Subjekt. Deutsch: gleich, aber das konjugierte Verb steht an zweiter Stelle; kein do-support."
+   },
+   "examples": [
+    {
+     "l1": "¿Dónde vives?",
+     "l2": "Wo wohnst du?"
+    },
+    {
+     "l1": "¿Cuándo empieza la película?",
+     "l2": "Wann beginnt der Film?",
+     "hint": {
+      "es": "verbo en segunda posición",
+      "de": "Verb an zweiter Stelle"
+     }
+    },
+    {
+     "l1": "¿Quién vive aquí?",
+     "l2": "Wer wohnt hier?",
+     "hint": {
+      "es": "wer es sujeto: sin inversión",
+      "de": "wer ist Subjekt: keine Inversion"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Wo du wohnst?",
+    "correct": "Wo wohnst du?",
+    "why": {
+     "es": "Después del interrogativo va el verbo conjugado, no el sujeto.",
+     "de": "Nach dem Fragewort steht das konjugierte Verb, nicht das Subjekt."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: '¿Cuándo juegas al tenis?'",
+     "de": "Übersetze: '¿Cuándo juegas al tenis?'"
+    },
+    "solution": "Wann spielst du Tennis?",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_qst_001"
+   ],
+   "tags": [
+    "wh_questions",
+    "inversion",
+    "questions"
+   ]
+  },
+  {
+   "id": "gr_a1_de_qst_003",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 30,
+   "title": {
+    "es": "Respuestas cortas: 'ja' basta, pero se repite el verbo",
+    "de": "Kurzantworten: 'ja' genügt, aber das Verb wird oft wiederholt"
+   },
+   "summary": {
+    "es": "Como en español, 'ja' puede bastar; en alemán se repite el verbo o modal para mayor claridad.",
+    "de": "Wie im Spanischen kann 'ja' genügen; zur Klarheit wird das Verb oder Modal wiederholt."
+   },
+   "explanation": {
+    "es": "En español: '¿Te gusta el café? – Sí.' En alemán: 'Magst du Kaffee? – Ja.' También es natural repetir: 'Ja, ich mag Kaffee.' Con verbos modales: 'Kannst du schwimmen? – Ja, ich kann.' No existe el auxiliar 'do' de inglés; no se dice 'Ja, ich tue.'",
+    "de": "Spanisch: '¿Te gusta el café? – Sí.' Deutsch: 'Magst du Kaffee? – Ja.' Natürlich ist auch die Wiederholung: 'Ja, ich mag Kaffee.' Bei Modalverben: 'Kannst du schwimmen? – Ja, ich kann.' Ein Hilfsverb wie englisch 'do' gibt es nicht; 'Ja, ich tue' ist falsch."
+   },
+   "contrast": {
+    "es": "Español: sí/no suele bastar. Alemán: ja/nein genügt auch, aber Wiederholung von Verb/Modal ist üblich und klarer.",
+    "de": "Spanisch: sí/no genügt oft. Deutsch: ja/nein genügt auch, aber Wiederholung von Verb/Modal ist üblich und klarer."
+   },
+   "examples": [
+    {
+     "l1": "¿Te gusta el café? – Sí.",
+     "l2": "Magst du Kaffee? – Ja.",
+     "hint": {
+      "es": "ja solo es posible",
+      "de": "ja allein ist möglich"
+     }
+    },
+    {
+     "l1": "¿Estás cansado? – No.",
+     "l2": "Bist du müde? – Nein.",
+     "hint": {
+      "es": "nein como respuesta corta",
+      "de": "nein als Kurzantwort"
+     }
+    },
+    {
+     "l1": "¿Sabes nadar? – Sí.",
+     "l2": "Kannst du schwimmen? – Ja, ich kann.",
+     "hint": {
+      "es": "modal repetido",
+      "de": "Modal wiederholt"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ja, ich tue.",
+    "correct": "Ja, ich mag Kaffee.",
+    "why": {
+     "es": "El alemán no usa 'tun' como auxiliar de respuesta. Se repite el verbo real o se responde solo 'ja'.",
+     "de": "Deutsch nutzt 'tun' nicht als Antwortauxiliar. Man wiederholt das echte Verb oder antwortet nur 'ja'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Responde afirmativamente: 'Spielst du Tennis?'",
+     "de": "Antworte bejaht: 'Spielst du Tennis?'"
+    },
+    "solution": "Ja, ich spiele Tennis.",
+    "accepted": [
+     "Ja, gerne.",
+     "Ja."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_de_qst_001"
+   ],
+   "tags": [
+    "short_answers",
+    "ja_nein",
+    "questions"
+   ]
+  },
+  {
+   "id": "gr_a1_de_nou_001",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 10,
+   "title": {
+    "es": "Género y casos: tres géneros y cuatro casos",
+    "de": "Genus und Kasus: drei Genera und vier Fälle"
+   },
+   "summary": {
+    "es": "El español tiene dos géneros y no tiene casos; el alemán tiene tres géneros y cuatro casos.",
+    "de": "Spanisch hat zwei Genera und keine Fälle; Deutsch hat drei Genera und vier Fälle."
+   },
+   "explanation": {
+    "es": "El español tiene el/la y pocas marcas de caso. El alemán tiene der/die/das y cuatro casos: nominativo, acusativo, dativo y genitivo. El artículo cambia: 'der Mann' (nominativo), 'den Mann' (acusativo), 'dem Mann' (dativo). Por eso hay que aprender el género y el caso juntos. En A1 son importantes sobre todo nominativo, acusativo y dativo con preposiciones.",
+    "de": "Spanisch hat el/la und kaum Kasusmarkierungen. Deutsch hat der/die/das und vier Fälle: Nominativ, Akkusativ, Dativ und Genitiv. Der Artikel ändert sich: 'der Mann' (Nominativ), 'den Mann' (Akkusativ), 'dem Mann' (Dativ). Deshalb muss man Genus und Kasus zusammen lernen. In A1 sind vor allem Nominativ, Akkusativ und Dativ mit Präpositionen wichtig."
+   },
+   "contrast": {
+    "es": "Español: dos géneros, sin casos, artículo según género/número. Alemán: tres géneros, cuatro casos, artículo declinado.",
+    "de": "Spanisch: zwei Genera, keine Fälle, Artikel nach Genus/Numerus. Deutsch: drei Genera, vier Fälle, dekliniert Artikel."
+   },
+   "examples": [
+    {
+     "l1": "Veo a un hombre.",
+     "l2": "Ich sehe einen Mann.",
+     "hint": {
+      "es": "acusativo masculino: einen",
+      "de": "Akkusativ maskulin: einen"
+     }
+    },
+    {
+     "l1": "El hombre es simpático.",
+     "l2": "Der Mann ist nett."
+    },
+    {
+     "l1": "Necesito una hora.",
+     "l2": "Ich brauche eine Stunde."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich sehe ein Mann.",
+    "correct": "Ich sehe einen Mann.",
+    "why": {
+     "es": "El objeto directo masculino va en acusativo: einen Mann.",
+     "de": "Das maskuline direkte Objekt steht im Akkusativ: einen Mann."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Completa: 'Ella es ___ ingeniera.'",
+     "de": "Ergänze: 'Sie ist ___ Ingenieurin.'"
+    },
+    "solution": "eine",
+    "accepted": []
+   },
+   "tags": [
+    "articles",
+    "gender",
+    "cases"
+   ]
+  },
+  {
+   "id": "gr_a1_de_nou_002",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 20,
+   "title": {
+    "es": "Plural: muchas terminaciones, hay que aprenderlo con el sustantivo",
+    "de": "Plural: viele Endungen, mit dem Nomen lernen"
+   },
+   "summary": {
+    "es": "El español forma casi todos los plurales con -s/-es; el alemán tiene varias terminaciones.",
+    "de": "Spanisch bildet fast alle Plurale mit -s/-es; Deutsch hat mehrere Endungen."
+   },
+   "explanation": {
+    "es": "Español: libro – libros, ciudad – ciudades. Alemán: Auto – Autos, Buch – Bücher, Mann – Männer, Kind – Kinder, Frau – Frauen. No hay una regla única. Por eso el plural se aprende junto con el sustantivo y el artículo: 'das Buch – die Bücher'. En plural el artículo indefinido desaparece: 'ein Buch' → 'Bücher'.",
+    "de": "Spanisch: libro – libros, ciudad – ciudades. Deutsch: Auto – Autos, Buch – Bücher, Mann – Männer, Kind – Kinder, Frau – Frauen. Es gibt keine einzige Regel. Deshalb lernt man den Plural zusammen mit dem Nomen und Artikel: 'das Buch – die Bücher'. Im Plural entfällt der unbestimmte Artikel: 'ein Buch' → 'Bücher'."
+   },
+   "contrast": {
+    "es": "Español: plural regular con -s/-es. Alemán: plural irregular con -e, -er, -n, -s y Umlaut; immer mitlernen.",
+    "de": "Spanisch: regelmäßiger Plural mit -s/-es. Deutsch: unregelmäßiger Plural mit -e, -er, -n, -s und Umlaut; immer mitlernen."
+   },
+   "examples": [
+    {
+     "l1": "un libro – dos libros",
+     "l2": "ein Buch – zwei Bücher",
+     "hint": {
+      "es": "Umlaut + -er",
+      "de": "Umlaut + -er"
+     }
+    },
+    {
+     "l1": "una ciudad – cinco ciudades",
+     "l2": "eine Stadt – fünf Städte",
+     "hint": {
+      "es": "Umlaut im Plural",
+      "de": "Umlaut im Plural"
+     }
+    },
+    {
+     "l1": "un niño – tres niños",
+     "l2": "ein Kind – drei Kinder",
+     "hint": {
+      "es": "plural con -er",
+      "de": "Plural mit -er"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Zwei Buchs.",
+    "correct": "Zwei Bücher.",
+    "why": {
+     "es": "El plural de Buch es Bücher; no se añade -s.",
+     "de": "Der Plural von Buch ist Bücher; kein -s."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Forma el plural: 'eine Person – drei ___'",
+     "de": "Bilde den Plural: 'eine Person – drei ___'"
+    },
+    "solution": "Personen",
+    "accepted": []
+   },
+   "tags": [
+    "plurals",
+    "irregular_plurals",
+    "nouns"
+   ]
+  },
+  {
+   "id": "gr_a1_de_nou_003",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 10,
+   "title": {
+    "es": "einige y etwas: no hay some/any",
+    "de": "einige und etwas: kein some/any"
+   },
+   "summary": {
+    "es": "El alemán no tiene la pareja some/any; usa einige, etwas o ningún artículo.",
+    "de": "Deutsch hat kein some/any; es nutzt einige, etwas oder keinen Artikel."
+   },
+   "explanation": {
+    "es": "Para cantidades indefinidas, el alemán usa 'einige' con plurales contables ('einige Bücher') y 'etwas' con sustantivos no contables ('etwas Brot', 'etwas Wasser'). Muchas veces no se pone artículo: 'Ich habe Brot.' La negación correspondiente es 'kein/keine': 'Ich habe kein Brot.' No existe una regla como some en afirmativas y any en preguntas/negativas.",
+    "de": "Für unbestimmte Mengen nutzt Deutsch 'einige' bei zählbaren Pluralen ('einige Bücher') und 'etwas' bei nicht zählbaren Stoffen ('etwas Brot', 'etwas Wasser'). Oft steht gar kein Artikel: 'Ich habe Brot.' Die entsprechende Verneinung ist 'kein/keine': 'Ich habe kein Brot.' Eine Regel wie some in Aussagesätzen und any in Fragen/Verneinungen gibt es nicht."
+   },
+   "contrast": {
+    "es": "Español: algún/algunos, algo de, o sin artículo. Alemán: einige + plural, etwas + incontable, kein + negación.",
+    "de": "Spanisch: algún/algunos, algo de oder ohne Artikel. Deutsch: einige + Plural, etwas + unzählbar, kein + Verneinung."
+   },
+   "examples": [
+    {
+     "l1": "Tengo pan.",
+     "l2": "Ich habe Brot.",
+     "hint": {
+      "es": "sin artículo",
+      "de": "ohne Artikel"
+     }
+    },
+    {
+     "l1": "¿Tienes dinero?",
+     "l2": "Hast du Geld?",
+     "hint": {
+      "es": "pregunta sin artículo",
+      "de": "Frage ohne Artikel"
+     }
+    },
+    {
+     "l1": "No tengo tiempo.",
+     "l2": "Ich habe keine Zeit.",
+     "hint": {
+      "es": "kein/keine para negar sustantivo",
+      "de": "kein/keine bei Nomenverneinung"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich habe einige Brot.",
+    "correct": "Ich habe Brot.",
+    "why": {
+     "es": "'einige' se usa con plurales contables; 'Brot' es no contable. Se dice 'Brot' o 'etwas Brot'.",
+     "de": "'einige' steht bei zählbaren Pluralen; 'Brot' ist nicht zählbar. Man sagt 'Brot' oder 'etwas Brot'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: '¿Tienes hermanos?'",
+     "de": "Übersetze: '¿Tienes hermanos?'"
+    },
+    "solution": "Hast du Geschwister?",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_nou_001"
+   ],
+   "tags": [
+    "quantifiers",
+    "etwas",
+    "einige",
+    "kein"
+   ]
+  },
+  {
+   "id": "gr_a1_de_nou_004",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 20,
+   "title": {
+    "es": "viel y viele: incontable o plural",
+    "de": "viel und viele: unzählbar oder Plural"
+   },
+   "summary": {
+    "es": "El español 'mucho' concuerda; el alemán distingue viel + incontable y viele + plural.",
+    "de": "Spanisch 'mucho' kongruiert; Deutsch unterscheidet viel + unzählbar und viele + Plural."
+   },
+   "explanation": {
+    "es": "En español: 'mucha agua', 'muchos libros', 'muchas personas'. En alemán: 'viel Wasser', 'viel Zeit', pero 'viele Bücher', 'viele Menschen'. 'viel' va con sustantivos no contables; 'viele' con plurales contables. En frases afirmativas suena natural 'a lot of'? No, en alemán no; se usa 'viel/viele'.",
+    "de": "Spanisch: 'mucha agua', 'muchos libros', 'muchas personas'. Deutsch: 'viel Wasser', 'viel Zeit', aber 'viele Bücher', 'viele Menschen'. 'viel' steht bei nicht zählbaren Nomen; 'viele' bei zählbaren Pluralen. In Aussagesätzen sind 'viel' und 'viele' normal."
+   },
+   "contrast": {
+    "es": "Español: mucho/mucha/muchos/muchas concuerda en género y número. Alemán: viel (incontable) frente a viele (plural).",
+    "de": "Spanisch: mucho/mucha/muchos/muchas kongruiert in Genus und Numerus. Deutsch: viel (unzählbar) gegenüber viele (Plural)."
+   },
+   "examples": [
+    {
+     "l1": "Tengo muchos libros.",
+     "l2": "Ich habe viele Bücher.",
+     "hint": {
+      "es": "plural contable: viele",
+      "de": "zählbarer Plural: viele"
+     }
+    },
+    {
+     "l1": "No tengo mucha agua.",
+     "l2": "Ich habe nicht viel Wasser.",
+     "hint": {
+      "es": "incontable: viel",
+      "de": "unzählbar: viel"
+     }
+    },
+    {
+     "l1": "Ella tiene muchos amigos.",
+     "l2": "Sie hat viele Freunde.",
+     "hint": {
+      "es": "viele + plural",
+      "de": "viele + Plural"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich habe viel Bücher.",
+    "correct": "Ich habe viele Bücher.",
+    "why": {
+     "es": "Con plurales contables se usa 'viele', no 'viel'.",
+     "de": "Bei zählbaren Pluralen steht 'viele', nicht 'viel'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Completa: '¿Cuánta gente vive aquí?' → 'Wie ___ Menschen wohnen hier?'",
+     "de": "Ergänze: '¿Cuánta gente vive aquí?' → 'Wie ___ Menschen wohnen hier?'"
+    },
+    "solution": "viele",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_nou_003"
+   ],
+   "tags": [
+    "viel_viele",
+    "quantifiers",
+    "countability"
+   ]
+  },
+  {
+   "id": "gr_a1_de_pro_001",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 10,
+   "title": {
+    "es": "Pronombres: du/Sie y pronombres de sujeto obligatorios",
+    "de": "Pronomen: du/Sie und Subjektpronomen sind Pflicht"
+   },
+   "summary": {
+    "es": "El alemán distingue du/Sie y normalmente no omite el pronombre de sujeto; el español sí.",
+    "de": "Deutsch unterscheidet du/Sie und lässt das Subjektpronomen meist nicht weg; Spanisch schon."
+   },
+   "explanation": {
+    "es": "El español omite a menudo el sujeto: 'Vengo mañana'. El alemán normalmente lo necesita: 'Ich komme morgen.' Además distingue 'du' (informal) y 'Sie' (formal). En objeto, el alemán tiene formas de caso: mich/mir, dich/dir, ihn/ihm, sie/ihr. Después de preposición se usa la forma de objeto: 'mit mir', 'für ihn'.",
+    "de": "Spanisch lässt das Subjekt oft weg: 'Vengo mañana'. Deutsch braucht es meist: 'Ich komme morgen.' Außerdem unterscheidet Deutsch 'du' (informell) und 'Sie' (formell). Im Objekt hat Deutsch Kasusformen: mich/mir, dich/dir, ihn/ihm, sie/ihr. Nach Präposition steht die Objektform: 'mit mir', 'für ihn'."
+   },
+   "contrast": {
+    "es": "Español: sujeto frecuentemente omitido; tú/usted; objeto con me/te/lo/la. Alemán: pronombre de sujeto obligatorio; du/Sie; objeto con mich/mir, dich/dir, ihn/ihm.",
+    "de": "Spanisch: Subjekt oft weggelassen; tú/usted; Objekt mit me/te/lo/la. Deutsch: Subjektpronomen obligatorisch; du/Sie; Objekt mit mich/mir, dich/dir, ihn/ihm."
+   },
+   "examples": [
+    {
+     "l1": "¿Vienes con nosotros?",
+     "l2": "Kommst du mit uns?",
+     "hint": {
+      "es": "du informal",
+      "de": "du informell"
+     }
+    },
+    {
+     "l1": "Me ve.",
+     "l2": "Er sieht mich.",
+     "hint": {
+      "es": "objeto: mich",
+      "de": "Objekt: mich"
+     }
+    },
+    {
+     "l1": "¿Cómo está usted?",
+     "l2": "Wie geht es Ihnen?",
+     "hint": {
+      "es": "Sie formal → Ihnen",
+      "de": "Sie formell → Ihnen"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Er sieht ich.",
+    "correct": "Er sieht mich.",
+    "why": {
+     "es": "El pronombre de objeto directo de primera persona es 'mich', no 'ich'.",
+     "de": "Das Akkusativpronomen der 1. Person ist 'mich', nicht 'ich'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Ella nos ayuda.'",
+     "de": "Übersetze: 'Ella nos ayuda.'"
+    },
+    "solution": "Sie hilft uns.",
+    "accepted": []
+   },
+   "tags": [
+    "personal_pronouns",
+    "subject_pronouns",
+    "object_forms",
+    "politeness"
+   ]
+  },
+  {
+   "id": "gr_a1_de_pro_002",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 20,
+   "title": {
+    "es": "Posesivos: mein/meine según género y caso",
+    "de": "Possessivpronomen: mein/meine nach Genus und Kasus"
+   },
+   "summary": {
+    "es": "El español 'mi/mis' no cambia por género; el alemán 'mein/meine/meinen' sí.",
+    "de": "Spanisch 'mi/mis' ändert sich nicht nach Genus; Deutsch 'mein/meine/meinen' schon."
+   },
+   "explanation": {
+    "es": "Español: 'mi bolsa', 'mis bolsas'. Alemán: 'meine Tasche', 'meine Taschen'; pero 'mein Buch', 'mein Auto'. El posesivo alemán concuerda con el sustantivo poseído en género, número y caso: 'mein Mann', 'meine Frau', 'mein Kind', 'meinen Bruder' (acusativo). Sin sustantivo se usa 'meiner/meine/meins' según el caso.",
+    "de": "Spanisch: 'mi bolsa', 'mis bolsas'. Deutsch: 'meine Tasche', 'meine Taschen'; aber 'mein Buch', 'mein Auto'. Das deutsche Possessivpronomen richtet sich nach dem besessenen Nomen in Genus, Numerus und Kasus: 'mein Mann', 'meine Frau', 'mein Kind', 'meinen Bruder' (Akkusativ). Ohne Nomen steht 'meiner/meine/meins' je nach Kasus."
+   },
+   "contrast": {
+    "es": "Español: mi/mis según número. Alemán: mein/meine/meinen según género, número y caso del sustantivo poseído.",
+    "de": "Spanisch: mi/mis nach Numerus. Deutsch: mein/meine/meinen nach Genus, Numerus und Kasus des besessenen Nomens."
+   },
+   "examples": [
+    {
+     "l1": "Esta es mi bolsa.",
+     "l2": "Das ist meine Tasche.",
+     "hint": {
+      "es": "Tasche femenino → meine",
+      "de": "Tasche feminin → meine"
+     }
+    },
+    {
+     "l1": "¿De quién es el libro? – Es suyo.",
+     "l2": "Wessen Buch ist das? – Es ist seines.",
+     "hint": {
+      "es": "forma sin sustantivo",
+      "de": "Form ohne Nomen"
+     }
+    },
+    {
+     "l1": "Los niños nunca olvidan sus deberes.",
+     "l2": "Die Kinder vergessen ihre Hausaufgaben nie.",
+     "hint": {
+      "es": "ihre = sus (de ellos)",
+      "de": "ihre = ihre (der Kinder)"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Das ist mein Tasche.",
+    "correct": "Das ist meine Tasche.",
+    "why": {
+     "es": "'Tasche' es femenino; el posesivo lleva -e: meine Tasche.",
+     "de": "'Tasche' ist feminin; das Possessivpronomen endet auf -e: meine Tasche."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Esa es su mujer (de Max).'",
+     "de": "Übersetze: 'Esa es su mujer (de Max).'"
+    },
+    "solution": "Das ist seine Frau.",
+    "accepted": [
+     "Das ist die Frau von Max."
+    ]
+   },
+   "tags": [
+    "possessives",
+    "mein_meine",
+    "gender",
+    "cases"
+   ]
+  },
+  {
+   "id": "gr_a1_de_pro_003",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 30,
+   "title": {
+    "es": "dieser/diese/dieses: género y caso, no solo cercanía",
+    "de": "dieser/diese/dieses: Genus und Kasus, nicht nur Nähe"
+   },
+   "summary": {
+    "es": "El español este/esta cambia por género; el alemán dieser/diese/dieses también por caso.",
+    "de": "Spanisch este/esta ändert sich nach Genus; Deutsch dieser/diese/dieses auch nach Kasus."
+   },
+   "explanation": {
+    "es": "Español: 'este libro', 'esta silla', 'estos libros'. Alemán: 'dieses Buch', 'dieser Stuhl', 'diese Stühle'. El demostrativo alemán concuerda con género, número y caso: 'dieser Mann' (nom.), 'diesen Mann' (ac.), 'diesem Mann' (dat.). 'Jener' existe pero es raro en A1; normalmente se usa 'der/die/das' o 'dieser'.",
+    "de": "Spanisch: 'este libro', 'esta silla', 'estos libros'. Deutsch: 'dieses Buch', 'dieser Stuhl', 'diese Stühle'. Das deutsche Demonstrativpronomen richtet sich nach Genus, Numerus und Kasus: 'dieser Mann' (Nom.), 'diesen Mann' (Akk.), 'diesem Mann' (Dat.). 'Jener' existiert, ist in A1 aber selten; meist nutzt man 'der/die/das' oder 'dieser'."
+   },
+   "contrast": {
+    "es": "Español: este/esta/estos/estas según género y número. Alemán: dieser/diese/dieses según género, número y caso.",
+    "de": "Spanisch: este/esta/estos/estas nach Genus und Numerus. Deutsch: dieser/diese/dieses nach Genus, Numerus und Kasus."
+   },
+   "examples": [
+    {
+     "l1": "Este libro es bueno.",
+     "l2": "Dieses Buch ist gut.",
+     "hint": {
+      "es": "Buch neutro → dieses",
+      "de": "Buch neutrum → dieses"
+     }
+    },
+    {
+     "l1": "Estas sillas son nuevas.",
+     "l2": "Diese Stühle sind neu.",
+     "hint": {
+      "es": "plural → diese",
+      "de": "Plural → diese"
+     }
+    },
+    {
+     "l1": "Ese coche es caro.",
+     "l2": "Dieses Auto ist teuer.",
+     "hint": {
+      "es": "Auto neutro → dieses",
+      "de": "Auto neutrum → dieses"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Diese Buch ist gut.",
+    "correct": "Dieses Buch ist gut.",
+    "why": {
+     "es": "'Buch' es neutro; el demostrativo es 'dieses'.",
+     "de": "'Buch' ist neutrum; das Demonstrativpronomen ist 'dieses'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Estas sillas son nuevas.'",
+     "de": "Übersetze: 'Estas sillas son nuevas.'"
+    },
+    "solution": "Diese Stühle sind neu.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_nou_001"
+   ],
+   "tags": [
+    "demonstratives",
+    "dieser",
+    "pronouns",
+    "cases"
+   ]
+  },
+  {
+   "id": "gr_a1_de_adj_001",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 10,
+   "title": {
+    "es": "Adjetivos: terminaciones según artículo y caso",
+    "de": "Adjektive: Endungen je nach Artikel und Kasus"
+   },
+   "summary": {
+    "es": "El español concuerda en género y número; el alemán añade terminaciones según artículo y caso.",
+    "de": "Spanisch kongruiert in Genus und Numerus; Deutsch fügt Endungen je nach Artikel und Kasus an."
+   },
+   "explanation": {
+    "es": "Español: 'un coche rápido', 'una mujer rápida'. Alemán: 'ein schnelles Auto', 'eine schnelle Frau'. El adjetivo alemán lleva terminación cuando está delante del sustantivo: -e, -en, -es, -er según artículo, género y caso. Después de sein/werden no lleva terminación: 'Das Auto ist schnell.' Como adverbio, el adjetivo alemán no cambia: 'Er fährt schnell.'",
+    "de": "Spanisch: 'un coche rápido', 'una mujer rápida'. Deutsch: 'ein schnelles Auto', 'eine schnelle Frau'. Das deutsche Adjektiv bekommt eine Endung, wenn es vor dem Nomen steht: -e, -en, -es, -er je nach Artikel, Genus und Kasus. Nach sein/werden steht keine Endung: 'Das Auto ist schnell.' Als Adverb bleibt das Adjektiv unverändert: 'Er fährt schnell.'"
+   },
+   "contrast": {
+    "es": "Español: adjetivo con género y número. Alemán: adjetivo con terminación según artículo/caso; predicativo y adverbial sin terminación.",
+    "de": "Spanisch: Adjektiv mit Genus und Numerus. Deutsch: Adjektiv mit Endung nach Artikel/Kasus; prädikativ und adverbial ohne Endung."
+   },
+   "examples": [
+    {
+     "l1": "un libro interesante",
+     "l2": "ein interessantes Buch",
+     "hint": {
+      "es": "Buch neutro → -es",
+      "de": "Buch neutrum → -es"
+     }
+    },
+    {
+     "l1": "Ella canta bonito.",
+     "l2": "Sie singt schön.",
+     "hint": {
+      "es": "adverbio sin terminación",
+      "de": "Adverb ohne Endung"
+     }
+    },
+    {
+     "l1": "Él conduce bien.",
+     "l2": "Er fährt gut.",
+     "hint": {
+      "es": "gut como adverbio",
+      "de": "gut als Adverb"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Sie singt schöne.",
+    "correct": "Sie singt schön.",
+    "why": {
+     "es": "Después de un verbo pleno, el adverbio no lleva terminación de adjetivo.",
+     "de": "Nach einem Vollverb steht das Adverb ohne Adjektivendung."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Completa: 'Er spricht sehr ___ (gut).'",
+     "de": "Ergänze: 'Er spricht sehr ___ (gut).'"
+    },
+    "solution": "gut",
+    "accepted": []
+   },
+   "tags": [
+    "adjective_endings",
+    "adverbs",
+    "predicative"
+   ]
+  },
+  {
+   "id": "gr_a1_de_adj_002",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 20,
+   "title": {
+    "es": "Comparación: -er/als y am ...sten",
+    "de": "Steigerung: -er/als und am ...sten"
+   },
+   "summary": {
+    "es": "El español usa 'más ... que'; el alemán usa -er + als y el superlativo con am ...sten o der ...ste.",
+    "de": "Spanisch nutzt 'más ... que'; Deutsch nutzt -er + als und den Superlativ mit am ...sten oder der ...ste."
+   },
+   "explanation": {
+    "es": "Comparativo alemán: adjetivos cortos con -er: 'größer als'; algunos con Umlaut: 'älter als'. Comparativo con 'mehr' solo en adjetivos largos: 'teurer' es normal, 'mehr teuer' no. Superlativo: 'am größten' o 'der größte'. Español 'más grande que' → alemán 'größer als'. No se combinan 'mehr' y '-er'.",
+    "de": "Deutscher Komparativ: kurze Adjektive mit -er: 'größer als'; einige mit Umlaut: 'älter als'. 'mehr' steht nur bei langen Adjektiven: 'teurer' ist normal, 'mehr teuer' nicht. Superlativ: 'am größten' oder 'der größte'. Spanisch 'más grande que' → Deutsch 'größer als'. 'mehr' und '-er' werden nicht kombiniert."
+   },
+   "contrast": {
+    "es": "Español: más + adjetivo + que; superlativo el/la más ... Alemán: -er + als; superlativo am ...sten o der/die/das ...ste.",
+    "de": "Spanisch: más + Adjektiv + que; Superlativ el/la más ... Deutsch: -er + als; Superlativ am ...sten oder der/die/das ...ste."
+   },
+   "examples": [
+    {
+     "l1": "Zúrich es más grande que Berna.",
+     "l2": "Zürich ist größer als Bern.",
+     "hint": {
+      "es": "-er + als",
+      "de": "-er + als"
+     }
+    },
+    {
+     "l1": "Este hotel es más caro.",
+     "l2": "Dieses Hotel ist teurer.",
+     "hint": {
+      "es": "comparativo con -er",
+      "de": "Komparativ mit -er"
+     }
+    },
+    {
+     "l1": "Es la montaña más alta.",
+     "l2": "Es ist der höchste Berg.",
+     "hint": {
+      "es": "superlativo con der ...ste",
+      "de": "Superlativ mit der ...ste"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Sie ist mehr groß als ich.",
+    "correct": "Sie ist größer als ich.",
+    "why": {
+     "es": "No se usa 'mehr' con adjetivos cortos. El comparativo es 'größer'.",
+     "de": "'mehr' steht nicht bei kurzen Adjektiven. Der Komparativ ist 'größer'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Él es el más joven de la clase.'",
+     "de": "Übersetze: 'Él es el más joven de la clase.'"
+    },
+    "solution": "Er ist der Jüngste in der Klasse.",
+    "accepted": []
+   },
+   "tags": [
+    "comparatives",
+    "superlatives",
+    "als"
+   ]
+  },
+  {
+   "id": "gr_a1_de_adj_003",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 30,
+   "title": {
+    "es": "Adverbios de frecuencia: después del verbo conjugado",
+    "de": "Häufigkeitsadverbien: nach dem konjugierten Verb"
+   },
+   "summary": {
+    "es": "El español suele poner 'siempre' antes del verbo; el alemán lo pone después del verbo conjugado.",
+    "de": "Spanisch setzt 'siempre' oft vor das Verb; Deutsch setzt es nach das konjugierte Verb."
+   },
+   "explanation": {
+    "es": "Adverbios: immer (siempre), meistens (normalmente), oft (a menudo), manchmal (a veces), nie (nunca). En alemán suelen ir después del verbo conjugado y antes de los objetos: 'Ich trinke immer Kaffee.' Con sein van después: 'Ich bin immer müde.' 'nie' ya es negativo; no se añade 'nicht'.",
+    "de": "Adverbien: immer, meistens, oft, manchmal, nie. Im Deutschen stehen sie meist nach dem konjugierten Verb und vor den Objekten: 'Ich trinke immer Kaffee.' Nach sein stehen sie dahinter: 'Ich bin immer müde.' 'nie' ist bereits negativ; kein zusätzliches 'nicht'."
+   },
+   "contrast": {
+    "es": "Español: siempre suele ir antes del verbo. Alemán: immer/oft/nie normalmente después del verbo conjugado; después de sein.",
+    "de": "Spanisch: siempre oft vor dem Verb. Deutsch: immer/oft/nie meist nach dem konjugierten Verb; nach sein."
+   },
+   "examples": [
+    {
+     "l1": "Siempre bebo café.",
+     "l2": "Ich trinke immer Kaffee.",
+     "hint": {
+      "es": "después del verbo conjugado",
+      "de": "nach dem konjugierten Verb"
+     }
+    },
+    {
+     "l1": "Estoy siempre cansado.",
+     "l2": "Ich bin immer müde.",
+     "hint": {
+      "es": "después de sein",
+      "de": "nach sein"
+     }
+    },
+    {
+     "l1": "Ella nunca llega puntual.",
+     "l2": "Sie ist nie pünktlich.",
+     "hint": {
+      "es": "nie ya es negación",
+      "de": "nie ist schon negativ"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich immer trinke Kaffee.",
+    "correct": "Ich trinke immer Kaffee.",
+    "why": {
+     "es": "El verbo conjugado va en segunda posición; el adverbio de frecuencia va después.",
+     "de": "Das konjugierte Verb steht an zweiter Stelle; das Häufigkeitsadverb folgt danach."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Inserta 'oft': 'Sie ___ liest Bücher.'",
+     "de": "Setze 'oft' ein: 'Sie ___ liest Bücher.'"
+    },
+    "solution": "oft",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_syn_001"
+   ],
+   "tags": [
+    "adverbs_frequency",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_de_prp_001",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 10,
+   "title": {
+    "es": "in, an, auf, bei: lugar y tiempo",
+    "de": "in, an, auf, bei: Ort und Zeit"
+   },
+   "summary": {
+    "es": "El español 'en' cubre muchos casos; el alemán separa in, an, auf y bei.",
+    "de": "Spanisch 'en' deckt viele Fälle ab; Deutsch trennt in, an, auf und bei."
+   },
+   "explanation": {
+    "es": "Lugar: in para espacios cerrados ('in der Küche'), an para contacto/lado ('an der Wand'), auf para superficies ('auf dem Tisch'), bei para personas/empresas/lugares ('bei mir', 'bei der Arbeit'). Tiempo: um para horas ('um 7 Uhr'), am para días ('am Montag'), im para meses/estaciones ('im März', 'im Winter').",
+    "de": "Ort: in für geschlossene Räume ('in der Küche'), an für Kontakt/Seite ('an der Wand'), auf für Oberflächen ('auf dem Tisch'), bei für Personen/Firmen/Orte ('bei mir', 'bei der Arbeit'). Zeit: um für Uhrzeiten ('um 7 Uhr'), am für Tage ('am Montag'), im für Monate/Jahreszeiten ('im März', 'im Winter')."
+   },
+   "contrast": {
+    "es": "Español: en/a para lugar y tiempo. Alemán: in = dentro, an = contacto, auf = superficie, bei = cerca de/persona; um/am/im para tiempo.",
+    "de": "Spanisch: en/a für Ort und Zeit. Deutsch: in = drin, an = Kontakt, auf = Oberfläche, bei = bei Person/Nähe; um/am/im für Zeit."
+   },
+   "examples": [
+    {
+     "l1": "Estoy en la cocina.",
+     "l2": "Ich bin in der Küche."
+    },
+    {
+     "l1": "El libro está en la mesa.",
+     "l2": "Das Buch liegt auf dem Tisch.",
+     "hint": {
+      "es": "superficie: auf",
+      "de": "Oberfläche: auf"
+     }
+    },
+    {
+     "l1": "Nos vemos a las siete y media.",
+     "l2": "Wir treffen uns um halb acht.",
+     "hint": {
+      "es": "hora: um",
+      "de": "Uhrzeit: um"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich stehe auf 7 Uhr.",
+    "correct": "Ich stehe um 7 Uhr auf.",
+    "why": {
+     "es": "Las horas se expresan con 'um', no con 'auf'. Además, 'aufstehen' es separable.",
+     "de": "Uhrzeiten stehen mit 'um', nicht mit 'auf'. Außerdem ist 'aufstehen' trennbar."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Completa: 'Mi cumpleaños es ___ marzo.'",
+     "de": "Ergänze: 'Mein Geburtstag ist ___ März.'"
+    },
+    "solution": "im",
+    "accepted": []
+   },
+   "tags": [
+    "prepositions",
+    "place",
+    "time"
+   ]
+  },
+  {
+   "id": "gr_a1_de_prp_002",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 20,
+   "title": {
+    "es": "Dirección: nach, zu y 'nach Hause'",
+    "de": "Richtung: nach, zu und 'nach Hause'"
+   },
+   "summary": {
+    "es": "El español usa 'a'; el alemán distingue nach (ciudades/países/casa) y zu (personas/instituciones).",
+    "de": "Spanisch nutzt 'a'; Deutsch unterscheidet nach (Städte/Länder/Hause) und zu (Personen/Institutionen)."
+   },
+   "explanation": {
+    "es": "Alemán: 'nach' para ciudades y países sin artículo ('nach Zürich', 'nach Deutschland') y para casa ('nach Hause'). 'zu' para personas, instituciones y lugares con artículo: 'zum Arzt', 'zur Schule', 'zu mir'. En español: 'voy a casa', 'voy a Zúrich'. En alemán no se dice 'zu Hause' para dirección, sino 'nach Hause'; 'zu Hause' significa estar en casa.",
+    "de": "Deutsch: 'nach' für Städte und Länder ohne Artikel ('nach Zürich', 'nach Deutschland') und für Hause ('nach Hause'). 'zu' für Personen, Institutionen und Orte mit Artikel: 'zum Arzt', 'zur Schule', 'zu mir'. Spanisch: 'voy a casa', 'voy a Zúrich'. Deutsch sagt für die Richtung nicht 'zu Hause', sondern 'nach Hause'; 'zu Hause' bedeutet sich zu Hause befinden."
+   },
+   "contrast": {
+    "es": "Español: a + destino. Alemán: nach + ciudad/país/casa; zu + persona/institución; nach Hause = dirección, zu Hause = lugar.",
+    "de": "Spanisch: a + Ziel. Deutsch: nach + Stadt/Land/Hause; zu + Person/Institution; nach Hause = Richtung, zu Hause = Ort."
+   },
+   "examples": [
+    {
+     "l1": "Voy a Zúrich.",
+     "l2": "Ich fahre nach Zürich."
+    },
+    {
+     "l1": "¿Vamos al mercado?",
+     "l2": "Gehen wir zum Markt?"
+    },
+    {
+     "l1": "Voy a casa ahora.",
+     "l2": "Ich gehe jetzt nach Hause.",
+     "hint": {
+      "es": "dirección: nach Hause",
+      "de": "Richtung: nach Hause"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich gehe zu Hause.",
+    "correct": "Ich gehe nach Hause.",
+    "why": {
+     "es": "Para la dirección se usa 'nach Hause'; 'zu Hause' indica ubicación, no movimiento.",
+     "de": "Für die Richtung steht 'nach Hause'; 'zu Hause' bezeichnet den Ort, nicht die Bewegung."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Ella viene a casa a las cinco.'",
+     "de": "Übersetze: 'Ella viene a casa a las cinco.'"
+    },
+    "solution": "Sie kommt um fünf nach Hause.",
+    "accepted": []
+   },
+   "tags": [
+    "prepositions",
+    "direction",
+    "home"
+   ]
+  },
+  {
+   "id": "gr_a1_de_bhv_001",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 10,
+   "title": {
+    "es": "sein: un solo verbo para ser y estar",
+    "de": "sein: ein Verb für ser und estar"
+   },
+   "summary": {
+    "es": "El español tiene ser y estar; el alemán usa sein para ambos.",
+    "de": "Spanisch hat ser und estar; Deutsch nutzt sein für beides."
+   },
+   "explanation": {
+    "es": "Español: 'Soy de Basilea' (ser), 'Estoy cansado' (estar), 'Está frío' (estar). Alemán: 'Ich bin aus Basel', 'Ich bin müde', 'Es ist kalt'. Todo con sein. La conjugación: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. En alemán el verbo no se omite: 'Es ist kalt heute', no 'Heute kalt'.",
+    "de": "Spanisch: 'Soy de Basilea' (ser), 'Estoy cansado' (estar), 'Está frío' (estar). Deutsch: 'Ich bin aus Basel', 'Ich bin müde', 'Es ist kalt'. Alles mit sein. Konjugation: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. Im Deutschen wird das Verb nicht weggelassen: 'Es ist kalt heute', nicht 'Heute kalt'."
+   },
+   "contrast": {
+    "es": "Español: ser/estar según identidad, origen, estado o lugar. Alemán: sein para todo; no hay dos verbos.",
+    "de": "Spanisch: ser/estar je nach Identität, Herkunft, Zustand oder Ort. Deutsch: sein für alles; keine zwei Verben."
+   },
+   "examples": [
+    {
+     "l1": "Soy de Basilea.",
+     "l2": "Ich bin aus Basel."
+    },
+    {
+     "l1": "Está frío hoy.",
+     "l2": "Es ist kalt heute.",
+     "hint": {
+      "es": "clima con es + ist",
+      "de": "Wetter mit es + ist"
+     }
+    },
+    {
+     "l1": "Estamos listos.",
+     "l2": "Wir sind bereit.",
+     "hint": {
+      "es": "wir → sind",
+      "de": "wir → sind"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Heute kalt.",
+    "correct": "Heute ist es kalt.",
+    "why": {
+     "es": "En alemán una frase necesita verbo conjugado; no se puede omitir 'ist'.",
+     "de": "Ein deutscher Satz braucht ein konjugiertes Verb; 'ist' darf nicht fehlen."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Completa: 'Ella ___ mi hermana.'",
+     "de": "Ergänze: 'Sie ___ meine Schwester.'"
+    },
+    "solution": "ist",
+    "accepted": []
+   },
+   "exam_focus": {
+    "es": "sein es obligatorio en casi todas las pruebas A1: presentaciones, origen, estado y preguntas.",
+    "de": "sein ist in fast allen A1-Prüfungen Pflicht: Vorstellung, Herkunft, Zustand und Fragen."
+   },
+   "tags": [
+    "sein",
+    "ser_estar",
+    "states"
+   ]
+  },
+  {
+   "id": "gr_a1_de_bhv_002",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 20,
+   "title": {
+    "es": "haber y sein: tener hambre = Hunger haben, estar cansado = müde sein",
+    "de": "haben und sein: tener hambre = Hunger haben, estar cansado = müde sein"
+   },
+   "summary": {
+    "es": "El español usa tener para hambre/sed y estar para estados; el alemán usa haben o sein según la expresión.",
+    "de": "Spanisch nutzt tener für Hunger/Durst und estar für Zustände; Deutsch nutzt haben oder sein je nach Ausdruck."
+   },
+   "explanation": {
+    "es": "Alemán: 'Ich habe Hunger' (tengo hambre), 'Ich habe Durst' (tengo sed), 'Ich habe Zeit' (tengo tiempo). Pero estados como cansado, contento, enfermo van con sein: 'Ich bin müde' (estoy cansado), 'Ich bin froh' (estoy contento), 'Ich bin krank' (estoy enfermo). No hay una regla única; se aprende la combinación.",
+    "de": "Deutsch: 'Ich habe Hunger' (tengo hambre), 'Ich habe Durst' (tengo sed), 'Ich habe Zeit' (tengo tiempo). Zustände wie müde, froh, krank stehen aber mit sein: 'Ich bin müde' (estoy cansado), 'Ich bin froh' (estoy contento), 'Ich bin krank' (estoy enfermo). Es gibt keine einzige Regel; man lernt die Kombination."
+   },
+   "contrast": {
+    "es": "Español: tener hambre/sed/tiempo; estar cansado/contento/enfermo. Alemán: Hunger/Durst/Zeit haben; müde/froh/krank sein.",
+    "de": "Spanisch: tener hambre/sed/tiempo; estar cansado/contento/enfermo. Deutsch: Hunger/Durst/Zeit haben; müde/froh/krank sein."
+   },
+   "examples": [
+    {
+     "l1": "Tengo hambre.",
+     "l2": "Ich habe Hunger.",
+     "hint": {
+      "es": "haben + Hunger",
+      "de": "haben + Hunger"
+     }
+    },
+    {
+     "l1": "Tengo un hermano y una hermana.",
+     "l2": "Ich habe einen Bruder und eine Schwester.",
+     "hint": {
+      "es": "posesión/relación: haben",
+      "de": "Besitz/Beziehung: haben"
+     }
+    },
+    {
+     "l1": "Estoy cansado.",
+     "l2": "Ich bin müde.",
+     "hint": {
+      "es": "estado: sein",
+      "de": "Zustand: sein"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich bin Hunger.",
+    "correct": "Ich habe Hunger.",
+    "why": {
+     "es": "En alemán 'Hunger' va con haben: Ich habe Hunger.",
+     "de": "Im Deutschen steht 'Hunger' mit haben: Ich habe Hunger."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: '¿Tienes sed?'",
+     "de": "Übersetze: '¿Tienes sed?'"
+    },
+    "solution": "Hast du Durst?",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_bhv_001"
+   ],
+   "tags": [
+    "haben",
+    "sein",
+    "states",
+    "tener"
+   ]
+  },
+  {
+   "id": "gr_a1_de_bhv_003",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 30,
+   "title": {
+    "es": "haben: posesión y relaciones, sin 'have got'",
+    "de": "haben: Besitz und Beziehungen, ohne 'have got'"
+   },
+   "summary": {
+    "es": "El español 'tener' corresponde a 'haben'; no existe una construcción especial con 'got'.",
+    "de": "Spanisch 'tener' entspricht 'haben'; eine Sonderform mit 'got' gibt es nicht."
+   },
+   "explanation": {
+    "es": "Alemán: 'Ich habe ein Auto' (tengo un coche), 'Sie hat zwei Brüder' (ella tiene dos hermanos). Preguntas por inversión: 'Hast du ein Auto?' Negación con kein: 'Ich habe kein Auto.' No se usa 'got' ni un auxiliar especial. En tercera persona: hat.",
+    "de": "Deutsch: 'Ich habe ein Auto' (tengo un coche), 'Sie hat zwei Brüder' (ella tiene dos hermanos). Fragen durch Inversion: 'Hast du ein Auto?' Verneinung mit kein: 'Ich habe kein Auto.' 'got' oder ein besonderes Hilfsverb gibt es nicht. Dritte Person: hat."
+   },
+   "contrast": {
+    "es": "Español: tener + objeto; pregunta con entonación/inversión. Alemán: haben + Akkusativ; pregunta con inversión; negación mit kein.",
+    "de": "Spanisch: tener + Objekt; Frage mit Intonation/Inversion. Deutsch: haben + Akkusativ; Frage mit Inversion; Verneinung mit kein."
+   },
+   "examples": [
+    {
+     "l1": "Tengo un coche.",
+     "l2": "Ich habe ein Auto."
+    },
+    {
+     "l1": "¿Tienes hermanos?",
+     "l2": "Hast du Geschwister?",
+     "hint": {
+      "es": "pregunta por inversión",
+      "de": "Frage durch Inversion"
+     }
+    },
+    {
+     "l1": "Ella no tiene tiempo.",
+     "l2": "Sie hat keine Zeit.",
+     "hint": {
+      "es": "kein/keine",
+      "de": "kein/keine"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Hast du got ein Auto?",
+    "correct": "Hast du ein Auto?",
+    "why": {
+     "es": "El alemán no usa 'got'. La pregunta se forma solo con la inversión.",
+     "de": "Deutsch nutzt kein 'got'. Die Frage entsteht nur durch Inversion."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Tengo un hermano.'",
+     "de": "Übersetze: 'Tengo un hermano.'"
+    },
+    "solution": "Ich habe einen Bruder.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_bhv_002"
+   ],
+   "tags": [
+    "haben",
+    "possession",
+    "questions"
+   ]
+  },
+  {
+   "id": "gr_a1_de_mdl_001",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 10,
+   "title": {
+    "es": "Verbos modales: modal + infinitivo al final",
+    "de": "Modalverben: Modalverb + Infinitiv am Ende"
+   },
+   "summary": {
+    "es": "El alemán coloca el infinitivo al final: 'Ich kann schwimmen'; sin 'zu'.",
+    "de": "Deutsch stellt den Infinitiv ans Ende: 'Ich kann schwimmen'; ohne 'zu'."
+   },
+   "explanation": {
+    "es": "Español: 'Puedo nadar' (modal + infinitivo). Alemán: 'Ich kann schwimmen' (modal en segunda posición, infinitivo al final). No se usa 'zu': 'Ich kann schwimmen', no 'Ich kann zu schwimmen'. Los modales cambian de forma: ich kann, du kannst, er/sie/es kann, wir können, ihr könnt, sie/Sie können. En tercera persona singular no hay -t: er kann.",
+    "de": "Spanisch: 'Puedo nadar' (Modal + Infinitiv). Deutsch: 'Ich kann schwimmen' (Modal an zweiter Stelle, Infinitiv am Ende). Kein 'zu': 'Ich kann schwimmen', nicht 'Ich kann zu schwimmen'. Die Modalverben ändern sich: ich kann, du kannst, er/sie/es kann, wir können, ihr könnt, sie/Sie können. In der dritten Person Singular gibt es kein -t: er kann."
+   },
+   "contrast": {
+    "es": "Español: modal conjugado + infinitivo. Alemán: modal conjugado en posición 2 + infinitivo al final, sin zu; formas irregulares.",
+    "de": "Spanisch: konjugiertes Modal + Infinitiv. Deutsch: konjugiertes Modal an Position 2 + Infinitiv am Ende, ohne zu; unregelmäßige Formen."
+   },
+   "examples": [
+    {
+     "l1": "Puedo nadar.",
+     "l2": "Ich kann schwimmen."
+    },
+    {
+     "l1": "Ella puede cocinar muy bien.",
+     "l2": "Sie kann sehr gut kochen.",
+     "hint": {
+      "es": "infinitivo al final",
+      "de": "Infinitiv am Ende"
+     }
+    },
+    {
+     "l1": "¿Tienes que levantarte temprano mañana?",
+     "l2": "Musst du morgen früh aufstehen?",
+     "hint": {
+      "es": "aufstehen separable al final",
+      "de": "aufstehen trennbar am Ende"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich kann zu schwimmen.",
+    "correct": "Ich kann schwimmen.",
+    "why": {
+     "es": "Después de un verbo modal, el infinitivo va sin 'zu'.",
+     "de": "Nach einem Modalverb steht der Infinitiv ohne 'zu'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Él puede correr muy rápido.'",
+     "de": "Übersetze: 'Él puede correr muy rápido.'"
+    },
+    "solution": "Er kann sehr schnell laufen.",
+    "accepted": []
+   },
+   "tags": [
+    "modal_verbs",
+    "kann",
+    "infinitive"
+   ]
+  },
+  {
+   "id": "gr_a1_de_mdl_002",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 20,
+   "title": {
+    "es": "no debes = du darfst nicht; no tienes que = du musst nicht",
+    "de": "no debes = du darfst nicht; no tienes que = du musst nicht"
+   },
+   "summary": {
+    "es": "Prohibición y falta de necesidad se expresan con verbos distintos: dürfen nicht frente a nicht müssen.",
+    "de": "Verbot und fehlende Notwendigkeit nutzen verschiedene Verben: dürfen nicht gegenüber nicht müssen."
+   },
+   "explanation": {
+    "es": "Español: 'No debes fumar' = prohibición; alemán: 'Du darfst nicht rauchen.' Español: 'No tienes que venir' = no es necesario; alemán: 'Du musst nicht kommen.' 'müssen' negado significa 'no hace falta'; 'dürfen' negado significa 'no está permitido'. Para obligación afirmativa se usa 'müssen' o 'haben zu': 'Ich muss früh aufstehen.'",
+    "de": "Spanisch: 'No debes fumar' = Verbot; Deutsch: 'Du darfst nicht rauchen.' Spanisch: 'No tienes que venir' = nicht nötig; Deutsch: 'Du musst nicht kommen.' Verneintes 'müssen' bedeutet 'nicht nötig'; verneintes 'dürfen' bedeutet 'nicht erlaubt'. Für bejahte Pflicht steht 'müssen' oder 'haben zu': 'Ich muss früh aufstehen.'"
+   },
+   "contrast": {
+    "es": "Español: no debes = prohibición; no tienes que = falta de necesidad. Alemán: nicht dürfen = prohibición; nicht müssen = falta de necesidad.",
+    "de": "Spanisch: no debes = Verbot; no tienes que = keine Notwendigkeit. Deutsch: nicht dürfen = Verbot; nicht müssen = keine Notwendigkeit."
+   },
+   "examples": [
+    {
+     "l1": "No debes aparcar aquí.",
+     "l2": "Du darfst hier nicht parken.",
+     "hint": {
+      "es": "prohibición: dürfen nicht",
+      "de": "Verbot: dürfen nicht"
+     }
+    },
+    {
+     "l1": "No tienes que pagar, es gratis.",
+     "l2": "Du musst nicht bezahlen, es ist gratis.",
+     "hint": {
+      "es": "no es necesario: nicht müssen",
+      "de": "nicht nötig: nicht müssen"
+     }
+    },
+    {
+     "l1": "Tengo que levantarme temprano.",
+     "l2": "Ich muss früh aufstehen.",
+     "hint": {
+      "es": "obligación: müssen",
+      "de": "Pflicht: müssen"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Du musst nicht rauchen. (cuando significa prohibición)",
+    "correct": "Du darfst nicht rauchen.",
+    "why": {
+     "es": "Para una prohibición se usa 'nicht dürfen'. 'nicht müssen' significa que no es necesario.",
+     "de": "Für ein Verbot steht 'nicht dürfen'. 'nicht müssen' bedeutet, dass es nicht nötig ist."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Aquí no puedes hacer fotos.'",
+     "de": "Übersetze: 'Aquí no puedes hacer fotos.'"
+    },
+    "solution": "Hier darfst du nicht fotografieren.",
+    "accepted": [
+     "Hier kannst du nicht fotografieren."
+    ]
+   },
+   "tags": [
+    "modal_verbs",
+    "duerfen",
+    "muessen",
+    "prohibition"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1643 @@
+{
+ "schema_version": "2.0.0",
+ "content_version": "0.1.0",
+ "generated": "2026-12-19",
+ "framework": "CEFR",
+ "direction": {
+  "l1": "es",
+  "l2": "el"
+ },
+ "ui_languages": [
+  "es"
+ ],
+ "l1_variant": "es-ES",
+ "l2_variant": "el-GR",
+ "content_status": "draft",
+ "review": {
+  "status": "draft",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "sources": [
+   "CEFR A1 descriptors",
+   "Πιστοποίηση Ελληνομάθειας A1 (Κέντρο Ελληνικής Γλώσσας)",
+   "Programas de griego moderno A1 (universidades)",
+   "Gramáticas contrastivas español-griego"
+  ]
+ },
+ "field_docs": {
+  "id": "estable, único, nunca reutilizar. Prefijo L2 recomendado, p. ej. gr_a1_el_syn_001 (clave de progreso).",
+  "level": "Nivel MCER, p. ej. A1.",
+  "category": "ID de una categoría de categories.",
+  "order": "Orden dentro de la categoría, en pasos de 10.",
+  "title": "Título de interfaz, indexado por ui_languages.",
+  "summary": "Una frase para la vista de lista, indexada por ui_languages.",
+  "explanation": "Explicación detallada, indexada por ui_languages.",
+  "contrast": "Diferencia clave L1-L2, indexada por ui_languages.",
+  "examples": "Lista de {l1, l2, hint?}; hint indexado por ui_languages.",
+  "pitfall": "{wrong, correct, why}; wrong/correct en L2, why indexado por ui_languages.",
+  "quick_check": "{task (ui_languages), solution (L2), accepted (L2, opcional)}.",
+  "prerequisites": "Opcional, IDs de bloques que deberían leerse antes.",
+  "exam_focus": "Opcional, indicación de examen, indexada por ui_languages.",
+  "tags": "Palabras clave libres para filtro/búsqueda."
+ },
+ "levels": [
+  "A1"
+ ],
+ "levels_info": [
+  {
+   "level": "A1",
+   "title": {
+    "es": "Primeros pasos"
+   },
+   "can_do": {
+    "es": "Comprender y formar frases sencillas sobre uno mismo y la vida cotidiana."
+   },
+   "exams": [
+    "Πιστοποίηση Ελληνομάθειας A1 (ΚΕΓ)",
+    "Exámenes de griego moderno A1"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": "sentence_structure",
+   "order": 1,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Estructura de la oración y orden de palabras"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "verbs_tenses",
+   "order": 2,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Verbos y tiempos"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "be_and_have",
+   "order": 3,
+   "scope": "el",
+   "parent": "verbs_tenses",
+   "title": {
+    "es": "είμαι y έχω"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "modal_verbs",
+   "order": 4,
+   "scope": "el",
+   "parent": "verbs_tenses",
+   "title": {
+    "es": "Verbos modales"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "questions_negation",
+   "order": 5,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Preguntas y negación"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "nouns_articles",
+   "order": 6,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Sustantivos y artículos"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "determiners_quantifiers",
+   "order": 7,
+   "scope": "shared",
+   "parent": "nouns_articles",
+   "title": {
+    "es": "Determinantes y cuantificadores"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "pronouns",
+   "order": 8,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Pronombres"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "adjectives_adverbs",
+   "order": 9,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Adjetivos, adverbios y comparación"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "prepositions",
+   "order": 10,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "es": "Preposiciones"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "conjunctions",
+   "order": 11,
+   "scope": "shared",
+   "parent": "sentence_structure",
+   "title": {
+    "es": "Conjunciones"
+   },
+   "levels": [
+    "A1"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "gr_a1_el_syn_001",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 10,
+   "title": {
+    "es": "Orden básico: sujeto, verbo y objeto"
+   },
+   "summary": {
+    "es": "El español y el griego comparten el orden SVO, pero el griego omite más el sujeto y no tiene la 'a' personal."
+   },
+   "explanation": {
+    "es": "En griego, como en español, la oración afirmativa suele seguir el orden sujeto-verbo-objeto: 'Εγώ μιλάω ισπανικά'. Sin embargo, el griego omite el pronombre sujeto con mucha más frecuencia porque la terminación del verbo ya indica la persona: 'Μιλάω ισπανικά' es suficiente. En español también se omite el sujeto, pero el griego lo hace de forma más sistemática. Otra diferencia clave es que el griego no tiene la 'a' personal del español: 'Veo a Juan' se dice 'Βλέπω τον Γιάννη', con artículo en acusativo y sin preposición."
+   },
+   "contrast": {
+    "es": "Español: 'Veo a Juan' con preposición personal 'a'. Griego: 'Βλέπω τον Γιάννη' con artículo en acusativo; no existe una preposición equivalente a la 'a' personal."
+   },
+   "examples": [
+    {
+     "l1": "Yo hablo español.",
+     "l2": "Εγώ μιλάω ισπανικά.",
+     "hint": {
+      "es": "El pronombre sujeto es opcional."
+     }
+    },
+    {
+     "l1": "Veo a María.",
+     "l2": "Βλέπω τη Μαρία.",
+     "hint": {
+      "es": "Sin 'a' personal; artículo en acusativo."
+     }
+    },
+    {
+     "l1": "¿Dónde vives?",
+     "l2": "Πού μένεις;",
+     "hint": {
+      "es": "Sin auxiliar; el verbo sigue al interrogativo."
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Βλέπω σε Μαρία.",
+    "correct": "Βλέπω τη Μαρία.",
+    "why": {
+     "es": "El griego marca el objeto directo con el artículo en acusativo, no con la preposición σε."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Veo a Juan.'"
+    },
+    "solution": "Βλέπω τον Γιάννη.",
+    "accepted": [
+     "Βλέπω τον Γιάννη."
+    ]
+   },
+   "tags": [
+    "word_order",
+    "svo",
+    "personal_a",
+    "subject_omission"
+   ]
+  },
+  {
+   "id": "gr_a1_el_syn_002",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 20,
+   "title": {
+    "es": "υπάρχει / υπάρχουν frente a 'hay'"
+   },
+   "summary": {
+    "es": "El español usa 'hay' invariable; el griego concuerda en singular o plural."
+   },
+   "explanation": {
+    "es": "Para expresar existencia, el español usa 'hay' tanto para singular como para plural: 'Hay un parque', 'Hay dos parques'. El griego usa υπάρχει para el singular y υπάρχουν para el plural: 'Υπάρχει ένα πάρκο', 'Υπάρχουν δύο πάρκα'. El verbo concuerda con lo que existe. En preguntas, υπάρχει/υπάρχουν no necesita auxiliar: 'Υπάρχει φαρμακείο εδώ;'."
+   },
+   "contrast": {
+    "es": "Español: 'hay' no cambia. Griego: υπάρχει con singular, υπάρχουν con plural."
+   },
+   "examples": [
+    {
+     "l1": "Hay un supermercado cerca.",
+     "l2": "Υπάρχει ένα σούπερ μάρκετ κοντά.",
+     "hint": {
+      "es": "Singular: υπάρχει."
+     }
+    },
+    {
+     "l1": "Hay dos baños.",
+     "l2": "Υπάρχουν δύο μπάνια.",
+     "hint": {
+      "es": "Plural: υπάρχουν."
+     }
+    },
+    {
+     "l1": "¿Hay una farmacia aquí?",
+     "l2": "Υπάρχει φαρμακείο εδώ;",
+     "hint": {
+      "es": "Pregunta sin auxiliar."
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Υπάρχει δύο μπάνια.",
+    "correct": "Υπάρχουν δύο μπάνια.",
+    "why": {
+     "es": "El verbo debe concordar con el sujeto plural que sigue."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Hay dos baños.'"
+    },
+    "solution": "Υπάρχουν δύο μπάνια.",
+    "accepted": [
+     "Υπάρχουν δύο μπάνια."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_el_syn_001"
+   ],
+   "tags": [
+    "existential",
+    "υπάρχει",
+    "agreement"
+   ]
+  },
+  {
+   "id": "gr_a1_el_syn_003",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 30,
+   "title": {
+    "es": "Imperativo: orden positiva y negativa"
+   },
+   "summary": {
+    "es": "El griego usa imperativo propio en afirmativa, pero la negativa se construye con μην + subjuntivo."
+   },
+   "explanation": {
+    "es": "El imperativo griego de segunda persona singular suele terminar en -ε: 'Άνοιξε την πόρτα!' Para varias personas se usa -τε: 'Ανοίξτε την πόρτα, παρακαλώ'. La negativa no se forma con el imperativo, sino con μην + subjuntivo: 'Μην ανοίξεις την πόρτα!' Esto se parece al español 'No abras la puerta', que también usa subjuntivo. El griego no necesita pronombre sujeto en el imperativo."
+   },
+   "contrast": {
+    "es": "Español: '¡Abre!' / '¡No abras!'. Griego: 'Άνοιξε!' / 'Μην ανοίξεις!' La negativa griega exige μην y forma de subjuntivo."
+   },
+   "examples": [
+    {
+     "l1": "¡Abre la puerta!",
+     "l2": "Άνοιξε την πόρτα!",
+     "hint": {
+      "es": "Imperativo singular, sin sujeto."
+     }
+    },
+    {
+     "l1": "Abra la puerta, por favor.",
+     "l2": "Ανοίξτε την πόρτα, παρακαλώ.",
+     "hint": {
+      "es": "Forma de cortesía con -τε."
+     }
+    },
+    {
+     "l1": "¡No abras la puerta!",
+     "l2": "Μην ανοίξεις την πόρτα!",
+     "hint": {
+      "es": "Negativa con μην + subjuntivo."
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Μη ανοίξεις την πόρτα!",
+    "correct": "Μην ανοίξεις την πόρτα!",
+    "why": {
+     "es": "Ante vocal se usa μην, no μη."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'No abras la puerta.'"
+    },
+    "solution": "Μην ανοίξεις την πόρτα.",
+    "accepted": [
+     "Μην ανοίξεις την πόρτα!"
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_el_syn_001"
+   ],
+   "tags": [
+    "imperative",
+    "μην",
+    "subjunctive",
+    "politeness"
+   ]
+  },
+  {
+   "id": "gr_a1_el_con_001",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 10,
+   "title": {
+    "es": "και, αλλά, ή, γιατί y επειδή"
+   },
+   "summary": {
+    "es": "Las conjunciones básicas no cambian el orden de palabras; 'γιατί' sirve para preguntar y para explicar."
+   },
+   "explanation": {
+    "es": "και significa 'y', αλλά 'pero', ή 'o'. No alteran el orden de la oración: 'Μιλάω ελληνικά και ισπανικά'. Para 'porque' se usan γιατί y επειδή; επειδή es algo más formal. γιατί también significa 'por qué' en preguntas: 'Γιατί δεν έρχεσαι;' = '¿Por qué no vienes?'. El orden de la oración subordinada no cambia, a diferencia de lo que ocurre en alemán, pero sí es importante no usar επειδή para preguntar."
+   },
+   "contrast": {
+    "es": "Español: 'porque' / '¿por qué?'. Griego: γιατί puede ser ambos; επειδή solo 'porque' y más formal."
+   },
+   "examples": [
+    {
+     "l1": "Hablo griego porque me gusta.",
+     "l2": "Μιλάω ελληνικά γιατί μου αρέσει.",
+     "hint": {
+      "es": "γιατί = porque."
+     }
+    },
+    {
+     "l1": "¿Por qué no vienes?",
+     "l2": "Γιατί δεν έρχεσαι;",
+     "hint": {
+      "es": "γιατί = por qué."
+     }
+    },
+    {
+     "l1": "Es caro, pero es bueno.",
+     "l2": "Είναι ακριβό, αλλά είναι καλό.",
+     "hint": {
+      "es": "αλλά = pero."
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Επειδή δεν έρχεσαι;",
+    "correct": "Γιατί δεν έρχεσαι;",
+    "why": {
+     "es": "Para preguntar '¿por qué?' se usa γιατί; επειδή no introduce preguntas directas de este tipo."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Hablo griego porque me gusta.'"
+    },
+    "solution": "Μιλάω ελληνικά γιατί μου αρέσει.",
+    "accepted": [
+     "Μιλάω ελληνικά επειδή μου αρέσει."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_el_syn_001"
+   ],
+   "tags": [
+    "conjunctions",
+    "γιατί",
+    "επειδή",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_el_vrb_001",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 10,
+   "title": {
+    "es": "Presente de indicativo: hábitos y hechos"
+   },
+   "summary": {
+    "es": "El presente griego cubre hábitos y acciones actuales; las terminaciones personales son obligatorias."
+   },
+   "explanation": {
+    "es": "El presente griego se usa para hábitos, hechos y también para lo que ocurre ahora. Los verbos de la primera conjugación terminan en -ω: γράφω, μένω, δουλεύω. Las terminaciones son -ω, -εις, -ει, -ουμε, -ετε, -ουν. Los verbos contractos de la segunda conjugación terminan en -ώ: μιλάω/μιλώ, αγαπώ. El pronombre sujeto se omite normalmente: 'Δουλεύω κάθε μέρα' es suficiente. El español también omite sujetos, pero el griego es aún más constante."
+   },
+   "contrast": {
+    "es": "Español: tres conjugaciones (-ar, -er, -ir). Griego: dos conjugaciones principales (-ω y -ώ), con terminaciones personales muy regulares."
+   },
+   "examples": [
+    {
+     "l1": "Vivo en Atenas.",
+     "l2": "Μένω στην Αθήνα.",
+     "hint": {
+      "es": "Verbo en -ω."
+     }
+    },
+    {
+     "l1": "Hablo griego.",
+     "l2": "Μιλάω ελληνικά.",
+     "hint": {
+      "es": "Verbo contracto en -άω."
+     }
+    },
+    {
+     "l1": "Ella trabaja todos los días.",
+     "l2": "Αυτή δουλεύει κάθε μέρα.",
+     "hint": {
+      "es": "Tercera persona singular en -ει."
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Αυτός δουλεύω.",
+    "correct": "Αυτός δουλεύει.",
+    "why": {
+     "es": "La terminación debe corresponder a la tercera persona singular."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Ella trabaja todos los días.'"
+    },
+    "solution": "Αυτή δουλεύει κάθε μέρα.",
+    "accepted": [
+     "Δουλεύει κάθε μέρα."
+    ]
+   },
+   "exam_focus": {
+    "es": "El presente y las terminaciones personales son un punto central en las pruebas A1 de griego moderno."
+   },
+   "tags": [
+    "present",
+    "conjugation",
+    "pro_drop",
+    "third_person"
+   ]
+  },
+  {
+   "id": "gr_a1_el_vrb_002",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 20,
+   "title": {
+    "es": "Presente griego frente a 'estar + gerundio'"
+   },
+   "summary": {
+    "es": "El griego no usa una perífrasis progresiva: 'estoy trabajando' se traduce con el presente simple."
+   },
+   "explanation": {
+    "es": "El español distingue 'trabajo' y 'estoy trabajando'. El griego no grammaticaliza esa diferencia: para una acción en curso se usa el presente: 'Δουλεύω τώρα' = 'Estoy trabajando ahora'. No existe una construcción productiva equivalente a 'estar + gerundio'. Por eso, 'Είμαι δουλεύοντας' no es correcto en griego moderno estándar. El contexto o adverbios como τώρα, αυτή τη στιγμή indican que la acción está en curso."
+   },
+   "contrast": {
+    "es": "Español: presente simple para hábitos, estar + gerundio para lo que ocurre ahora. Griego: el presente cubre ambos usos."
+   },
+   "examples": [
+    {
+     "l1": "Estoy trabajando ahora.",
+     "l2": "Δουλεύω τώρα.",
+     "hint": {
+      "es": "Presente griego, no perífrasis."
+     }
+    },
+    {
+     "l1": "¿Qué estás haciendo?",
+     "l2": "Τι κάνεις;",
+     "hint": {
+      "es": "Presente simple."
+     }
+    },
+    {
+     "l1": "Está durmiendo.",
+     "l2": "Κοιμάται.",
+     "hint": {
+      "es": "No se usa 'είναι κοιμισμένος' para la acción."
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Είμαι δουλεύοντας.",
+    "correct": "Δουλεύω.",
+    "why": {
+     "es": "El griego moderno no forma el progresivo con είμαι + gerundio; usa el presente."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Estoy trabajando ahora.'"
+    },
+    "solution": "Δουλεύω τώρα.",
+    "accepted": [
+     "Δουλεύω τώρα."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_el_vrb_001"
+   ],
+   "tags": [
+    "present",
+    "progressive",
+    "contrast"
+   ]
+  },
+  {
+   "id": "gr_a1_el_mdl_001",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 10,
+   "title": {
+    "es": "μπορώ, θέλω y πρέπει + να"
+   },
+   "summary": {
+    "es": "El griego no usa infinitivo tras los modales: usa να + verbo conjugado."
+   },
+   "explanation": {
+    "es": "El español combina modales con infinitivo: 'puedo ir', 'quiero comer', 'tengo que salir'. El griego usa να + verbo conjugado: 'Μπορώ να πάω', 'Θέλω να φάω', 'Πρέπει να φύγω'. La partícula να es obligatoria y el verbo que sigue tiene forma personal. πρέπει es impersonal y solo aparece en tercera persona singular: 'πρέπει να...'. μπορώ expresa capacidad o permiso; θέλω expresa deseo."
+   },
+   "contrast": {
+    "es": "Español: modal + infinitivo. Griego: modal + να + verbo conjugado. No existe un infinitivo equivalente a 'ir', 'comer', 'salir'."
+   },
+   "examples": [
+    {
+     "l1": "Puedo ir.",
+     "l2": "Μπορώ να πάω.",
+     "hint": {
+      "es": "να + verbo conjugado."
+     }
+    },
+    {
+     "l1": "Quiero comer.",
+     "l2": "Θέλω να φάω.",
+     "hint": {
+      "es": "No 'θέλω φαγητό' para esta estructura."
+     }
+    },
+    {
+     "l1": "Tengo que irme.",
+     "l2": "Πρέπει να φύγω.",
+     "hint": {
+      "es": "πρέπει es impersonal."
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Μπορώ πάω.",
+    "correct": "Μπορώ να πάω.",
+    "why": {
+     "es": "Entre el modal y el verbo principal se necesita να."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Quiero comer.'"
+    },
+    "solution": "Θέλω να φάω.",
+    "accepted": [
+     "Θέλω να φάω."
+    ]
+   },
+   "tags": [
+    "modals",
+    "να",
+    "subjunctive",
+    "infinitive"
+   ]
+  },
+  {
+   "id": "gr_a1_el_mdl_002",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 20,
+   "title": {
+    "es": "δεν πρέπει να frente a δεν χρειάζεται να"
+   },
+   "summary": {
+    "es": "δεν πρέπει να = prohibición; δεν χρειάζεται να = no hace falta."
+   },
+   "explanation": {
+    "es": "El español distingue 'no debes' (prohibición) de 'no tienes que' (no necesidad). El griego hace una distinción parecida: 'Δεν πρέπει να καπνίζεις εδώ' significa 'No debes fumar aquí' o 'Está prohibido fumar aquí'. Para 'no hace falta' se usa 'Δεν χρειάζεται να έρθεις' = 'No tienes que venir'. Usar δεν πρέπει να para 'no hace falta' puede sonar a prohibición."
+   },
+   "contrast": {
+    "es": "Español: 'no debes' / 'no tienes que'. Griego: δεν πρέπει να / δεν χρειάζεται να."
+   },
+   "examples": [
+    {
+     "l1": "No debes fumar aquí.",
+     "l2": "Δεν πρέπει να καπνίζεις εδώ.",
+     "hint": {
+      "es": "Prohibición."
+     }
+    },
+    {
+     "l1": "No tienes que venir.",
+     "l2": "Δεν χρειάζεται να έρθεις.",
+     "hint": {
+      "es": "No necesidad."
+     }
+    },
+    {
+     "l1": "No hace falta que pagues.",
+     "l2": "Δεν χρειάζεται να πληρώσεις.",
+     "hint": {
+      "es": "No es obligatorio."
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Δεν πρέπει να έρθεις.",
+    "correct": "Δεν χρειάζεται να έρθεις.",
+    "why": {
+     "es": "Si quieres decir 'no hace falta', δεν πρέπει να puede entenderse como prohibición."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'No hace falta que vengas.'"
+    },
+    "solution": "Δεν χρειάζεται να έρθεις.",
+    "accepted": [
+     "Δεν χρειάζεται να έρθεις."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_el_mdl_001"
+   ],
+   "tags": [
+    "modals",
+    "πρέπει",
+    "χρειάζεται",
+    "prohibition",
+    "necessity"
+   ]
+  },
+  {
+   "id": "gr_a1_el_qst_001",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 10,
+   "title": {
+    "es": "Preguntas y negación con δεν"
+   },
+   "summary": {
+    "es": "El griego pregunta sin auxiliar y niega con δεν delante del verbo."
+   },
+   "explanation": {
+    "es": "Las preguntas de sí/no en griego suelen tener el mismo orden que la afirmación, con entonación ascendente y el signo ';': 'Μιλάς ελληνικά;'. No se usa un auxiliar como 'do'. La negación se forma con δεν delante del verbo: 'Δεν μιλάω ελληνικά'. El español también pregunta sin auxiliar y niega con 'no', pero cambia la puntuación con '¿?' y '¿'. En griego, el signo de interrogación es ';' y no se invierte la estructura."
+   },
+   "contrast": {
+    "es": "Español: '¿Hablas griego?' / 'No hablo griego'. Griego: 'Μιλάς ελληνικά;' / 'Δεν μιλάω ελληνικά'. La negación δεν es preverbal."
+   },
+   "examples": [
+    {
+     "l1": "¿Hablas griego?",
+     "l2": "Μιλάς ελληνικά;",
+     "hint": {
+      "es": "Sin auxiliar; entonación ascendente."
+     }
+    },
+    {
+     "l1": "No hablo griego.",
+     "l2": "Δεν μιλάω ελληνικά.",
+     "hint": {
+      "es": "δεν + verbo."
+     }
+    },
+    {
+     "l1": "¿Vienes?",
+     "l2": "Έρχεσαι;",
+     "hint": {
+      "es": "Pregunta directa sin inversión."
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Μιλάω δεν ελληνικά.",
+    "correct": "Δεν μιλάω ελληνικά.",
+    "why": {
+     "es": "δεν debe ir delante del verbo, no después."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'No hablo griego.'"
+    },
+    "solution": "Δεν μιλάω ελληνικά.",
+    "accepted": [
+     "Δεν μιλάω ελληνικά."
+    ]
+   },
+   "exam_focus": {
+    "es": "La negación con δεν y las preguntas sin auxiliar se evalúan con frecuencia en A1."
+   },
+   "tags": [
+    "questions",
+    "negation",
+    "δεν",
+    "intonation"
+   ]
+  },
+  {
+   "id": "gr_a1_el_qst_002",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 20,
+   "title": {
+    "es": "Interrogativos: πού, πώς, τι, ποιος..."
+   },
+   "summary": {
+    "es": "Los interrogativos griegos van al principio y no necesitan auxiliar; ποιος concuerda en género y número."
+   },
+   "explanation": {
+    "es": "Los interrogativos más frecuentes en A1 son πού (dónde), πώς (cómo), τι (qué), ποιος/ποια/ποιο (quién/quién/cuál), πότε (cuándo), γιατί (por qué) y πόσο (cuánto). No se usa auxiliar: 'Πού μένεις;' = '¿Dónde vives?'. ποιος concuerda con el género y el número: 'Ποιος είναι;' (él), 'Ποια είναι;' (ella), 'Ποιοι είναι;' (ellos)."
+   },
+   "contrast": {
+    "es": "Español: '¿Quién es?' / '¿Quiénes son?'. Griego: ποιος/ποια/ποιο/ποιοι/ποιες/ποια, con concordancia de género y número."
+   },
+   "examples": [
+    {
+     "l1": "¿Dónde vives?",
+     "l2": "Πού μένεις;",
+     "hint": {
+      "es": "πού = dónde."
+     }
+    },
+    {
+     "l1": "¿Qué es esto?",
+     "l2": "Τι είναι αυτό;",
+     "hint": {
+      "es": "τι = qué."
+     }
+    },
+    {
+     "l1": "¿Quién es?",
+     "l2": "Ποιος είναι;",
+     "hint": {
+      "es": "ποιος para masculino singular."
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ποιος είναι αυτή;",
+    "correct": "Ποια είναι αυτή;",
+    "why": {
+     "es": "El interrogativo debe concordar con el género del referente."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: '¿Dónde vives?'"
+    },
+    "solution": "Πού μένεις;",
+    "accepted": [
+     "Πού μένεις;"
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_el_qst_001"
+   ],
+   "tags": [
+    "wh_questions",
+    "question_words",
+    "ποιος",
+    "agreement"
+   ]
+  },
+  {
+   "id": "gr_a1_el_qst_003",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 30,
+   "title": {
+    "es": "Respuestas cortas: repetir el verbo"
+   },
+   "summary": {
+    "es": "El griego suele responder con ναι/όχι + verbo; δεν solo no puede formar una respuesta completa."
+   },
+   "explanation": {
+    "es": "A una pregunta de sí/no, el español puede responder solo 'Sí' o 'No'. El griego suele repetir el verbo: 'Μιλάς ελληνικά; — Ναι, μιλάω.' / 'Όχι, δεν μιλάω.' Con είμαι: 'Είσαι φοιτητής; — Ναι, είμαι.' / 'Όχι, δεν είμαι.' Una respuesta como 'Όχι, δεν.' es incompleta. En contextos informales se oye a veces solo ναι/όχι, pero en A1 conviene practicar la respuesta con verbo."
+   },
+   "contrast": {
+    "es": "Español: '¿Hablas griego? — Sí.' Griego: 'Μιλάς ελληνικά; — Ναι, μιλάω.' El verbo se repite."
+   },
+   "examples": [
+    {
+     "l1": "¿Hablas griego? — Sí.",
+     "l2": "Μιλάς ελληνικά; — Ναι, μιλάω.",
+     "hint": {
+      "es": "Se repite el verbo."
+     }
+    },
+    {
+     "l1": "¿Eres estudiante? — No.",
+     "l2": "Είσαι φοιτητής; — Όχι, δεν είμαι.",
+     "hint": {
+      "es": "δεν + verbo."
+     }
+    },
+    {
+     "l1": "¿Quieres café? — Sí.",
+     "l2": "Θέλεις καφέ; — Ναι, θέλω.",
+     "hint": {
+      "es": "Se repite θέλω."
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Όχι, δεν.",
+    "correct": "Όχι, δεν είμαι.",
+    "why": {
+     "es": "δεν necesita un verbo; por sí solo no forma una respuesta completa."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Contesta brevemente: '¿Eres estudiante? — No.'"
+    },
+    "solution": "Όχι, δεν είμαι.",
+    "accepted": [
+     "Όχι, δεν είμαι."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_el_qst_001"
+   ],
+   "tags": [
+    "short_answers",
+    "verb_echo",
+    "questions"
+   ]
+  },
+  {
+   "id": "gr_a1_el_nou_001",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 10,
+   "title": {
+    "es": "Género, artículo definido y casos"
+   },
+   "summary": {
+    "es": "El griego tiene tres géneros y declina el artículo por caso; el español tiene dos géneros y no tiene casos."
+   },
+   "explanation": {
+    "es": "El griego tiene masculino, femenino y neutro. El artículo definido cambia según el caso: nominativo ο/η/το, acusativo τον/την/το, genitivo του/της/του; en plural οι/οι/τα, τους/τις/τα, των/των/των. El español solo distingue género y número: el/la, los/las. Además, el griego usa artículo definido con nombres propios de persona: 'Ο Γιάννης' frente a 'Juan'. El artículo indefinido griego es ένας/μία/ένα y no suele usarse en plural."
+   },
+   "contrast": {
+    "es": "Español: dos géneros, artículo sin caso, 'Juan' sin artículo. Griego: tres géneros, artículo con caso, 'Ο Γιάννης' con artículo."
+   },
+   "examples": [
+    {
+     "l1": "Tengo un hermano.",
+     "l2": "Έχω έναν αδελφό.",
+     "hint": {
+      "es": "Acusativo masculino: έναν."
+     }
+    },
+    {
+     "l1": "Veo a la mujer.",
+     "l2": "Βλέπω τη γυναίκα.",
+     "hint": {
+      "es": "Acusativo femenino: τη; sin 'a' personal."
+     }
+    },
+    {
+     "l1": "El libro de María.",
+     "l2": "Το βιβλίο της Μαρίας.",
+     "hint": {
+      "es": "Genitivo: της."
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Βλέπω ο Γιάννης.",
+    "correct": "Βλέπω τον Γιάννη.",
+    "why": {
+     "es": "El objeto directo necesita artículo en acusativo, no en nominativo."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Veo al niño.'"
+    },
+    "solution": "Βλέπω το παιδί.",
+    "accepted": [
+     "Βλέπω το παιδί."
+    ]
+   },
+   "exam_focus": {
+    "es": "El artículo y los casos nominativo/acusativo son básicos en A1."
+   },
+   "tags": [
+    "gender",
+    "articles",
+    "cases",
+    "accusative"
+   ]
+  },
+  {
+   "id": "gr_a1_el_nou_002",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 20,
+   "title": {
+    "es": "Plural: terminaciones y artículo"
+   },
+   "summary": {
+    "es": "El plural griego cambia la terminación y el artículo; no basta con añadir -s como en español."
+   },
+   "explanation": {
+    "es": "El plural griego se forma con terminaciones distintas según el género: masculinos en -ος → -οι, en -ης/-ας → -ες; femeninos en -η/-α → -ες; neutros en -ο → -α, en -ι → -ια, en -μα → -ματα. El artículo también cambia: ο → οι, η → οι, το → τα. El español suele añadir -s o -es. Por eso, hay que aprender el plural junto con el artículo: 'ένα βιβλίο / δύο βιβλία', 'μία πόλη / δύο πόλεις', 'ένα παιδί / δύο παιδιά'."
+   },
+   "contrast": {
+    "es": "Español: plural con -s/-es. Griego: plural con -οι, -ες, -α, -ια, -ματα y artículo plural."
+   },
+   "examples": [
+    {
+     "l1": "un libro — dos libros",
+     "l2": "ένα βιβλίο — δύο βιβλία",
+     "hint": {
+      "es": "Neutro -ο → -α."
+     }
+    },
+    {
+     "l1": "una ciudad — dos ciudades",
+     "l2": "μία πόλη — δύο πόλεις",
+     "hint": {
+      "es": "Femenino -η → -εις."
+     }
+    },
+    {
+     "l1": "un niño — dos niños",
+     "l2": "ένα παιδί — δύο παιδιά",
+     "hint": {
+      "es": "Neutro -ί → -ιά."
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "δύο βιβλίο",
+    "correct": "δύο βιβλία",
+    "why": {
+     "es": "El sustantivo debe ir en plural; no se usa la forma singular con dos."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Forma el plural: 'ένα βιβλίο — δύο ___'"
+    },
+    "solution": "βιβλία",
+    "accepted": [
+     "βιβλία"
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_el_nou_001"
+   ],
+   "tags": [
+    "plurals",
+    "articles",
+    "gender"
+   ]
+  },
+  {
+   "id": "gr_a1_el_det_001",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 10,
+   "title": {
+    "es": "πολύς, πολλή, πολύ frente a mucho y muy"
+   },
+   "summary": {
+    "es": "El español separa 'mucho' y 'muy'; el griego usa πολύς con el nombre y πολύ como adverbio."
+   },
+   "explanation": {
+    "es": "En español, 'mucho' concuerda con el sustantivo ('muchos libros', 'mucha agua') y 'muy' es invariable delante de adjetivos ('muy caro'). En griego, πολύς/πολλή/πολύ concuerda cuando significa 'mucho': 'πολλά βιβλία' = 'muchos libros'. Como adverbio de intensidad se usa πολύ, invariable: 'πολύ ακριβό' = 'muy caro'. No se dice 'πολύ βιβλία' para 'muchos libros'."
+   },
+   "contrast": {
+    "es": "Español: mucho/mucha/muchos/muchas y muy. Griego: πολύς/πολλή/πολύ con el nombre; πολύ invariable como 'muy'."
+   },
+   "examples": [
+    {
+     "l1": "muchos libros",
+     "l2": "πολλά βιβλία",
+     "hint": {
+      "es": "πολλά concuerda con βιβλία."
+     }
+    },
+    {
+     "l1": "muy caro",
+     "l2": "πολύ ακριβό",
+     "hint": {
+      "es": "πολύ invariable."
+     }
+    },
+    {
+     "l1": "mucha agua",
+     "l2": "πολύ νερό",
+     "hint": {
+      "es": "Neutro singular con sustantivo no contable."
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "πολύ βιβλία",
+    "correct": "πολλά βιβλία",
+    "why": {
+     "es": "Cuando significa 'muchos', πολύς debe concordar con el sustantivo."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'muchos libros'"
+    },
+    "solution": "πολλά βιβλία",
+    "accepted": [
+     "πολλά βιβλία"
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_el_nou_001"
+   ],
+   "tags": [
+    "quantifiers",
+    "mucho",
+    "muy",
+    "agreement"
+   ]
+  },
+  {
+   "id": "gr_a1_el_pro_001",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 10,
+   "title": {
+    "es": "Pronombres personales: formas fuertes y débiles"
+   },
+   "summary": {
+    "es": "El griego usa pronombres débiles de objeto delante del verbo; el español también, pero el griego distingue más formas."
+   },
+   "explanation": {
+    "es": "El griego tiene pronombres fuertes de sujeto: εγώ, εσύ, αυτός/αυτή/αυτό, εμείς, εσείς, αυτοί/αυτές/αυτά. Los pronombres débiles de objeto son με, σε, τον/την/το, μας, σας, τους/τις/τα. Van delante del verbo: 'Τον βλέπω' = 'Lo veo'. El español también usa 'lo veo', pero el griego distingue género y número en la tercera persona: τον (lo/le), την (la), το (lo neutro), τους (los), τις (las), τα (los neutros). Los pronombres fuertes se usan para énfasis."
+   },
+   "contrast": {
+    "es": "Español: lo/la/los/las. Griego: τον/την/το/τους/τις/τα, con más formas de género y número; el pronombre débil va antes del verbo."
+   },
+   "examples": [
+    {
+     "l1": "Lo veo.",
+     "l2": "Τον βλέπω.",
+     "hint": {
+      "es": "Pronombre débil antes del verbo."
+     }
+    },
+    {
+     "l1": "Te veo.",
+     "l2": "Σε βλέπω.",
+     "hint": {
+      "es": "σε = te."
+     }
+    },
+    {
+     "l1": "Nos ayudan.",
+     "l2": "Μας βοηθάνε.",
+     "hint": {
+      "es": "μας = nos."
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Βλέπω τον.",
+    "correct": "Τον βλέπω.",
+    "why": {
+     "es": "El pronombre débil de objeto debe ir delante del verbo."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Lo veo.'"
+    },
+    "solution": "Τον βλέπω.",
+    "accepted": [
+     "Τον βλέπω."
+    ]
+   },
+   "tags": [
+    "personal_pronouns",
+    "clitics",
+    "object_pronouns"
+   ]
+  },
+  {
+   "id": "gr_a1_el_pro_002",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 20,
+   "title": {
+    "es": "Posesivos: el artículo es obligatorio"
+   },
+   "summary": {
+    "es": "En griego el posesivo va después del nombre y exige artículo: 'το σπίτι μου', no 'σπίτι μου'."
+   },
+   "explanation": {
+    "es": "El posesivo griego se forma con los pronombres débiles en genitivo: μου (mi), σου (tu), του/της/του (su), μας (nuestro/a), σας (vuestro/a/su), τους (su de ellos/as). Van después del sustantivo y el sustantivo lleva artículo definido: 'το σπίτι μου' = 'mi casa'. El español usa 'mi' delante del sustantivo y sin artículo: 'mi casa'. Además, el posesivo griego no concuerda con el objeto poseído, sino que indica el poseedor. Para énfasis se usa δικός μου, δική μου, δικό μου."
+   },
+   "contrast": {
+    "es": "Español: 'mi casa', posesivo antepuesto y sin artículo. Griego: 'το σπίτι μου', artículo + nombre + posesivo pospuesto."
+   },
+   "examples": [
+    {
+     "l1": "Mi casa es grande.",
+     "l2": "Το σπίτι μου είναι μεγάλο.",
+     "hint": {
+      "es": "Artículo obligatorio: το."
+     }
+    },
+    {
+     "l1": "Tus libros son nuevos.",
+     "l2": "Τα βιβλία σου είναι καινούργια.",
+     "hint": {
+      "es": "Plural: τα βιβλία σου."
+     }
+    },
+    {
+     "l1": "Su madre (de él).",
+     "l2": "Η μητέρα του.",
+     "hint": {
+      "es": "του = de él."
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "σπίτι μου",
+    "correct": "το σπίτι μου",
+    "why": {
+     "es": "El posesivo griego necesita el artículo definido delante del sustantivo."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Mi casa es grande.'"
+    },
+    "solution": "Το σπίτι μου είναι μεγάλο.",
+    "accepted": [
+     "Το σπίτι μου είναι μεγάλο."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_el_pro_001"
+   ],
+   "tags": [
+    "possessives",
+    "articles",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_el_adj_001",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 10,
+   "title": {
+    "es": "Adjetivos: concordancia en género, número y caso"
+   },
+   "summary": {
+    "es": "El adjetivo griego concuerda con el sustantivo en género, número y caso; el español solo en género y número."
+   },
+   "explanation": {
+    "es": "En español, el adjetivo concuerda en género y número: 'casa grande', 'casas grandes'. En griego también concuerda en caso: nominativo, acusativo o genitivo. Los adjetivos suelen seguir el patrón -ος/-η/-ο: μεγάλος, μεγάλη, μεγάλο. El orden más frecuente es artículo + adjetivo + sustantivo: 'ένα μεγάλο σπίτι'. El español prefiere normalmente el sustantivo antes del adjetivo: 'una casa grande'."
+   },
+   "contrast": {
+    "es": "Español: género y número. Griego: género, número y caso; además, el adjetivo suele ir antes del sustantivo."
+   },
+   "examples": [
+    {
+     "l1": "una casa grande",
+     "l2": "ένα μεγάλο σπίτι",
+     "hint": {
+      "es": "Neutro singular: μεγάλο."
+     }
+    },
+    {
+     "l1": "un hombre bueno",
+     "l2": "ένας καλός άντρας",
+     "hint": {
+      "es": "Masculino singular: καλός."
+     }
+    },
+    {
+     "l1": "las casas grandes",
+     "l2": "τα μεγάλα σπίτια",
+     "hint": {
+      "es": "Neutro plural: μεγάλα."
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "ένα μεγάλη σπίτι",
+    "correct": "ένα μεγάλο σπίτι",
+    "why": {
+     "es": "El adjetivo debe concordar con el género neutro de σπίτι."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'una casa grande'"
+    },
+    "solution": "ένα μεγάλο σπίτι",
+    "accepted": [
+     "ένα μεγάλο σπίτι"
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_el_nou_001"
+   ],
+   "tags": [
+    "adjective_agreement",
+    "gender",
+    "case",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_el_adj_002",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 20,
+   "title": {
+    "es": "Comparativo y superlativo con από"
+   },
+   "summary": {
+    "es": "El griego compara con πιο + adjetivo + από; el español usa más + adjetivo + que."
+   },
+   "explanation": {
+    "es": "El comparativo griego más habitual es πιο + adjetivo: 'πιο ψηλή' = 'más alta'. También existen formas en -ότερος: 'ψηλότερη'. El segundo término de la comparación se introduce con από: 'πιο ψηλή από τον Γιάννη' = 'más alta que Juan'. El superlativo se forma con ο/η/το + πιο + adjetivo: 'το πιο ακριβό' = 'el más caro'. El español usa 'más... que' y 'el/la más...'."
+   },
+   "contrast": {
+    "es": "Español: más + adjetivo + que; el/la más + adjetivo. Griego: πιο + adjetivo + από; ο/η/το πιο + adjetivo."
+   },
+   "examples": [
+    {
+     "l1": "María es más alta que Juan.",
+     "l2": "Η Μαρία είναι πιο ψηλή από τον Γιάννη.",
+     "hint": {
+      "es": "από = que en comparaciones."
+     }
+    },
+    {
+     "l1": "Es el más caro.",
+     "l2": "Είναι το πιο ακριβό.",
+     "hint": {
+      "es": "Artículo + πιο + adjetivo."
+     }
+    },
+    {
+     "l1": "Este libro es mejor.",
+     "l2": "Αυτό το βιβλίο είναι καλύτερο.",
+     "hint": {
+      "es": "Comparativo irregular: καλύτερο."
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "πιο ψηλή που",
+    "correct": "πιο ψηλή από",
+    "why": {
+     "es": "El segundo término de una comparación griega se introduce con από, no con που."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'María es más alta que Juan.'"
+    },
+    "solution": "Η Μαρία είναι πιο ψηλή από τον Γιάννη.",
+    "accepted": [
+     "Η Μαρία είναι πιο ψηλή από τον Γιάννη."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_el_adj_001"
+   ],
+   "tags": [
+    "comparatives",
+    "superlatives",
+    "από",
+    "irregular"
+   ]
+  },
+  {
+   "id": "gr_a1_el_prp_001",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 10,
+   "title": {
+    "es": "σε, από, με, για y χωρίς + acusativo"
+   },
+   "summary": {
+    "es": "Las preposiciones griegas básicas van con acusativo; σε se contrae con el artículo."
+   },
+   "explanation": {
+    "es": "Las preposiciones más frecuentes en A1 son σε (en, a), από (de, desde), με (con), για (para, por) y χωρίς (sin). Van seguidas de acusativo: 'στην Αθήνα', 'από την Ισπανία', 'με τον καθηγητή'. σε se contrae con el artículo: σε + τον → στον, σε + την → στη(ν), σε + το → στο; plural στους, στις, στα. El español usa en/a, de/desde, con, para/por, sin. La correspondencia no es siempre exacta: από puede ser 'de', 'desde' o 'por' según el contexto."
+   },
+   "contrast": {
+    "es": "Español: en/a, de/desde, con, para/por, sin. Griego: σε, από, με, για, χωρίς + acusativo; σε + artículo se contrae."
+   },
+   "examples": [
+    {
+     "l1": "Vivo en Atenas.",
+     "l2": "Μένω στην Αθήνα.",
+     "hint": {
+      "es": "σε + την → στην."
+     }
+    },
+    {
+     "l1": "Soy de España.",
+     "l2": "Είμαι από την Ισπανία.",
+     "hint": {
+      "es": "από = de/desde."
+     }
+    },
+    {
+     "l1": "Hablamos con el profesor.",
+     "l2": "Μιλάμε με τον καθηγητή.",
+     "hint": {
+      "es": "με + acusativo."
+     }
+    },
+    {
+     "l1": "Este regalo es para ti.",
+     "l2": "Αυτό το δώρο είναι για σένα.",
+     "hint": {
+      "es": "για = para."
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Μένω σε Αθήνα.",
+    "correct": "Μένω στην Αθήνα.",
+    "why": {
+     "es": "σε se contrae con el artículo definido: σε + την → στην."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Vivo en Atenas.'"
+    },
+    "solution": "Μένω στην Αθήνα.",
+    "accepted": [
+     "Μένω στην Αθήνα."
+    ]
+   },
+   "tags": [
+    "prepositions",
+    "accusative",
+    "contractions",
+    "σε"
+   ]
+  },
+  {
+   "id": "gr_a1_el_prp_002",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 20,
+   "title": {
+    "es": "Dirección: 'πάω σπίτι' sin preposición"
+   },
+   "summary": {
+    "es": "Para 'ir a casa', el griego usa σπίτι sin artículo ni preposición; el español usa 'a casa'."
+   },
+   "explanation": {
+    "es": "En español, 'voy a casa' lleva la preposición a pero no artículo. En griego, la dirección 'a casa' se expresa con πάω σπίτι, sin preposición ni artículo. Para otros destinos se usa σε + acusativo: 'Πηγαίνω στην αγορά' = 'Voy al mercado'. Con 'venir de casa' se usa από: 'Έρχομαι από το σπίτι'. El griego distingue así entre la expresión fija σπίτι y el uso normal de σε/από con artículo."
+   },
+   "contrast": {
+    "es": "Español: 'voy a casa' (a + casa sin artículo). Griego: 'πάω σπίτι' (sin preposición ni artículo)."
+   },
+   "examples": [
+    {
+     "l1": "Voy a casa.",
+     "l2": "Πάω σπίτι.",
+     "hint": {
+      "es": "Sin σε ni artículo."
+     }
+    },
+    {
+     "l1": "Voy al mercado.",
+     "l2": "Πηγαίνω στην αγορά.",
+     "hint": {
+      "es": "σε + artículo."
+     }
+    },
+    {
+     "l1": "Vengo de casa.",
+     "l2": "Έρχομαι από το σπίτι.",
+     "hint": {
+      "es": "από + artículo."
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Πάω σε σπίτι.",
+    "correct": "Πάω σπίτι.",
+    "why": {
+     "es": "La expresión de dirección 'a casa' es σπίτι sin preposición."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Voy a casa.'"
+    },
+    "solution": "Πάω σπίτι.",
+    "accepted": [
+     "Πάω σπίτι."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_el_prp_001"
+   ],
+   "tags": [
+    "direction",
+    "home",
+    "prepositions",
+    "σε"
+   ]
+  },
+  {
+   "id": "gr_a1_el_bhv_001",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 10,
+   "title": {
+    "es": "είμαι cubre 'ser' y 'estar'"
+   },
+   "summary": {
+    "es": "El griego usa είμαι para ser y estar; el español los separa."
+   },
+   "explanation": {
+    "es": "El verbo griego είμαι significa tanto 'ser' como 'estar'. Las formas son: είμαι, είσαι, είναι, είμαστε, είστε, είναι. Por eso, 'Soy español' y 'Estoy cansado' se traducen 'Είμαι Ισπανός' y 'Είμαι κουρασμένος'. El español distingue ser y estar, pero el griego no. Para indicar origen se usa από: 'Είμαι από την Ισπανία' = 'Soy de España'."
+   },
+   "contrast": {
+    "es": "Español: ser / estar. Griego: είμαι para ambos; el origen se expresa con από."
+   },
+   "examples": [
+    {
+     "l1": "Soy español.",
+     "l2": "Είμαι Ισπανός.",
+     "hint": {
+      "es": "Nacionalidad con είμαι."
+     }
+    },
+    {
+     "l1": "Estoy cansado.",
+     "l2": "Είμαι κουρασμένος.",
+     "hint": {
+      "es": "Estado con είμαι."
+     }
+    },
+    {
+     "l1": "Está en casa.",
+     "l2": "Είναι στο σπίτι.",
+     "hint": {
+      "es": "Lugar con είμαι."
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Είμαι Ισπανία.",
+    "correct": "Είμαι από την Ισπανία.",
+    "why": {
+     "es": "El país de origen necesita από; 'Είμαι Ισπανία' no expresa origen."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Estoy cansado.'"
+    },
+    "solution": "Είμαι κουρασμένος.",
+    "accepted": [
+     "Είμαι κουρασμένος."
+    ]
+   },
+   "exam_focus": {
+    "es": "είμαι es obligatorio en presentaciones, nacionalidades y descripciones A1."
+   },
+   "tags": [
+    "be",
+    "είμαι",
+    "ser_estar",
+    "origin"
+   ]
+  },
+  {
+   "id": "gr_a1_el_bhv_002",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 20,
+   "title": {
+    "es": "έχω no cubre edad, hambre ni sed"
+   },
+   "summary": {
+    "es": "El griego usa είμαι para la edad y verbos como πεινάω para el hambre; no usa έχω como el español."
+   },
+   "explanation": {
+    "es": "έχω significa 'tener' para posesión: 'Έχω ένα αυτοκίνητο'. Pero el español usa 'tener' también para la edad y estados físicos: 'Tengo 20 años', 'Tengo hambre', 'Tengo sed', 'Tengo frío'. El griego no usa έχω en estos casos: la edad se expresa con είμαι + χρονών ('Είμαι 20 χρονών'); el hambre con πεινάω; la sed con διψάω; el frío con κρυώνω. Por eso, no se puede traducir 'tengo hambre' palabra por palabra."
+   },
+   "contrast": {
+    "es": "Español: tener + edad/hambre/sed/frío. Griego: είμαι + edad; πεινάω, διψάω, κρυώνω para estados."
+   },
+   "examples": [
+    {
+     "l1": "Tengo un coche.",
+     "l2": "Έχω ένα αυτοκίνητο.",
+     "hint": {
+      "es": "Posesión: έχω."
+     }
+    },
+    {
+     "l1": "Tengo 20 años.",
+     "l2": "Είμαι 20 χρονών.",
+     "hint": {
+      "es": "Edad con είμαι."
+     }
+    },
+    {
+     "l1": "Tengo hambre.",
+     "l2": "Πεινάω.",
+     "hint": {
+      "es": "Verbo πεινάω, no έχω."
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Έχω 20 χρόνια.",
+    "correct": "Είμαι 20 χρονών.",
+    "why": {
+     "es": "La edad se expresa con είμαι, no con έχω."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "es": "Traduce: 'Tengo 20 años.'"
+    },
+    "solution": "Είμαι 20 χρονών.",
+    "accepted": [
+     "Είμαι 20 χρονών."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_el_bhv_001"
+   ],
+   "exam_focus": {
+    "es": "La edad y estados como el hambre suelen aparecer en tareas de presentación personal A1."
+   },
+   "tags": [
+    "have",
+    "έχω",
+    "age",
+    "hunger",
+    "tener"
+   ]
+  }
+ ]
+}
